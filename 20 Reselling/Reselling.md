@@ -209,3 +209,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 28-11-2026: Zelda Switch 2 from Argos (order 1562154254, £429.99) delivered. Return by about 28-12-2026 if unsold (Argos, unopened).
 - 28-11-2026: both eBay PS5s delivered (Mike, order 06-15492-34433, whitewinchester1963; Asher, order 07-15490-17813). eBay releases the funds on 05-12-2026 if no issues are raised (normal new-seller hold after delivery), then payout to NatWest.
 - 29-11-2026: PS5 Pro #4 sold on Vinted for £999 (£209.01 profit) before it's arrived. Sherpa pictures sent to the interested buyer.
+- 30-11-2026: called eBay; the agent is passing it to a specialist to lift the account block (payouts on hold, listings hidden) within 24 hours. Check by 01-12-2026; if not lifted, call back and reference this call.
