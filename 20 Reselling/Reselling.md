@@ -210,3 +210,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 28-11-2026: both eBay PS5s delivered (Mike, order 06-15492-34433, whitewinchester1963; Asher, order 07-15490-17813). eBay releases the funds on 05-12-2026 if no issues are raised (normal new-seller hold after delivery), then payout to NatWest.
 - 29-11-2026: PS5 Pro #4 sold on Vinted for £999 (£209.01 profit) before it's arrived. Sherpa pictures sent to the interested buyer.
 - 30-11-2026: called eBay; the agent is passing it to a specialist to lift the account block (payouts on hold, listings hidden) within 24 hours. Check by 01-12-2026; if not lifted, call back and reference this call.
+- 30-11-2026: PlayStation Direct cancelled PS5 Pro #4 (order 787097730580327, the 4th account to the same address), so the £999 Vinted sale has to be cancelled. Refund £789.99 to the NatWest credit card, 8 to 10 business days (about 14-12-2026). Lesson: don't sell a PS5 before it's in hand.
