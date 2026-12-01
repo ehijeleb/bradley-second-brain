@@ -114,7 +114,7 @@ Imported 13-11-2026 from Bradley's tax refund chat. Sensitive details (NI number
 ## Credit cards
 Rule: pay each statement balance **in full** by the due date, so no interest. Best set up a direct debit for the full statement balance on both cards.
 
-### NatWest credit card (limit £3,704.10)
+### NatWest credit card (limit £3,800, updated 01-12-2026)
 - Statement date: ?  Payment due: ?  Direct debit for full balance: ?
 - Reselling charges: 24-11-2026 PS5 Pro 2TB £750.49 (PS Direct); 24-11-2026 PS5 Pro 2TB £789.99 (PS Direct, 19:31); 26-11-2026 PS5 Pro 2TB £789.99 (PS Direct, cancelled, refunded to the card 01-12-2026); 27-11-2026 PS5 Slim £519.99 (PS Direct, sold); 28-11-2026 PS5 standard £519.99 (PS Direct). Total £2,850.46 (plus the 27-11 standard PS5 £519.99 if that was on this card too).
 - Plus everyday petrol and fast food.
@@ -148,6 +148,7 @@ One line per balance check, for the spending dashboard's savings page. Take the 
 - 24-11-2026 [saving:: Moneybox LISA] [balance:: 790.00]
 
 ## Status log
+- 01-12-2026: NatWest credit card balance £2,785.35 (limit £3,800, so £1,014.65 available), plus two M&S £90 holds pending. Amex balance £606.83 (£1,793 available, so the limit looks like about £2,400), current statement closes 07-12-2026 (£756.83 of transactions this period).
 - 01-12-2026: NatWest credit card shows both PS5 Slims (£519.99 x2) and the PS5 #4 refund (-£789.99) already credited. Two M&S £90 payments pending on this card (one cancelled order refunding). Reselling balance on the card about £2,580.46 before the second Slim is sold or returned.
 - 28-11-2026 (Bradley): rule from now: reselling stock goes only on the NatWest credit card (limit £3,704.10 on file, Bradley says about £3.8k). When the limit's used up, no more buying until sales pay it down. Pay the statement balance in full every month.
 - 28-11-2026 (Bradley): LISA stays at £50 a week + £500 a payday until 05-04-2027 (about £3,740 this tax year, under the £4,000 limit). From 06-04-2027, cut to about £333 a month so the year lands on £4,000.
