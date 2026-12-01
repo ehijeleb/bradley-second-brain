@@ -94,6 +94,7 @@ Suggestions only, picked to be useful for data analyst applications:
 
 ## Status log
 - 01-12-2026: hub created. Restarting CS50P from scratch (Discord server joined 07-09-2024; only the CS50 Python channels are set up). Plan written to finish by 25-04-2027.
+- 01-12-2026: codespace checked: fresh and empty (no old 2024 files), Python 3.15.2, check50 and submit50 installed.
 
 ## Links
 - [[Skills Roadmap]] · [[Portfolio Projects]]
