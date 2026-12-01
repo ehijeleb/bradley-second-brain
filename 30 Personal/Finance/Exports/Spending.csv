@@ -22,11 +22,11 @@ S0020,2026-11-16,2026-11-01,Topps NOW Cristiano Ronaldo 2026 Portugal Final Fare
 S0021,2026-11-16,2026-11-01,"Taylor Swift Acoustic Piano Cozy Slippers, size 36",Reselling stock,Music merch,Reselling,55.25,NatWest current,returning
 S0022,2026-11-16,2026-11-01,"Taylor Swift The Eras Tour Acoustic Piano Sweatpants, size L",Reselling stock,Music merch,Reselling,70.25,NatWest current,returning
 S0023,2026-11-16,2026-11-01,Taylor Swift Acoustic Piano Notebook,Reselling stock,Music merch,Reselling,30.25,NatWest current,returning
-S0024,2026-11-16,2026-11-01,"Taylor Swift Lover Album Cloud Rhinestone Earbud Case, Regular (AirPods Gen 4)",Reselling stock,Music merch,Reselling,35.25,NatWest current,returning
+S0024,2026-11-16,2026-11-01,"Taylor Swift Lover Album Cloud Rhinestone Earbud Case, Regular (AirPods Gen 4)",Reselling stock,Music merch,Reselling,35.25,NatWest current,returned
 S0025,2026-11-17,2026-11-01,Lidl,Personal,Groceries,Essentials,6.90,NatWest current,
-S0026,2026-11-17,2026-11-01,"H&M x Elie Saab Embellished Silk-Blend Wedding Dress, Ivory, size 4 (art 1361951002)",Reselling stock,Fashion,Reselling,553.98,NatWest current,returning
+S0026,2026-11-17,2026-11-01,"H&M x Elie Saab Embellished Silk-Blend Wedding Dress, Ivory, size 4 (art 1361951002)",Reselling stock,Fashion,Reselling,553.98,NatWest current,returned
 S0027,2026-11-17,2026-11-01,LEGO Marvel 76294 X-Men: The X-Mansion,Reselling stock,LEGO,Reselling,289.99,NatWest current,sold
-S0028,2026-11-17,2026-11-01,LEGO Marvel 76294 X-Men: The X-Mansion,Reselling stock,LEGO,Reselling,289.99,NatWest current,listed
+S0028,2026-11-17,2026-11-01,LEGO Marvel 76294 X-Men: The X-Mansion,Reselling stock,LEGO,Reselling,289.99,NatWest current,sold
 S0029,2026-11-18,2026-11-01,"Mum, rent",Personal,Rent & Bills,Essentials,150.00,NatWest current,
 S0030,2026-11-18,2026-11-01,Boots,Personal,Eating Out,Lifestyle,2.10,NatWest current,
 S0031,2026-11-18,2026-11-01,Brewery Romford,Personal,Going Out,Lifestyle,2.00,NatWest current,
@@ -40,7 +40,7 @@ S0038,2026-11-18,2026-11-01,Red Bull Advent Calendar 24 x 250ml,Reselling stock,
 S0039,2026-11-18,2026-11-01,Red Bull Advent Calendar 24 x 250ml,Reselling stock,Food and drink,Reselling,25.00,Amex,returned
 S0040,2026-11-18,2026-11-01,"PS5 DualSense Wireless Controller, Grand Theft Auto VI Limited Edition, White",Reselling stock,Gaming,Reselling,74.99,NatWest current,sold
 S0041,2026-11-19,2026-11-01,Taylor Swift Opalite Rock and Cactus Snow Globe,Reselling stock,Music merch,Reselling,55.25,NatWest current,returning
-S0042,2026-11-19,2026-11-01,Taylor Swift The Fate of Ophelia Snow Globe,Reselling stock,Music merch,Reselling,55.25,NatWest current,returning
+S0042,2026-11-19,2026-11-01,Taylor Swift The Fate of Ophelia Snow Globe,Reselling stock,Music merch,Reselling,55.25,NatWest current,returned
 S0043,2026-11-19,2026-11-01,Taylor Swift Opalite Rock and Cactus Snow Globe,Reselling stock,Music merch,Reselling,51.99,NatWest current,returning
 S0044,2026-11-19,2026-11-01,Taylor Swift Opalite Rock and Cactus Snow Globe,Reselling stock,Music merch,Reselling,51.99,NatWest current,returning
 S0045,2026-11-19,2026-11-01,Taylor Swift The Fate of Ophelia Snow Globe,Reselling stock,Music merch,Reselling,51.99,NatWest current,returning
@@ -62,11 +62,17 @@ S0060,2026-11-25,2026-11-01,"PS5 DualSense Wireless Controller, Grand Theft Auto
 S0061,2026-11-26,2026-11-01,Uber,Personal,Transport,Essentials,6.25,NatWest current,
 S0062,2026-11-26,2026-11-01,Uber,Personal,Transport,Essentials,8.95,NatWest current,
 S0063,2026-11-26,2026-11-01,Car service and spark plugs,Personal,Transport,Essentials,170.00,NatWest current,
-S0064,2026-11-26,2026-11-01,PlayStation 5 Pro Console 2TB,Reselling stock,Gaming,Reselling,789.99,NatWest credit card,in stock
+S0064,2026-11-26,2026-11-01,PlayStation 5 Pro Console 2TB,Reselling stock,Gaming,Reselling,789.99,NatWest credit card,returning
 S0065,2026-11-27,2026-11-01,Dad's Christmas gift,Personal,Gifts,Goals,30.00,NatWest current,
 S0066,2026-11-27,2026-11-01,Nan's Christmas gift,Personal,Gifts,Goals,12.68,NatWest current,
 S0067,2026-11-27,2026-11-01,Friend's gift,Personal,Gifts,Goals,12.00,NatWest current,
 S0068,2026-11-27,2026-11-01,"Dad's Christmas gift returned, refund due",Personal,Gifts,Goals,-30.00,NatWest current,
 S0069,2026-11-27,2026-11-01,Dad's Christmas gift (replacement),Personal,Gifts,Goals,40.00,NatWest current,
 S0070,2026-11-27,2026-11-01,Mr Pretzels,Personal,Eating Out,Lifestyle,5.45,NatWest current,
-S0071,2026-11-27,2026-11-01,PlayStation 5 Console (standard),Reselling stock,Gaming,Reselling,519.99,NatWest (card to confirm),in stock
+S0071,2026-11-27,2026-11-01,"PlayStation 5 Digital Edition 825GB (slim, CFI-2116)",Reselling stock,Gaming,Reselling,519.99,NatWest (card to confirm),sold
+S0072,2026-11-28,2026-11-01,"PS5 DualSense Wireless Controller (standard, free)",Reselling stock,Gaming,Reselling,0.00,,sold
+S0073,2026-11-28,2026-11-01,PlayStation 5 Console (standard),Reselling stock,Gaming,Reselling,519.99,NatWest credit card,in stock
+S0074,2026-11-28,2026-11-01,"Vinted listing bumps (approx., November)",Reselling costs,Fees,Reselling,7.00,,
+S0075,2026-11-30,2026-11-01,"PlayStation 5 Pro Console 2TB (friend's console, sold through my Vinted)",Reselling stock,Gaming,Reselling,999.00,owed to friend when Vinted releases,sold
+S0076,2026-12-01,2026-12-01,"PlayStation 5 Digital Edition 825GB, two DualSense controllers bundle",Reselling stock,Gaming,Reselling,559.99,NatWest current,in stock
+S0077,2026-12-01,2026-12-01,"H&M return fee, Elie Saab dress (refund £550.99 of £553.98)",Reselling costs,Returns,Reselling,2.99,,
