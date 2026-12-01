@@ -26,7 +26,7 @@ status: active
 | --- | --- | --- | --- | --- |
 | SQL Tutorial | W3Schools | not recorded | in progress | |
 | Tableau (self-taught) | Tableau Public | 2026 | 2 dashboards published, more coming | |
-| [[CS50P]] (Introduction to Programming with Python) | Harvard CS50 | 01-12-2026 (restart) | plan written, starting week 0 on 07-12-2026; target 25-04-2027 | |
+| [[CS50P]] (Introduction to Programming with Python) | Harvard CS50 | 01-12-2026 (restart) | plan written, week 0 from 02-12-2026; target 20-04-2027 | |
 | Power BI (self-taught, via [[Reselling Dashboard]]) | Power BI Desktop | 24-11-2026 | dashboard working (24-11-2026); next: formatting and exercises | |
 
 ## Learning log
@@ -37,4 +37,4 @@ status: active
 - 13-11-2026: Tableau evidence added from the portfolio import. Levels still to set.
 - 13-11-2026: levels set with Bradley. SQL course (W3Schools) and self-taught Tableau added.
 - 24-11-2026: started Power BI with a private [[Reselling Dashboard]] on the reselling data.
-- 01-12-2026: restarting [[CS50P]] from scratch; week-by-week plan to finish by 25-04-2027.
+- 01-12-2026: restarting [[CS50P]] from scratch; week-by-week plan to finish by 25-04-2027. Later the same day moved to start 02-12-2026, target 20-04-2027.
