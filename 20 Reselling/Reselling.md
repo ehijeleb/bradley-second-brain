@@ -102,6 +102,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Switch 2 Zelda 40th console (2nd) | GAME online (GAME40000135877536, delivered 25-11-2026) | 14 days from the day after delivery (UK cooling-off; check GAME's terms) | 09-12-2026 (check 05-12-2026) | Sealed | Statutory minimum |
 | PS5 standard | PlayStation Direct (787097746608108, delivered 28-11-2026) | PS Direct terms: cancel up to 30 days after delivery, free returns | 28-12-2026 (check 24-12-2026) | Sealed | Verified (PS Direct order email) |
 | PS5 standard (2nd) | PlayStation Direct (787097779087745, ordered 28-11-2026) | PS Direct terms: cancel up to 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
+| PS5 Digital + 2 controllers bundle | PlayStation Direct (787097862122784, ordered 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
 | Topps NOW Ronaldo pack | Topps UK | Printed to order; Topps' store policy says sales are final | No return | n/a | Unconfirmed for the UK site |
 
@@ -212,3 +213,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 30-11-2026: called eBay; the agent is passing it to a specialist to lift the account block (payouts on hold, listings hidden) within 24 hours. Check by 01-12-2026; if not lifted, call back and reference this call.
 - 30-11-2026: PlayStation Direct cancelled PS5 Pro #4 (order 787097730580327, the 4th account to the same address), so the £999 Vinted sale has to be cancelled. Refund £789.99 to the NatWest credit card, 8 to 10 business days (about 14-12-2026). Lesson: don't sell a PS5 before it's in hand.
 - 01-12-2026: H&M dress refund £550.99 landed on NatWest current (£2.99 return fee kept, logged in [[Reselling expenses]]). Dress marked returned in [[Stock]].
+- 01-12-2026: PS5 Digital Edition two-controller bundle from PlayStation Direct, £559.99 (order 787097862122784, 'Simba' account, same address). Cancellation risk after PS5 Pro #4 was cancelled. Don't sell until it's in hand.
