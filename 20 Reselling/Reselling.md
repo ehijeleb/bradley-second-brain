@@ -92,7 +92,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Item | Shop | Window | Last day | Conditions | Confidence |
 | --- | --- | --- | --- | --- | --- |
 | Red Bull Advent Calendar x6 | Tesco (Rainham Extra 2, Hornchurch Superstore 4; 18-11-2026, Amex) | Returned 25-11-2026 | Refunded £150 to the Amex | n/a | Done |
-| H&M x Elie Saab dress | H&M online | Returned 22-11-2026 | Refund pending (£553.98 on NatWest, less any return fee) | n/a | Done |
+| H&M x Elie Saab dress | H&M online | Returned 22-11-2026 | Refunded £550.99 to NatWest 01-12-2026 (£2.99 kept) | n/a | Done |
 | Sherpa jacket | Taylor Swift UK Store (delivered 18-11-2026) | 28 days from receipt (store support, 28-11-2026), free Royal Mail returns | 16-12-2026 (check 12-12-2026) | Unworn, tags on | Verified (store support email) |
 | Sweatpants | Taylor Swift UK Store (delivered 19-11-2026) | 28 days from receipt, free Royal Mail returns | 17-12-2026 (check 13-12-2026) | Sealed, same condition | Verified (store support email) |
 | Slippers | Taylor Swift UK Store (delivered 19-11-2026) | 28 days from receipt, free Royal Mail returns | 17-12-2026 (check 13-12-2026) | Unworn, tags on | Verified (store support email) |
@@ -211,3 +211,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 29-11-2026: PS5 Pro #4 sold on Vinted for £999 (£209.01 profit) before it's arrived. Sherpa pictures sent to the interested buyer.
 - 30-11-2026: called eBay; the agent is passing it to a specialist to lift the account block (payouts on hold, listings hidden) within 24 hours. Check by 01-12-2026; if not lifted, call back and reference this call.
 - 30-11-2026: PlayStation Direct cancelled PS5 Pro #4 (order 787097730580327, the 4th account to the same address), so the £999 Vinted sale has to be cancelled. Refund £789.99 to the NatWest credit card, 8 to 10 business days (about 14-12-2026). Lesson: don't sell a PS5 before it's in hand.
+- 01-12-2026: H&M dress refund £550.99 landed on NatWest current (£2.99 return fee kept, logged in [[Reselling expenses]]). Dress marked returned in [[Stock]].
