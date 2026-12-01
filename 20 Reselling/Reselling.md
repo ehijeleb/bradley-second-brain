@@ -83,6 +83,7 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **30-11-2026:** X-Mansion to clairsatch (Vinted, £300): buyer picked InPost, which didn't fit last time. Try an InPost shop drop-off, or cancel and re-upload with Large parcel size. Post by 07-12-2026 09:00.
 - [ ] **30-11-2026:** Taylor Swift returns via the Royal Mail returns portal (free): sherpa (TS1334188) by 16-12-2026, sweatpants, slippers, notebook by 17-12-2026. Need the TS order numbers for the last three.
 - [ ] **By 05-12-2026:** GAME Zelda Switch: return if unsold (last day 09-12-2026). Argos Zelda Switch and PS5 Slim Digital: list on Vinted, check sold prices first.
+- [ ] **When Vinted releases the £999** for the friend's PS5 Pro (buyer adeprakasa81, TN109205273GB): pay the friend £999. No profit for me; it's his sale.
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
@@ -216,3 +217,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 01-12-2026: PS5 Digital Edition two-controller bundle from PlayStation Direct, £559.99 (order 787097862122784, 'Simba' account, same address). Cancellation risk after PS5 Pro #4 was cancelled. Don't sell until it's in hand.
 - 01-12-2026: friend posted his PS5 Pro to fill the £999 Vinted sale (adeprakasa81) on 30-11-2026 18:52, Royal Mail Tracked 48 with signature, TN109205273GB (to CH66). Vinted still shows 'Pack and send' the next morning: check whether he used the Vinted QR code. Pay the friend only once Vinted releases the £999. Amount owed to friend: to confirm, then log as a stock line. PS5 Digital bundle (787097862122784) was on NatWest current.
 - 01-12-2026: Vinted balance: £427.50 available (withdraw now), £2,392.50 pending = PS5 #1 £999 + friend's PS5 £999 + X-Mansion (clairsatch) £300 + GTA controller £94.50, so the friend's parcel is registered. eBay: £2,029.20 still on hold; eBay says the block lifts 5 days after delivery (delivered 28-11-2026), so about 03 to 05-12-2026.
+- 01-12-2026: friend's PS5 Pro sold through my Vinted for £999, all passed on to him (logged in [[Stock]] at £0 profit). Pay him when Vinted releases it.
