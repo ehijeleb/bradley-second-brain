@@ -219,3 +219,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 01-12-2026: friend's PS5 Pro sold through my Vinted for £999, all passed on to him (logged in [[Stock]] at £0 profit). Pay him when Vinted releases it.
 - 01-12-2026: Royal Mail confirms TN109205273GB (friend's PS5, Vinted label) received at Quorn Way Post Office, Coventry, on 30-11-2026. Vinted still shows only 'tracking code created'; contact Vinted support with the receipt if not updated by 03-12-2026.
 - 01-12-2026: PS5 Slim Digital (787097746608108) sold on Vinted to dunkydoo999 for £585 (£65.01 profit), with Electronics Verification: post to the Vinted verification hub with Vinted's label, sealed, within 5 working days.
+- 01-12-2026: Taylor Swift refunds landed on NatWest: £35.25 (earbud case, TS1334668) and £55.25 (Fate of Ophelia snow globe, TS1343164). Both marked returned in [[Stock]]. H&M £550.99 also in.
