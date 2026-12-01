@@ -26,7 +26,9 @@ Each week: watch the lecture (and the shorts), do every problem in the problem s
 
 ### Setup (01-12-2026 to 06-12-2026)
 - [x] Log in to [cs50.dev](https://cs50.dev) with GitHub and check the codespace opens
-- [ ] Open [cs50.me/cs50p](https://cs50.me/cs50p) and check the gradebook is empty for this term
+- [x] Open [cs50.me/cs50p](https://cs50.me/cs50p) and check the gradebook is empty for this term
+- [x] Join CS50 Python on submit.cs50.io (GitHub account bradleyduke48-creator)
+- [ ] Link your edX account on [cs50.me/cs50p](https://cs50.me/cs50p) (sign in to edX yourself; once linked it can't be changed, so use the edX account you want to keep)
 - [ ] Optional: register on edX for the verified certificate
 
 ### Week 0: Functions, Variables (07-12-2026 to 13-12-2026)
@@ -95,6 +97,7 @@ Suggestions only, picked to be useful for data analyst applications:
 ## Status log
 - 01-12-2026: hub created. Restarting CS50P from scratch (Discord server joined 07-09-2024; only the CS50 Python channels are set up). Plan written to finish by 25-04-2027.
 - 01-12-2026: codespace checked: fresh and empty (no old 2024 files), Python 3.15.2, check50 and submit50 installed.
+- 01-12-2026: gradebook showed "not enrolled" for this term. Joined CS50 Python on submit.cs50.io with GitHub account bradleyduke48-creator (0 submissions). cs50.me now asks to link an edX account: Bradley to do.
 
 ## Links
 - [[Skills Roadmap]] · [[Portfolio Projects]]
