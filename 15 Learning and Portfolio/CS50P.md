@@ -25,7 +25,7 @@ waiting_on:
 Each week: watch the lecture (and the shorts), do every problem in the problem set, run `check50` on each, then `submit50`. Tick the week when every problem shows 70%+ in the gradebook.
 
 ### Setup (01-12-2026 to 06-12-2026)
-- [ ] Log in to [cs50.dev](https://cs50.dev) with GitHub and check the codespace opens
+- [x] Log in to [cs50.dev](https://cs50.dev) with GitHub and check the codespace opens
 - [ ] Open [cs50.me/cs50p](https://cs50.me/cs50p) and check the gradebook is empty for this term
 - [ ] Optional: register on edX for the verified certificate
 
