@@ -116,7 +116,7 @@ Rule: pay each statement balance **in full** by the due date, so no interest. Be
 
 ### NatWest credit card (limit £3,704.10)
 - Statement date: ?  Payment due: ?  Direct debit for full balance: ?
-- Reselling charges: 24-11-2026 PS5 Pro 2TB £750.49 (PS Direct); 24-11-2026 PS5 Pro 2TB £789.99 (PS Direct, 19:31); 26-11-2026 PS5 Pro 2TB £789.99 (PS Direct, cancelled 30-11-2026, refund due about 14-12-2026); 28-11-2026 PS5 standard £519.99 (PS Direct). Total £2,850.46 (plus the 27-11 standard PS5 £519.99 if that was on this card too).
+- Reselling charges: 24-11-2026 PS5 Pro 2TB £750.49 (PS Direct); 24-11-2026 PS5 Pro 2TB £789.99 (PS Direct, 19:31); 26-11-2026 PS5 Pro 2TB £789.99 (PS Direct, cancelled, refunded to the card 01-12-2026); 27-11-2026 PS5 Slim £519.99 (PS Direct, sold); 28-11-2026 PS5 standard £519.99 (PS Direct). Total £2,850.46 (plus the 27-11 standard PS5 £519.99 if that was on this card too).
 - Plus everyday petrol and fast food.
 - 26-11-2026: card no longer shows in the NatWest app. NatWest had asked whether recent payments were fraudulent (Bradley said no, they were his reselling buys), then sent a notification about the card. To do: contact NatWest through the app chat or the number on the back of the card, and ask whether the card is blocked, replaced or closed, whether both PS5 payments went through, the balance, and the payment due date.
 - 26-11-2026: NatWest said they'll remove the blocks and reinstate the card (same card, so saved details should still work). Still to check: the card is back in the app, both PS5 payments went through, the balance and the payment due date.
@@ -148,6 +148,7 @@ One line per balance check, for the spending dashboard's savings page. Take the 
 - 24-11-2026 [saving:: Moneybox LISA] [balance:: 790.00]
 
 ## Status log
+- 01-12-2026: NatWest credit card shows both PS5 Slims (£519.99 x2) and the PS5 #4 refund (-£789.99) already credited. Two M&S £90 payments pending on this card (one cancelled order refunding). Reselling balance on the card about £2,580.46 before the second Slim is sold or returned.
 - 28-11-2026 (Bradley): rule from now: reselling stock goes only on the NatWest credit card (limit £3,704.10 on file, Bradley says about £3.8k). When the limit's used up, no more buying until sales pay it down. Pay the statement balance in full every month.
 - 28-11-2026 (Bradley): LISA stays at £50 a week + £500 a payday until 05-04-2027 (about £3,740 this tax year, under the £4,000 limit). From 06-04-2027, cut to about £333 a month so the year lands on £4,000.
 - 28-11-2026 (Bradley): plan to pay £1,500 off the accommodation debt once December pay and reselling money are in, after both credit cards are cleared.
