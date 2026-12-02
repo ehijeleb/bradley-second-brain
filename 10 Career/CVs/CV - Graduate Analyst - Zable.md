@@ -11,7 +11,7 @@ cv_version: CV - Graduate Analyst - Zable
 > **Based on:** [[CV-v7]] (grades match the transcript) plus the portfolio bullets in [[CV and Interview Prep]]. Nothing added that isn't in the vault.
 > **Main changes:** profile built around the advert's asks (loves numbers, hypothesis testing, presenting to senior leaders); statistics skills listed in full because the role grounds lending assumptions with modelling; business simulation kept for hypothesis testing on survey data.
 > **Fixed 02-12-2026:** removed the 2-day and 15% internship figures (not accurate, Bradley 02-12-2026) and reworded the dissertation data point to the true story (corrupted dataset rebuilt).
-> **Check before sending:** Bershka has no bullet points; add one only from what you actually do there. The interests line mentions reselling: keep it only if you're happy to talk about it.
+> **Check before sending:** The interests line mentions reselling: keep it only if you're happy to talk about it.
 
 ---
 
@@ -40,6 +40,8 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who loves worki
 - Checked general ledger data in Excel with pivot tables and VLOOKUP to find discrepancies, and recommended process improvements.
 
 **Sales Assistant, Bershka** | July 2026 to present
+- Train new starters and replenish the shop floor from the stockroom in a busy store.
+- Asked by management whether I'd like to step up to Visual Commercial Manager.
 
 ## Skills
 - **Statistics:** regression, GLMs, hypothesis testing, time series (ARIMA), survival analysis, experimental design

@@ -11,7 +11,7 @@ cv_version: CV - Junior Data Analyst - Investment Data Startup
 > **Based on:** [[CV-v7]] (grades match the transcript) plus the portfolio bullets in [[CV and Interview Prep]]. Nothing added that isn't in the vault.
 > **Main changes:** profile aimed at analysing data for investment decisions and learning in a team; Tableau projects first, as the advert stresses turning findings into clear insights; share price and business simulation projects cut to keep one page.
 > **Fixed 02-12-2026:** removed the 2-day and 15% internship figures (not accurate, Bradley 02-12-2026) and reworded the dissertation data point to the true story (corrupted dataset rebuilt).
-> **Check before sending:** Bershka has no bullet points; add one only from what you actually do there. 
+> **Check before sending:** 
 
 ---
 
@@ -40,6 +40,8 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who enjoys find
 - Checked general ledger data in Excel with pivot tables and VLOOKUP to find discrepancies, and recommended process improvements.
 
 **Sales Assistant, Bershka** | July 2026 to present
+- Train new starters and replenish the shop floor from the stockroom in a busy store.
+- Asked by management whether I'd like to step up to Visual Commercial Manager.
 
 ## Skills
 - **Data and analysis:** Excel (pivot tables, VLOOKUP, charts, dashboards), Python (pandas, NumPy, scikit-learn, Matplotlib), R, statistics (regression, hypothesis testing, time series)

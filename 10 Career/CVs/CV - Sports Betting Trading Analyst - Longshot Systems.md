@@ -11,7 +11,7 @@ cv_version: CV - Sports Betting Trading Analyst - Longshot Systems
 > **Based on:** [[CV-v7]] (grades match the transcript) plus the portfolio bullets in [[CV and Interview Prep]]. Nothing added that isn't in the vault.
 > **Main changes:** dissertation and betting maths up front; projects chosen for sport data analysis; profile mirrors "sports & betting market expert" without claiming betting experience you haven't told me about.
 > **Fixed 02-12-2026:** removed the 2-day and 15% internship figures (not accurate, Bradley 02-12-2026) and reworded the dissertation data point to the true story (corrupted dataset rebuilt).
-> **Check before sending:** Bershka has no bullet points; add one only from what you actually do there. Their top requirement is strong knowledge of betting markets (exchanges, sharp bookmakers, prediction markets). If you bet yourself or use exchanges, add it: the vault doesn't say.
+> **Check before sending:** Their top requirement is strong knowledge of betting markets (exchanges, sharp bookmakers, prediction markets). If you bet yourself or use exchanges, add it: the vault doesn't say.
 
 ---
 
@@ -40,6 +40,8 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who thinks abou
 - Checked general ledger data in Excel with pivot tables and VLOOKUP to find discrepancies, and recommended process improvements.
 
 **Sales Assistant, Bershka** | July 2026 to present
+- Train new starters and replenish the shop floor from the stockroom in a busy store.
+- Asked by management whether I'd like to step up to Visual Commercial Manager.
 
 ## Skills
 - **Betting maths:** bookmaker odds and implied probability, probability and statistical inference

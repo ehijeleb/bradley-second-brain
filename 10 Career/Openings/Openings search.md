@@ -97,6 +97,7 @@ views:
 - Claude can't submit applications or create accounts. Bradley applies.
 
 ## Status log
+- 02-12-2026: Adzuna and Reed API keys saved as Windows environment variables on Bradley's laptop (values not stored anywhere in the vault). Runs can use them after the Claude app restarts.
 - 02-12-2026: instructions expanded: sources in order, ATS and VC board searches, [[Target companies]] hit list, [[Experience bank]] as the only CV source, daily outreach suggestions into [[Outreach]].
 - 02-12-2026 run: 3 kept: investment data startup via GRB (8/10, closes 04-12-2026), Zable Graduate Analyst (7/10, larger than target size), Longshot Systems Sports Betting Trading Analyst (6/10). Skipped: ARQ Junior Data Analyst (needs 1 to 3 years, strong SQL and dbt, says US visa only), Mustard Systems Cricket Trader (needs deep cricket following and value betting, not evidenced), LiveScore Graduate Insights Analyst (closed 28-10-2026), Mustard graduate quant roles and Spotlight Sports Associate Data Analyst (no longer listed), Smartodds junior quant (needs an MSc).
 - 02-12-2026: moved to Bradley's own computer (local session), so the cloud Career chat isn't interrupted; cloud scheduled task switched off. CVs now named `CV - Role - Company`, not numbered.

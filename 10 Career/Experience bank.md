@@ -132,14 +132,19 @@ See [[What Gets International Graduates Hired]].
 - Full time, about 40 hours a week on a changing rota: weekends, late finishes up to 22:00, split shifts.
 - Customer-facing sales in a busy store.
 - Helped at another store (Bluewater) when needed.
-- **Still to add:** real examples (targets, busy periods, a difficult customer, any responsibilities like till, stock or training).
+- **Trains new starters** (Bradley, 02-12-2026).
+- **Stock replenishment:** picks stock in the stockroom to refill the shop floor. **Check:** what "pick 25" means (25 items, 25 lines, a target?).
+- **Does a bit of everything** across the shop floor, stockroom and tills.
+- **Till discrepancies at close:** when the till totals don't match at closing, he flags it to a manager to resolve.
+- **Unhappy customers:** deals with angry customers regularly and escalates to a manager when needed.
+- **Asked whether he'd like to become Visual Commercial Manager** (Bradley, 02-12-2026). **Check:** when, and whether he took it up.
 
 ### Finance Intern, USP College Finance Office (June to August 2023)
 - Reconciled **200+ accounts payable and receivable transactions a week** in line with internal controls and audit standards; found and fixed discrepancies or escalated them to his line manager.
 - Supported month-end close (journal entries, balance sheet reconciliations, accruals).
 - Checked general ledger data in Excel with pivot tables and VLOOKUP to find discrepancies; recommended process improvements.
 - Budget variance analyses, cash flow forecasts and management reporting packs.
-- **Removed 02-12-2026:** the "2-day reduction in reporting turnaround" and "15% cost reduction" on older CVs aren't accurate (Bradley). Never use them. **Check:** whether "200+ a week", "recommended process improvements" and the budget/forecast/reporting-pack work are accurate before using them.
+- **Removed 02-12-2026:** the "2-day reduction in reporting turnaround" and "15% cost reduction" on older CVs aren't accurate (Bradley). Never use them. Confirmed accurate (Bradley, 02-12-2026): 200+ a week, recommending process improvements, and the budget variance, forecast and reporting-pack work.
 
 ---
 
@@ -182,6 +187,7 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 | Initiative | Two self-taught dashboards; portfolio website; reselling |
 | Working with clients | Jigsaw24; energy project |
 | Teamwork and leadership | Football captain; cricket coaching; business simulation |
+| Leadership and trust at work | Bershka: trains new starters; asked to consider Visual Commercial Manager |
 | Resilience | The 2026 job hunt: final rounds, rejections, kept improving |
 | Shifts and flexibility | Bershka rota |
 
@@ -200,8 +206,9 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 ## Still to add (Bradley)
 Tell the Career chat and it'll be added here:
 - [ ] Any university projects not listed (the website has 8: which are they?)
-- [ ] Bershka examples: targets, busy periods, a difficult customer, responsibilities
-- [ ] Finance internship: which parts are accurate (200+ a week? process improvements? budget and forecast work?)
+- [x] Bershka examples (02-12-2026): training new starters, replenishment, till discrepancies, customers, Visual Commercial Manager offer
+- [ ] Bershka: what "pick 25" means; Visual Commercial Manager offer details
+- [x] Finance internship (02-12-2026): 200+ a week, process improvements, budget and forecast work are accurate
 - [x] Dissertation data story (02-12-2026): corrupted dataset rebuilt after FBref lost Opta data
 - [ ] Dissertation: were the 52 statistics from before each match or from the match itself?
 - [ ] Anything else: volunteering, societies, part-time jobs, awards, courses, languages, driving licence, other sports
