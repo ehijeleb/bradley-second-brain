@@ -21,6 +21,9 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV-v6 | 09-11-2026 | Sigma Labs graduate programme | [[CV-v6]] (Bradley Duke.pdf) |
 | CV-v7 | 12-11-2026 | ION / Datatech, Olivia's format | [[CV-v7]] (Bradley Duke CV.pdf) |
 | CV-v8 | 15-11-2026 | G MASS Graduate Underwriting Assistant Consultant | [[CV-v8]] (Exports/G MASS/Bradley Duke CV.pdf) |
+| CV - Junior Data Analyst - Investment Data Startup | 02-12-2026 | investment data startup via GRB (openings search) | [[CV - Junior Data Analyst - Investment Data Startup]] (Exports/Openings/Investment Data Startup/) |
+| CV - Graduate Analyst - Zable | 02-12-2026 | Zable Graduate Analyst (openings search) | [[CV - Graduate Analyst - Zable]] (Exports/Openings/Zable/) |
+| CV - Sports Betting Trading Analyst - Longshot Systems | 02-12-2026 | Longshot Systems (openings search) | [[CV - Sports Betting Trading Analyst - Longshot Systems]] (Exports/Openings/Longshot Systems/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.
@@ -57,6 +60,7 @@ Real examples to draw on for CVs and STAR answers. Only what actually happened, 
 - SQL, Excel and stats questions to practise: see [[Skills Roadmap]].
 
 ## Status log
+- 02-12-2026: three tailored CVs made by the openings search (see [[Openings search]]).
 - 16-11-2026: ION interview prep note and Excel practice workbook made.
 - 15-11-2026: CV-v8 and cover letter made for G MASS (PDFs in Exports/G MASS).
 - 13-11-2026: hub created
