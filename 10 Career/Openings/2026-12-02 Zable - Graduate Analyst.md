@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Graduate Analyst - Zable
-opening_status: to review
+opening_status: applied
 company_size:
 found: 2026-12-02
 ---
@@ -40,7 +40,8 @@ Yes, it's a graduate role with no experience asked for. But it pays well and wil
 
 ## Judgement calls and unverified
 - **Bigger than the target size:** it calls itself a fast-growth startup, but it is a profitable unicorn, so it's probably above the 10 to 250 people the search aims for. Included because the role fits so well.
-- Posting date unknown; it was found through Escape the City and confirmed live on Ashby on 02-12-2026.
+- Posted 28-08-2026 (Ashby job board data, checked 02-12-2026), so about 3 months old; still live with no closing date, so probably a rolling graduate intake. Found through Escape the City.
+- **Applied 02-12-2026:** see [[APP-010 Zable - Graduate Analyst]].
 
 ## Sources
 - [Zable: Graduate Analyst on Ashby](https://jobs.ashbyhq.com/Zable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20) (read 02-12-2026)
