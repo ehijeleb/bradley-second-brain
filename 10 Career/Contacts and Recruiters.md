@@ -16,12 +16,14 @@ status: active
 | Holly Dowd | GRB | Posted the Sigma Labs advert on GRB (job title not confirmed). LinkedIn: https://www.linkedin.com/in/holly-dowd-079576206/ | Found by Bradley via the GRB advert for [[APP-006 Sigma Labs - Data Tech Graduate Training Programme]], 15-11-2026 | 15-11-2026 (LinkedIn message asking about Sigma's later stages and interview prep) | Wait for her reply. Sigma has since rejected the application, so if she replies, ask about similar graduate schemes instead |
 | Oliver O'Brien | Hamilton Barnes (specialist tech recruitment consultancy, Liverpool Street) | Talent Acquisition Lead, hiring for Hamilton Barnes itself. Email oliver.obrien@hamilton-barnes.com (phone in his email) | Phone call 16-11-2026, then follow-up email ([[2026-11-16 Hamilton Barnes - Call Follow Up]]) | 24-11-2026 (rejection email, [[2026-11-24 Hamilton Barnes - Application outcome]]) | None. Details kept on file; could check in early 2027 ([[APP-008 Hamilton Barnes - Trainee Recruitment Consultant]]) |
 | Lauren Whitfield | GRB | Recruiter | Feedback on [[Money Buys Points]] for the Data School application | 24-09-2026 or later, exact date not known | Application submitted ([[APP-002 The Data School - Data School]]); next start date unsure |
+| Jake Sparshott | GRB | Consultant handling the Junior Data Analyst role at an investment data startup (named on GRB's advert) | Found via the GRB advert | 07-09-2026 (LinkedIn message asking for a quick chat about the role) | Reply not known. See [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]] |
 
 ## Notes
 - Recruiters not yet contacted, people to reach out to and message templates: [[Outreach]].
 - 
 
 ## Status log
+- 02-12-2026: added Jake Sparshott (GRB), messaged 07-09-2026 about APP-009.
 - 02-12-2026: Olivia Ross had no ION feedback. Email drafted asking for any feedback and future roles.
 - 24-11-2026: Oliver O'Brien (Hamilton Barnes) emailed the rejection for APP-008; keeping Bradley's details on file for the new year.
 - 23-11-2026: Oliver O'Brien (Hamilton Barnes) interview done, reply due 24-11-2026.

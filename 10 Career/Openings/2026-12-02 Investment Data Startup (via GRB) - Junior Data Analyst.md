@@ -6,17 +6,17 @@ role: Junior Data Analyst
 location: Soho, London (five days a week in the office)
 advert: https://www.grb.uk.com/graduate-jobs/junior-data-analyst-tech-startup-london-37791/
 closing_date: 2026-12-04
-deadline: 2026-12-04
+deadline:
 fit_score: 8
 cv_version: CV - Junior Data Analyst - Investment Data Startup
-opening_status: to review
+opening_status: applied
 company_size:
 found: 2026-12-02
 ---
 # Investment Data Startup (via GRB) - Junior Data Analyst
 
-> [!warning] Closes Friday 04-12-2026
-> Apply by then through GRB if you want it.
+> [!success] Already applied
+> Bradley had already applied through GRB and messaged Jake Sparshott on 07-09-2026. Logged as [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]].
 
 ## The company
 A central London tech and data startup spun out of an established investment firm (40+ years, global property portfolio), building data products to assess investment opportunities. The advert doesn't name it; GRB (Graduate Recruitment Bureau) is recruiting for it. Team led by a Head of Data, with data engineering, data science and analytics, and several graduates already. £35,000. ([GRB advert](https://www.grb.uk.com/graduate-jobs/junior-data-analyst-tech-startup-london-37791/), read 02-12-2026)

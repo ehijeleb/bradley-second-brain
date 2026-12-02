@@ -70,6 +70,7 @@ views:
 - [ ] Draft a target list of 10 to 15 less saturated employers (see "Suggesting companies")
 
 ## Waiting on
+- [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]]: applied via GRB (date not known), messaged Jake Sparshott 07-09-2026. Reply not known.
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
 ## Considered, not applied
@@ -83,6 +84,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 02-12-2026: logged APP-009, Junior Data Analyst at an unnamed investment data startup via GRB (fit 8/10). Bradley had already applied; date applied and CV used not known.
 - 02-12-2026: APP-001 ION counted as rejected by Bradley (Olivia had no feedback; no formal outcome). APP-007 G MASS dropped (no reply). BA apprenticeship and bet365 dropped, not logged. Internship figures (2-day reduction, 15% cost saving) removed from CVs and the Experience bank: not accurate.
 - 02-12-2026: added [[Experience bank]] (all experience in one place), [[Target companies]] and [[Outreach]] (recruiters, people to contact, message templates); openings search instructions expanded.
 - 02-12-2026: set up [[Openings search]]: a scheduled search (every 5 hours from 02-12-2026) for startup and smaller-company openings, each with a tailored CV. Claude never applies; Bradley does, then it's logged here.

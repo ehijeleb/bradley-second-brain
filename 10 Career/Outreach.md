@@ -46,7 +46,7 @@ Not yet contacted. Agencies get paid by employers, so they're free for Bradley.
 Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been sent.
 
 ### 02-12-2026
-1. **Jake Sparshott, GRB consultant** (named on GRB's advert for the investment data startup junior data analyst role, closes 04-12-2026; see [[2026-12-02 Investment Data Startup (via GRB) - Junior Data Analyst]]). Find him via his GRB profile page or LinkedIn search "Jake Sparshott GRB". Send after applying through GRB:
+1. ~~**Jake Sparshott, GRB consultant**~~ **Already done:** Bradley messaged him on LinkedIn on 07-09-2026 and applied (see [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]]). Original suggestion: **Jake Sparshott, GRB consultant** (named on GRB's advert for the investment data startup junior data analyst role, closes 04-12-2026; see [[2026-12-02 Investment Data Startup (via GRB) - Junior Data Analyst]]). Find him via his GRB profile page or LinkedIn search "Jake Sparshott GRB". Send after applying through GRB:
    > Hi Jake, I've just applied through GRB for the Junior Data Analyst role at the investment data startup in Soho. I'm a 2026 Maths and Sports Science graduate (High 2:1) who can start immediately and is happy to be in the office five days a week. I've built two published Tableau dashboards and a Premier League prediction model, and reconciled 200+ transactions a week in a finance internship. Happy to talk whenever suits. Thanks, Bradley
 2. **An analyst at Carnall Farrar, ideally a Nottingham Trent graduate** (live opening, closes 06-12-2026; see [[2026-12-02 Carnall Farrar - Analyst Graduate Programme]]). LinkedIn: search "Carnall Farrar", People tab, keywords "Analyst", then filter School: Nottingham Trent University (if none, anyone with Analyst in the title). Timing is tight, so apply first and use their answer at the assessment centre.
    > Hi [Name], I've applied for CF's Analyst programme (Technical Consulting) and noticed you're an analyst there. I'm a 2026 Maths and Sports Science graduate interested in health data. Would you be up for 10 minutes sometime on what the first year is really like and what makes people stand out at the assessment centre? No worries if you're busy. Thanks, Bradley
@@ -56,7 +56,7 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 ## Outreach log
 | Date | Who | Company | How | Next step |
 | --- | --- | --- | --- | --- |
-| | | | | |
+| 07-09-2026 | Jake Sparshott | GRB | LinkedIn message about the Junior Data Analyst role at the investment data startup | Reply not known; see [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]] |
 
 ## Sources (02-12-2026)
 - [Analysis Resource junior/graduate data analyst listing (Glassdoor)](https://www.glassdoor.co.uk/job-listing/junior-graduate-data-analyst-%E2%80%93-data-crm-agency-analysis-resource-JV_IC2671300_KO0,46_KE47,64.htm?jl=1005762327235)
@@ -64,5 +64,6 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 - [BettingJobs: Analytics and BI](https://www.bettingjobs.com/analytics-bi/) · [BetStaffing](https://betstaffing.com/) · [Eligo](https://www.eligo.co.uk/vertical_markets/igaming-recruitment-europe) · [Pentasia](https://www.pentasia.com/) · [Uniting Ambition](https://unitingambition.com/industries/gaming-gambling)
 
 ## Status log
+- 02-12-2026: Jake Sparshott suggestion marked done (Bradley messaged him 07-09-2026).
 - 02-12-2026: first 3 suggestions added (GRB's Jake Sparshott, a Carnall Farrar analyst, Longshot Systems team).
 - 02-12-2026: created with 8 recruiters, people-finding searches and message templates.
