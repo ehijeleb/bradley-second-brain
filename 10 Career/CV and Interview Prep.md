@@ -24,6 +24,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Junior Data Analyst - Investment Data Startup | 02-12-2026 | investment data startup via GRB (openings search) | [[CV - Junior Data Analyst - Investment Data Startup]] (Exports/Openings/Investment Data Startup/) |
 | CV - Graduate Analyst - Zable | 02-12-2026 | Zable Graduate Analyst (openings search) | [[CV - Graduate Analyst - Zable]] (Exports/Openings/Zable/) |
 | CV - Sports Betting Trading Analyst - Longshot Systems | 02-12-2026 | Longshot Systems (openings search) | [[CV - Sports Betting Trading Analyst - Longshot Systems]] (Exports/Openings/Longshot Systems/) |
+| CV - Analyst Graduate Programme - Carnall Farrar | 02-12-2026 | Carnall Farrar Analyst programme, Technical route (openings search), with cover letter | [[CV - Analyst Graduate Programme - Carnall Farrar]] (Exports/Openings/Carnall Farrar/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.

@@ -23,6 +23,13 @@ area: career
 | Stats Perform | Sports data (bigger company, London) | Betting integrity and data roles | Larger; only if role is graduate level |
 | Hudl / StatsBomb | Football data | Sports analytics | Not verified; check |
 
+## Found by the openings search
+| Company | What they do | Why | Notes |
+| --- | --- | --- | --- |
+| White Swan Data | Small quant and iGaming trading startup (London, in office) | Had a Junior Data Analyst role on trading data (removed 13-11-2026) | Wants strong SQL and Python; [Built In London](https://builtinlondon.uk/job/junior-data-analyst/12090184) |
+| DV Trading | Prop trading firm, 600+ people (London office) | Junior Trading Operations Analyst, London, open since 22-09-2026 | Larger than target; [Greenhouse](https://job-boards.greenhouse.io/dvtrading/jobs/4736720005) |
+| Carnall Farrar | Healthcare consultancy and data science (London) | Analyst graduate programme, closes 06-12-2026 | See [[2026-12-02 Carnall Farrar - Analyst Graduate Programme]] |
+
 ## Where startups list jobs (check every day)
 - **VC portfolio job boards:** Seedcamp talent portal (talent.seedcamp.com), Balderton careers portal, Venture Capital Careers (London startups).
 - **Startup job boards:** Welcome to the Jungle (Otta), Work In Startups, Wellfound (London), Escape the City, Built In London.
