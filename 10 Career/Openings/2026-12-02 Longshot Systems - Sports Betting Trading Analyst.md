@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 6
 cv_version: CV - Sports Betting Trading Analyst - Longshot Systems
-opening_status: to review
+opening_status: applied
 company_size: 11 to 50 (Indeed); about 14 (Built In)
 found: 2026-12-02
 ---
@@ -37,6 +37,8 @@ Possibly. It isn't labelled graduate, but asks for no years of experience. Profe
 
 ## How to apply
 Workable form via "Apply" on the advert. Process: 30-minute intro call, 90-minute technical interview, then an on-site assessment day (10:00 to 18:00) analysing data in Python. No cover letter mentioned.
+
+**Applied 02-12-2026:** see [[APP-012 Longshot Systems - Sports Betting Trading Analyst]].
 
 ## Judgement calls and unverified
 - Only in the office on Thursdays; hours 10:00 to 18:00, with some live-sport watching.
