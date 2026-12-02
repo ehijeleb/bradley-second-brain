@@ -1,0 +1,82 @@
+---
+type: area
+area: career
+status: active
+---
+# Openings search
+
+> [!info] What this is
+> A scheduled task fires into the Career chat every **Monday and Thursday at 07:40** and runs the instructions below: find openings at smaller companies and startups, check them, and get a tailored CV ready for each good one. **Claude never applies.** Bradley reviews each opening and applies himself, then tells the Career chat so it can be logged in [[Job Hunt]].
+> Set up 02-12-2026 at Bradley's request. Edit this note to change what Claude looks for.
+
+## Openings found
+```base
+filters:
+  and:
+    - file.inFolder("10 Career/Openings")
+    - opening_status != null
+views:
+  - type: table
+    name: To review
+    filters:
+      and:
+        - opening_status == "to review"
+    order:
+      - file.name
+      - company
+      - role
+      - fit_score
+      - deadline
+      - cv_version
+    sort:
+      - property: deadline
+        direction: ASC
+  - type: table
+    name: All
+    order:
+      - file.name
+      - company
+      - role
+      - fit_score
+      - opening_status
+      - deadline
+```
+
+## Instructions for Claude (each run)
+
+### 1. Get up to date
+- Pull `main`. Read [[Job Hunt]] (including "Rules for Claude", "Considered, not applied" and every note in `Applications/`), [[CV and Interview Prep]] (evidence bank, accuracy checks), the latest CV notes, [[Skills Roadmap]] and [[Portfolio Projects]].
+- Read the existing notes in this folder so nothing is suggested twice.
+
+### 2. Search
+- **Target roles (in order):** junior or graduate data analyst; BI or reporting analyst; trading operations or trading assistant; sports, performance or betting analytics; insights or commercial analyst; junior data scientist; operations analyst at a data-heavy company.
+- **Target employers:** startups and smaller companies, roughly 10 to 250 people, preferably venture-backed or fast-growing, in London or remote-first UK. Bonus for sport, betting and trading, fintech, insurtech, health and sports science. Avoid big household-name graduate schemes.
+- **Level:** graduate or 0 to 2 years' experience. Skip anything needing several years' experience, a specific certification he doesn't have, or a visa he doesn't need to worry about (he's UK-based).
+- **Where to look:** web search across startup job boards (for example Welcome to the Jungle/Otta, Work In Startups, Wellfound, Escape the City, Built In London), company careers pages, LinkedIn and Indeed listings, sports and betting tech companies.
+- **Verify every opening:** confirm it's currently open from at least one live listing (ideally the company's own page), with the URL. Note the closing date if stated. If you can't confirm it's open, don't include it. Cite sources.
+
+### 3. Pick
+- Score each with the "Assessing a job advert" rules in [[Job Hunt]]: honest fit score out of 10.
+- Keep only **fit 6/10 or higher**. Aim for **up to 5 openings per run**. Fewer is fine; never pad with weak ones.
+
+### 4. For each opening kept
+1. **Opening note** in this folder: `YYYY-MM-DD Company - Role.md` (date found), with these properties:
+   `type: reference`, `area: career`, `company`, `role`, `location`, `advert` (URL), `closing_date`, `deadline` (closing date if known, so it shows on [[Home]]), `fit_score`, `cv_version`, `opening_status: to review`, `company_size` (if known), `found: YYYY-MM-DD`.
+   Body: what the company does (2 lines, with source), why it fits, requirements he meets (with evidence), gaps (dealbreaker / address / learn), realistic graduate target?, how to apply (portal, email, questions asked), sources.
+2. **Tailored CV:** a new version `CV-vN` (next number after the highest existing), following "Rewriting CVs and cover letters" in [[Job Hunt]]: one page, only real experience, mirror the advert's terms where they genuinely match, respect the accuracy checks in [[CV and Interview Prep]]. Save the note as `10 Career/CV-vN.md` (with an "About this version" callout naming the opening) and a PDF in `10 Career/Exports/Openings/Company/Bradley Duke CV.pdf`. Add the row to the CV versions table in [[CV and Interview Prep]].
+3. **Cover letter** only if the application asks for one or it would clearly help: one page, each paragraph tied to the advert. Save beside the CV PDF. Otherwise draft 3 short answers to any application questions you can see.
+4. Flag judgement calls and anything you couldn't verify in the opening note.
+
+### 5. Finish
+- Add a dated line to this note's Status log: how many found, kept and why any were skipped.
+- **Do not** log anything in `Applications/` or the Live applications list. Only when Bradley says he's applied: log it with the next `APP-` ID, set the opening's `opening_status` to `applied`, and link the two.
+- If he says no to one: set `opening_status: skipped` and move it on.
+- Commit and push to `main`.
+- Reply in the Career chat with a short summary: each opening (company, role, fit, closing date, link) and where its CV is. Mention which closes soonest.
+
+## Limits
+- The cloud session's network blocks many job sites, so pages may only be checkable through web search. If an opening can't be verified, leave it out rather than guess.
+- Claude can't submit applications or create accounts. Bradley applies.
+
+## Status log
+- 02-12-2026: set up. Runs Monday and Thursday 07:40 via a scheduled task into the Career chat.
