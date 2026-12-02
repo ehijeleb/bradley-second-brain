@@ -33,7 +33,7 @@ Health is a bonus sector for you, and the Technical Consulting route is analytic
 - **Desirable, coding:** Python and R throughout the degree.
 
 ## Gaps
-- **SQL (desirable, matters for Technical):** learn. Basics only; finish the W3Schools course.
+- **SQL (desirable, matters for Technical):** learn. Basics only; W3Schools SQL course completed 02-12-2026. Next: practise on a real dataset.
 - **Computer science concepts (data structures, algorithms):** learn. Not on the CV; [[CS50P]] will help.
 - **Health industry experience:** address. None yet; rely on the degree and the clinical trial project. Year 3 offers a secondment for people without it.
 - **Start date June or September 2027:** decide whether a 2027 start suits you.

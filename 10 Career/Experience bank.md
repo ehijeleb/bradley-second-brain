@@ -160,12 +160,12 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 
 | Skill | Level | Evidence |
 | --- | --- | --- |
-| SQL course | in progress | W3Schools SQL tutorial |
+| SQL course | complete (02-12-2026) | W3Schools SQL tutorial |
 | CS50 | in progress | Harvard CS50 (**Check:** which course; list it once finished) |
 | Excel | strong for reconciliation and analysis | Internship, match dashboard, share price project. **Gaps found at ION (19-11-2026):** IF, filtering, explaining pivot tables. Practice workbooks in `10 Career/Exports/ION/` |
 | Python (pandas, NumPy, scikit-learn, Matplotlib) | strong | Degree, dissertation |
 | R / RStudio | strong | Jigsaw24, energy, time series, DoE |
-| SQL | basics | W3Schools course in progress |
+| SQL | basics | W3Schools SQL course completed 02-12-2026 (Bradley); no project using it yet |
 | Tableau | working | Two published dashboards, self-taught |
 | Statistica, Minitab, MATLAB, LaTeX, Dartfish | used at university | Projects above |
 | Statistics | strong | Regression (incl. LASSO, ridge, PCR, PLS), GLM, ANOVA, ARIMA, survival analysis, hypothesis testing, neural networks |
