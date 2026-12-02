@@ -9,7 +9,7 @@ closing_date: 2026-12-06
 deadline: 2026-12-06
 fit_score: 7
 cv_version: CV - Analyst Graduate Programme - Carnall Farrar
-opening_status: to review
+opening_status: applied
 company_size:
 found: 2026-12-02
 ---
@@ -58,6 +58,8 @@ Workable form: CV, cover letter, route choice (Management or Technical Consultin
 
 **Expected basic salary:** not given on the advert. Suggested £32,000 (or "£32,000 to £35,000, flexible") on 02-12-2026.
 **Notice period:** your Bershka notice period (check your contract).
+
+**Applied 02-12-2026:** see [[APP-011 Carnall Farrar - Analyst Graduate Programme]].
 
 ## Judgement calls and unverified
 - **Company size not verified.** It's a specialist consultancy, likely a few hundred people at most.

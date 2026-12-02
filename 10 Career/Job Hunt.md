@@ -84,6 +84,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 02-12-2026: logged APP-011 Carnall Farrar, Analyst Graduate Programme, Technical Consulting (applied 02-12-2026, fit 7/10, CV and cover letter). Next: numerical test if shortlisted; assessment centre 15 or 16 December 2026.
 - 02-12-2026: logged APP-010 Zable, Graduate Analyst (applied 02-12-2026, fit 7/10, CV - Graduate Analyst - Zable). Found by the openings search; advert first published 28-08-2026.
 - 02-12-2026: logged APP-009, Junior Data Analyst at an unnamed investment data startup via GRB (fit 8/10). Bradley had already applied; date applied and CV used not known.
 - 02-12-2026: APP-001 ION counted as rejected by Bradley (Olivia had no feedback; no formal outcome). APP-007 G MASS dropped (no reply). BA apprenticeship and bet365 dropped, not logged. Internship figures (2-day reduction, 15% cost saving) removed from CVs and the Experience bank: not accurate.
