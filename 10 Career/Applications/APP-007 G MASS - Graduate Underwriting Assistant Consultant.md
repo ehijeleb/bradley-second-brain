@@ -9,12 +9,12 @@ advert: https://apply.workable.com/g-mass/jobs/view/5B604F0071
 date_applied: 2026-11-15
 closing_date: 
 fit_score: 6
-stage: Applied
+stage: No response (dropped)
 cv_version: CV-v8
 cover_letter: yes
-next_step: Wait for G MASS's response. Read up on how Lloyd's works before any screening call.
+next_step: None. Bradley dropped it 02-12-2026 (no reply since applying 15-11-2026).
 deadline: 
-status: active
+status: done
 ---
 # APP-007 G MASS - Graduate Underwriting Assistant Consultant
 

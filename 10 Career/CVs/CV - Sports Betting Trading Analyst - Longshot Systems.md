@@ -10,6 +10,7 @@ cv_version: CV - Sports Betting Trading Analyst - Longshot Systems
 > **PDF:** `10 Career/Exports/Openings/Longshot Systems/CV - Sports Betting Trading Analyst - Longshot Systems.pdf` (made 02-12-2026 by the openings search).
 > **Based on:** [[CV-v7]] (grades match the transcript) plus the portfolio bullets in [[CV and Interview Prep]]. Nothing added that isn't in the vault.
 > **Main changes:** dissertation and betting maths up front; projects chosen for sport data analysis; profile mirrors "sports & betting market expert" without claiming betting experience you haven't told me about.
+> **Fixed 02-12-2026:** removed the 2-day and 15% internship figures (not accurate, Bradley 02-12-2026) and reworded the dissertation data point to the true story (corrupted dataset rebuilt).
 > **Check before sending:** Bershka has no bullet points; add one only from what you actually do there. Their top requirement is strong knowledge of betting markets (exchanges, sharp bookmakers, prediction markets). If you bet yourself or use exchanges, add it: the vault doesn't say.
 
 ---
@@ -24,7 +25,7 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who thinks abou
 ## Education
 **Nottingham Trent University** | BSc Mathematics and Sports Science | High 2:1 | 2023 to 2026
 - Relevant modules: Applied Statistics (First), Statistical Modelling (First), Performance Analysis (First), Probability and Statistical Inference (2:1), Mathematical Enterprise (2:1)
-- Dissertation, Beating the Bookies: built a model to predict Premier League match outcomes from three seasons of match data and 52 match statistics, compared its probabilities against bookmaker odds and tested its predictions over two live matchweeks. While checking the data, found and documented a previously unreported error in the source dataset.
+- Dissertation, Beating the Bookies: built a model to predict Premier League match outcomes from three seasons of match data and 52 match statistics, compared its probabilities against bookmaker odds and tested its predictions over two live matchweeks. When the dataset became corrupted and FBref lost access to Opta data, rebuilt it from several sources.
 
 **The Campion School** | A Levels: Mathematics (B), Biology (B), Physical Education (B) | 11 GCSEs (6 to 8), including Grade 8 Mathematics
 
@@ -35,9 +36,8 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who thinks abou
 
 ## Work experience
 **Finance Intern, USP College Finance Office** | June to August 2023
-- Reconciled 200+ accounts payable and receivable transactions every week and supported month-end close, contributing to a 2-day reduction in reporting turnaround.
+- Reconciled 200+ accounts payable and receivable transactions every week and supported month-end close.
 - Checked general ledger data in Excel with pivot tables and VLOOKUP to find discrepancies, and recommended process improvements.
-- Reviewed departmental spending to identify savings, achieving a 15% reduction in operational costs across four key areas.
 
 **Sales Assistant, Bershka** | July 2026 to present
 

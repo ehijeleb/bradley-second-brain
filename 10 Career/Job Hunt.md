@@ -66,16 +66,14 @@ views:
 - [x] **17-11-2026 (tonight):** numerical pop quiz in [[ION interview prep]], as Olivia suggested
 - [x] **18-11-2026 09:15:** Teams briefing with Olivia Ross (15 minutes).
 - [x] **19-11-2026 11:00:** ION online interview, Google Meet, about 30 minutes. Phone on silent, test connection and camera first ([[ION interview prep]])
-- [ ] **25-11-2026 (09:00 to 16:00):** call Olivia Ross back; she rang 24-11-2026, probably with ION's outcome ([[APP-001 ION Asset Architecture - Trading Operations Assistant]])
 - [ ] Excel gaps from the ION interview: IF, filtering, pivot tables (practice workbooks in `10 Career/Exports/ION/`). Needed for the on-site Excel task
 - [ ] Draft a target list of 10 to 15 less saturated employers (see "Suggesting companies")
 
 ## Waiting on
-- [[APP-001 ION Asset Architecture - Trading Operations Assistant]]: Round 1 done 19-11-2026. Olivia rang 24-11-2026 (missed); calling back 25-11-2026.
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
 ## Considered, not applied
-- British Airways, Data Science Apprentice, Heathrow (Level 6 BSc Data Science degree apprenticeship, £27,611, 3 years, start 01-09-2027, closes 19-11-2026). Fit 5/10: strong on skills, but a second bachelor's, and existing degree holders may not be eligible for apprenticeship funding. Bradley plans to apply on 19-11-2026 if eligible.
+- British Airways, Data Science Apprentice, Heathrow (Level 6 BSc Data Science degree apprenticeship, £27,611, 3 years, start 01-09-2027, closes 19-11-2026). Fit 5/10: strong on skills, but a second bachelor's, and existing degree holders may not be eligible for apprenticeship funding. Not applied: dropped by Bradley (02-12-2026).
 - Betway, Sports Trader (Esports), Gzira, Malta (hybrid, req JR13815). Fit 3/10.
 - Graduate Sports Data Scientist, Exeter (aggregator listing, thought to be ATASS Sports). The role turned out not to exist.
 - Suggested in the old project but no advert seen (Bradley confirmed 13-11-2026 he hasn't applied to any): Civil Service GSS Fast Stream, Sky, Lloyds, Revolut, Aon Catastrophe Modelling, Zurich, Babcock, Experian, Swiss Re, Hiscox.
@@ -85,6 +83,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 02-12-2026: APP-001 ION counted as rejected by Bradley (Olivia had no feedback; no formal outcome). APP-007 G MASS dropped (no reply). BA apprenticeship and bet365 dropped, not logged. Internship figures (2-day reduction, 15% cost saving) removed from CVs and the Experience bank: not accurate.
 - 02-12-2026: added [[Experience bank]] (all experience in one place), [[Target companies]] and [[Outreach]] (recruiters, people to contact, message templates); openings search instructions expanded.
 - 02-12-2026: set up [[Openings search]]: a scheduled search (every 5 hours from 02-12-2026) for startup and smaller-company openings, each with a tailored CV. Claude never applies; Bradley does, then it's logged here.
 - 13-11-2026: hub created

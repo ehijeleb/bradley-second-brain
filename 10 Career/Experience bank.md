@@ -56,7 +56,7 @@ area: career
 - Compared the model's probabilities with bookmaker odds (Bet365 and others).
 - **Live test:** placed real bets on its predictions over **two live matchweeks**. Result about **£85 profit** at £10 a game (Bradley, ION interview, 19-11-2026).
 - **Data problem solved:** the dataset was corrupted while being compiled (statistics overlapping, some missing). Spotted when checking the data before modelling. FBref had just lost its Opta data, so the dataset was rebuilt from several sources.
-- **Check:** CVs say he "found and documented a previously unreported data quality issue in the primary dataset". Confirm whether that's the same as the corruption story or a separate error in the source.
+- **Settled 02-12-2026:** the data story is the corruption and rebuild above. Don't use the older CV line "found and documented a previously unreported data quality issue".
 - **Check:** whether the 52 statistics were pre-match or from the match itself (it matters for how "predictive" the model is).
 
 ### Jigsaw24 work-like experience (2024 to 2026)
@@ -136,11 +136,10 @@ See [[What Gets International Graduates Hired]].
 
 ### Finance Intern, USP College Finance Office (June to August 2023)
 - Reconciled **200+ accounts payable and receivable transactions a week** in line with internal controls and audit standards; found and fixed discrepancies or escalated them to his line manager.
-- Supported month-end close (journal entries, balance sheet reconciliations, accruals), contributing to a **2-day reduction in reporting turnaround**.
+- Supported month-end close (journal entries, balance sheet reconciliations, accruals).
 - Checked general ledger data in Excel with pivot tables and VLOOKUP to find discrepancies; recommended process improvements.
-- Departmental spend review: **15% reduction in operational costs across four areas**.
 - Budget variance analyses, cash flow forecasts and management reporting packs.
-- **Check:** be ready to explain how the 2 days and the 15% came about, and one improvement he suggested.
+- **Removed 02-12-2026:** the "2-day reduction in reporting turnaround" and "15% cost reduction" on older CVs aren't accurate (Bradley). Never use them. **Check:** whether "200+ a week", "recommended process improvements" and the budget/forecast/reporting-pack work are accurate before using them.
 
 ---
 
@@ -149,6 +148,8 @@ See [[What Gets International Graduates Hired]].
 - **Football:** captain of a local football team. West Ham supporter.
 - **Basketball:** NBA fan, plays recreationally.
 - **Cricket:** youth cricket coach.
+- **Driving licence:** yes (Bradley, 02-12-2026).
+- **Availability:** can start immediately (Bradley, 02-12-2026).
 
 ---
 
@@ -157,6 +158,8 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 
 | Skill | Level | Evidence |
 | --- | --- | --- |
+| SQL course | in progress | W3Schools SQL tutorial |
+| CS50 | in progress | Harvard CS50 (**Check:** which course; list it once finished) |
 | Excel | strong for reconciliation and analysis | Internship, match dashboard, share price project. **Gaps found at ION (19-11-2026):** IF, filtering, explaining pivot tables. Practice workbooks in `10 Career/Exports/ION/` |
 | Python (pandas, NumPy, scikit-learn, Matplotlib) | strong | Degree, dissertation |
 | R / RStudio | strong | Jigsaw24, energy, time series, DoE |
@@ -186,6 +189,7 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 
 ## Careful with
 - **Grades:** use the table above. Older CVs (v1 to v6) overstate Mathematical Enterprise and Differential Equations, and list Medical Statistics.
+- **Made-up figures:** never use the internship's 2-day reduction or 15% saving.
 - **Seasons:** the dissertation used three seasons, not five (CV-v2 to v4 are wrong).
 - **SQL:** "basics / developing". Don't oversell.
 - **Money Buys Points stats** were done with Claude's help.
@@ -197,6 +201,7 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 Tell the Career chat and it'll be added here:
 - [ ] Any university projects not listed (the website has 8: which are they?)
 - [ ] Bershka examples: targets, busy periods, a difficult customer, responsibilities
-- [ ] Finance internship: how the 2 days and 15% came about; one improvement you suggested
-- [ ] Dissertation: the "unreported error" question above; pre-match or in-match statistics
+- [ ] Finance internship: which parts are accurate (200+ a week? process improvements? budget and forecast work?)
+- [x] Dissertation data story (02-12-2026): corrupted dataset rebuilt after FBref lost Opta data
+- [ ] Dissertation: were the 52 statistics from before each match or from the match itself?
 - [ ] Anything else: volunteering, societies, part-time jobs, awards, courses, languages, driving licence, other sports

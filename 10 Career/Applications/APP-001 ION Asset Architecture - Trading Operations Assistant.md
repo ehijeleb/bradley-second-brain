@@ -9,12 +9,12 @@ advert:
 date_applied: 
 closing_date: 
 fit_score: 8
-stage: Interview done, awaiting outcome
+stage: Rejected (assumed: no formal outcome)
 cv_version: CV-v7
 cover_letter: 
-next_step: Call Olivia Ross back Wed 25-11-2026 (she works 09:00 to 16:00). She rang 24-11-2026, probably with ION's outcome.
-deadline: 2026-11-25
-status: active
+next_step: None. Feedback and future roles email to Olivia drafted 02-12-2026.
+deadline: 
+status: done
 waiting_on: ION's decision via Olivia Ross (early next week)
 ---
 # APP-001 ION Asset Architecture - Trading Operations Assistant
@@ -73,5 +73,6 @@ Bradley Duke
 - 18-11-2026: Olivia's briefing (18-11-2026): interviewer Drish, Talent Acquisition, 30 minutes. Topics: CV and modules (trends in datasets), why ION when it's not analytical, the role and the business, numerical background, problem solving, quick-fire maths, sorting thousands of dates, currencies known, Excel functions and formulas. Excel task only at the face-to-face round. SQL trained on the job with shadowing.
 - 19-11-2026: Round 1 online interview with Drish (Talent Acquisition), 11:00. Drish will take it to the team; outcome to Olivia by early next week. Next stage would be on site. Debrief in [[ION interview prep]].
 - 24-11-2026: Olivia Ross rang; Bradley missed it (at the gym). Calling her back 25-11-2026.
+- By 02-12-2026: Bradley spoke to Olivia. She had no feedback from ION and wanted his. Bradley is counting it as a rejection for now (no formal outcome). Email asking for any feedback and future roles drafted.
 
 Back to [[Job Hunt]]

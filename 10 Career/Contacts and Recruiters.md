@@ -22,6 +22,7 @@ status: active
 - 
 
 ## Status log
+- 02-12-2026: Olivia Ross had no ION feedback. Email drafted asking for any feedback and future roles.
 - 24-11-2026: Oliver O'Brien (Hamilton Barnes) emailed the rejection for APP-008; keeping Bradley's details on file for the new year.
 - 23-11-2026: Oliver O'Brien (Hamilton Barnes) interview done, reply due 24-11-2026.
 - 22-11-2026: Oliver O'Brien (Hamilton Barnes) interview booked: Teams, Mon 23-11-2026 11:00 (Bradley replied 18-11-2026). Prep given in the Career chat.
