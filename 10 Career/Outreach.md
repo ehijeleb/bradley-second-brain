@@ -53,10 +53,13 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 3. **Someone in Longshot Systems' modelling or trading team** (live Sports Betting Trading Analyst role; see [[2026-12-02 Longshot Systems - Sports Betting Trading Analyst]]). LinkedIn: search "Longshot Systems", People tab, keywords "trading" or "analyst". It's a team of about 14, so a short, specific note stands out.
    > Hi [Name], I'm a 2026 Maths and Sports Science graduate interested in Longshot's Sports Betting Trading Analyst role. For my dissertation I built a neural network for Premier League results, compared its probabilities with bookmaker odds and tested it with real bets over two matchweeks. I'd love to hear what separates a good trading analyst at Longshot before I apply. Thanks, Bradley
 
+### Chase for Jake Sparshott (GRB), drafted 02-12-2026
+> Hi Jake, I messaged you in September about the Junior Data Analyst role at the investment data startup in Soho, and I see it's still advertised until Friday. I'm still very interested: I can start immediately and work five days a week in the office. Since then I've published a second Tableau dashboard and kept building my Python and SQL. Is the role still open, and is there anything else I can send you? Thanks, Bradley
+
 ## Outreach log
 | Date | Who | Company | How | Next step |
 | --- | --- | --- | --- | --- |
-| 07-09-2026 | Jake Sparshott | GRB | LinkedIn message about the Junior Data Analyst role at the investment data startup | Reply not known; see [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]] |
+| 07-09-2026 | Jake Sparshott | GRB | LinkedIn message about the Junior Data Analyst role at the investment data startup | No reply. Chase drafted 02-12-2026; see [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]] |
 
 ## Sources (02-12-2026)
 - [Analysis Resource junior/graduate data analyst listing (Glassdoor)](https://www.glassdoor.co.uk/job-listing/junior-graduate-data-analyst-%E2%80%93-data-crm-agency-analysis-resource-JV_IC2671300_KO0,46_KE47,64.htm?jl=1005762327235)

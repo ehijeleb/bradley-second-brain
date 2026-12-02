@@ -70,7 +70,7 @@ views:
 - [ ] Draft a target list of 10 to 15 less saturated employers (see "Suggesting companies")
 
 ## Waiting on
-- [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]]: applied via GRB (date not known), messaged Jake Sparshott 07-09-2026. Reply not known.
+- [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]]: applied via GRB (date not known), messaged Jake Sparshott 07-09-2026, no reply. Chase by 04-12-2026, when the advert closes.
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
 ## Considered, not applied
