@@ -85,6 +85,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 02-12-2026: added [[Experience bank]] (all experience in one place), [[Target companies]] and [[Outreach]] (recruiters, people to contact, message templates); openings search instructions expanded.
 - 02-12-2026: set up [[Openings search]]: a scheduled search (every 5 hours from 02-12-2026) for startup and smaller-company openings, each with a tailored CV. Claude never applies; Bradley does, then it's logged here.
 - 13-11-2026: hub created
 - 13-11-2026: logged APP-001 ION Asset Architecture (via Datatech), Trading Operations Assistant, stage Recruiter screening. More applications still to add.
@@ -138,6 +139,7 @@ For each: the likely role type, why it could suit him, and how competitive it's 
 **Accuracy:** schemes, deadlines and hiring change often. Search the web for current openings, deadlines and company details before recommending, and cite sources. Never present a role as open unless you've confirmed it.
 
 ### Rewriting CVs and cover letters
+- Start from [[Experience bank]], the full record of everything Bradley has done. Add anything new he tells you there first.
 - Base every change on his real experience. Never invent achievements, skills, qualifications or metrics. If a requirement isn't evidenced, say so rather than writing it in.
 - Mirror the advert's key terms where they genuinely match.
 - Lead with the most relevant evidence; cut or shorten what doesn't support the role.

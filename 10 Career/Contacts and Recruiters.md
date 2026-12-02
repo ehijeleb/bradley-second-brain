@@ -18,6 +18,7 @@ status: active
 | Lauren Whitfield | GRB | Recruiter | Feedback on [[Money Buys Points]] for the Data School application | 24-09-2026 or later, exact date not known | Application submitted ([[APP-002 The Data School - Data School]]); next start date unsure |
 
 ## Notes
+- Recruiters not yet contacted, people to reach out to and message templates: [[Outreach]].
 - 
 
 ## Status log

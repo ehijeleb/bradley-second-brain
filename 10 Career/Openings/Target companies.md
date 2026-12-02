@@ -1,0 +1,42 @@
+---
+type: reference
+area: career
+---
+# Target companies
+
+> [!info] What this is
+> A hit list of smaller companies and startups whose **own careers pages** each openings run checks, because startups often don't advertise on big job boards. Built 02-12-2026 from web searches; **none of these are confirmed openings**. Each run checks the careers page and only creates an opening if a suitable role is live.
+> Add or remove companies freely. Mark any Bradley doesn't want with ~~strikethrough~~.
+
+## Sports data, betting and trading (best fit)
+| Company | What they do | Why | Notes |
+| --- | --- | --- | --- |
+| Ion Asset Architecture | Sports trading (London) | Already in process | [[APP-001 ION Asset Architecture - Trading Operations Assistant]]. Don't re-suggest |
+| Longshot Systems | Sports betting modelling (London) | Has hired graduate ML researchers and trading analysts | Strong maths wanted |
+| Starlizard | Sports betting consultancy (London) | Has hired maths and stats graduates (2:1+) | Roles like bet execution |
+| Spotlight Sports Group | Sports data and content (London) | Entry-level associate data analyst role seen mid 2026 | Hybrid |
+| Football Radar | Football analytics (London) | Has run graduate data scientist roles | Last seen closed 05-2025 |
+| Smartodds | Sports modelling (London) | Sports statistics | Not verified this time; check careers page |
+| Twenty First Group | Sports data consultancy (London) | Small, analytics-led | Not verified; check |
+| Mustard Systems | Sports betting modelling (London) | Quant / trading | Not verified; check |
+| Lacerta Sports | Sportsbook (London) | Has run graduate sportsbook operations roles | Check |
+| Stats Perform | Sports data (bigger company, London) | Betting integrity and data roles | Larger; only if role is graduate level |
+| Hudl / StatsBomb | Football data | Sports analytics | Not verified; check |
+
+## Where startups list jobs (check every day)
+- **VC portfolio job boards:** Seedcamp talent portal (talent.seedcamp.com), Balderton careers portal, Venture Capital Careers (London startups).
+- **Startup job boards:** Welcome to the Jungle (Otta), Work In Startups, Wellfound (London), Escape the City, Built In London.
+- **Graduate boards with small employers:** GRB (grb.uk.com, already a contact), Milkround, TargetJobs, Gradcracker, Bright Network.
+- **Applicant tracking systems** (where startups host their own job pages): search `site:jobs.ashbyhq.com`, `site:boards.greenhouse.io`, `site:jobs.lever.co`, `site:apply.workable.com`, `site:*.teamtailor.com` plus the role and "London".
+- **Betting and gaming:** BettingJobs (Analytics and BI section).
+
+## Sources (02-12-2026)
+- [Gradcracker: Starlizard](https://www.gradcracker.com/search/all-disciplines/graduate-jobs-in-london-with-starlizard)
+- [TargetJobs: Longshot Systems graduate ML researcher](https://targetjobs.co.uk/jobs/graduate-machine-learning-researcher-253995)
+- [Spotlight Sports Group: Associate Data Analyst](https://apply.workable.com/spotlightsportsgroup/jobs/view/46A8EBE8B7.md)
+- [TargetJobs: Football Radar graduate football data scientist](https://targetjobs.co.uk/jobs/graduate-football-data-scientist-174342)
+- [Gradcracker: Lacerta Sports](https://www.gradcracker.com/search/computing-technology/graduate-jobs-in-london-with-lacerta-sports)
+- [Bright Network: Stats Perform](https://www.brightnetwork.co.uk/graduate-jobs/stats-perform/betting-performance-integrity-analyst-2025)
+- [Seedcamp jobs](https://seedcamp.com/jobs/) · [Balderton careers portal](https://www.balderton.com/news/new-careers-portal-launches-at-balderton/) · [Venture Capital Careers: London startups](https://venturecapitalcareers.com/jobs/locations/london-eng-united-kingdom/startup)
+- [We Are Founders: where to find early-stage startup jobs in the UK](https://www.wearefounders.uk/eight-places-to-find-early-stage-startup-jobs-in-the-uk-and-what-each-is-actually-good-for/)
+- [BettingJobs: Analytics and BI](https://www.bettingjobs.com/analytics-bi/)

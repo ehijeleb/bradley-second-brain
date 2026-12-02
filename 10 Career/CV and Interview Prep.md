@@ -35,6 +35,7 @@ Name each version so applications can record which one was used (`cv_version` on
 - Datatech application message, drafted 01-11-2026: in [[APP-001 ION Asset Architecture - Trading Operations Assistant]].
 
 ## Evidence bank
+The full, up-to-date record is now [[Experience bank]]. The list below is the original summary.
 Real examples to draw on for CVs and STAR answers. Only what actually happened, with figures where Bradley has them.
 - **Degree (Maths and Sports Science):** modules, dissertation or projects, methods and tools used, results.
 - **Bershka:** customer service, sales, targets, teamwork, handling pressure.

@@ -45,15 +45,27 @@ views:
 ## Instructions for Claude (each run)
 
 ### 1. Get up to date
-- Pull `main`. Read [[Job Hunt]] (including "Rules for Claude", "Considered, not applied" and every note in `Applications/`), [[CV and Interview Prep]] (evidence bank, accuracy checks), the latest CV notes, [[Skills Roadmap]] and [[Portfolio Projects]].
+- Pull `main`. Read [[Experience bank]] first: it's the full record of everything Bradley has done and the only source for CVs. Then [[Job Hunt]] (including "Rules for Claude", "Considered, not applied" and every note in `Applications/`), [[CV and Interview Prep]] (accuracy checks), [[Target companies]] and [[Outreach]].
 - Read the existing notes in this folder so nothing is suggested twice.
 
 ### 2. Search
-- **Target roles (in order):** junior or graduate data analyst; BI or reporting analyst; trading operations or trading assistant; sports, performance or betting analytics; insights or commercial analyst; junior data scientist; operations analyst at a data-heavy company.
-- **Target employers:** startups and smaller companies, roughly 10 to 250 people, preferably venture-backed or fast-growing, in London or remote-first UK. Bonus for sport, betting and trading, fintech, insurtech, health and sports science. Avoid big household-name graduate schemes.
-- **Level:** graduate or 0 to 2 years' experience. Skip anything needing several years' experience, a specific certification he doesn't have, or a visa he doesn't need to worry about (he's UK-based).
-- **Where to look:** web search across startup job boards (for example Welcome to the Jungle/Otta, Work In Startups, Wellfound, Escape the City, Built In London), company careers pages, LinkedIn and Indeed listings, sports and betting tech companies.
-- **Verify every opening:** confirm it's currently open from at least one live listing (ideally the company's own page), with the URL. Note the closing date if stated. If you can't confirm it's open, don't include it. Cite sources.
+**What to look for**
+- **Roles (in order):** junior or graduate data analyst; BI, reporting or MI analyst; trading operations / trading assistant / bet execution; sports, performance or betting analytics; insights or commercial analyst; operations or data quality analyst; junior data scientist; analyst at a sports or betting data company.
+- **Employers:** startups and smaller companies, roughly 10 to 250 people, preferably venture-backed or growing, in London or remote-first UK. Bonus for sport, betting and trading, fintech, insurtech, health and sports science, data consultancies. Avoid big household-name graduate schemes.
+- **Level:** graduate or 0 to 2 years. Skip roles needing several years' experience or skills he doesn't have (check [[Experience bank]]).
+
+**Where to look, in this order each run**
+1. **Job APIs, if set up** on this computer as environment variables (`ADZUNA_APP_ID` + `ADZUNA_APP_KEY`, `REED_API_KEY`): query them for the roles above in London, posted in the last 7 days. Never print, save or commit the keys.
+2. **[[Target companies]]:** open each company's careers page and look for suitable roles. Rotate if the list is long: at least 5 companies per run, all of them over a day.
+3. **Startup job hosts:** web searches like `site:jobs.ashbyhq.com "data analyst" London`, `site:boards.greenhouse.io "junior analyst" London`, `site:jobs.lever.co "graduate" analyst London`, `site:apply.workable.com "data analyst" London`, `site:teamtailor.com analyst London`.
+4. **VC portfolio boards:** Seedcamp talent portal, Balderton careers portal, Venture Capital Careers (London startups).
+5. **Startup and graduate boards:** Welcome to the Jungle (Otta), Work In Startups, Wellfound, Escape the City, Built In London, GRB, Milkround, TargetJobs, Gradcracker, Bright Network.
+6. **Sports and betting:** BettingJobs (Analytics and BI), company careers pages of sports data firms found along the way.
+7. **General search** with phrases like "graduate data analyst startup London", "junior analyst sports data London", "trading assistant graduate London", "entry level analyst fintech startup London".
+
+**Grow the hit list:** any promising small company found along the way (even with no suitable role yet) goes into [[Target companies]] with one line on what it does and a source.
+
+**Verify every opening:** open the live listing, ideally on the company's own page or ATS. Note the URL, posting date if shown, and closing date. Skip anything that looks closed, older than about 6 weeks with no closing date, or a repost by an agency with no employer named. If it can't be verified, leave it out. Cite sources.
 
 ### 3. Pick
 - Score each with the "Assessing a job advert" rules in [[Job Hunt]]: honest fit score out of 10.
@@ -63,11 +75,15 @@ views:
 1. **Opening note** in this folder: `YYYY-MM-DD Company - Role.md` (date found), with these properties:
    `type: reference`, `area: career`, `company`, `role`, `location`, `advert` (URL), `closing_date`, `deadline` (closing date if known, so it shows on [[Home]]), `fit_score`, `cv_version`, `opening_status: to review`, `company_size` (if known), `found: YYYY-MM-DD`.
    Body: what the company does (2 lines, with source), why it fits, requirements he meets (with evidence), gaps (dealbreaker / address / learn), realistic graduate target?, how to apply (portal, email, questions asked), sources.
-2. **Tailored CV, named by role and company, not by number:** `CV - Role - Company` (for example `CV - Junior Data Analyst - Acme`). Follow "Rewriting CVs and cover letters" in [[Job Hunt]]: one page, only real experience, mirror the advert's terms where they genuinely match, respect the accuracy checks in [[CV and Interview Prep]]. Save the note as `10 Career/CVs/CV - Role - Company.md` (with an "About this version" callout linking the opening) and a PDF named the same way in `10 Career/Exports/Openings/Company/`. Put the CV name in the opening's `cv_version`. Add the row to the CV versions table in [[CV and Interview Prep]]. Make the PDF with whatever works on the computer (for example Python, or Word); if nothing does, save a .docx and say so.
+2. **Tailored CV, named by role and company, not by number:** `CV - Role - Company` (for example `CV - Junior Data Analyst - Acme`). Build it from [[Experience bank]] only, choosing the projects and wording that best match the advert. Follow "Rewriting CVs and cover letters" in [[Job Hunt]]: one page, only real experience, nothing marked **Check** in the bank, mirror the advert's terms where they genuinely match, respect the accuracy checks in [[CV and Interview Prep]]. Save the note as `10 Career/CVs/CV - Role - Company.md` (with an "About this version" callout linking the opening) and a PDF named the same way in `10 Career/Exports/Openings/Company/`. Put the CV name in the opening's `cv_version`. Add the row to the CV versions table in [[CV and Interview Prep]]. Make the PDF with whatever works on the computer (for example Python, or Word); if nothing does, save a .docx and say so.
 3. **Cover letter** only if the application asks for one or it would clearly help: one page, each paragraph tied to the advert. Save beside the CV PDF. Otherwise draft 3 short answers to any application questions you can see.
 4. Flag judgement calls and anything you couldn't verify in the opening note.
 
-### 5. Finish
+### 5. Outreach (once a day: the first run after 08:00)
+- Add up to 3 suggestions to [[Outreach]]: a recruiter worth contacting, or a type of person at a company with a live opening (with the exact LinkedIn search to find them) and a tailored draft message. Use only public information: company, role title, public posts. Don't collect personal contact details.
+- If a recruiter or agency turns up that fits (data, analytics, betting, graduate), add it to the recruiters table with a source.
+
+### 6. Finish
 - Add a dated line to this note's Status log: how many found, kept and why any were skipped.
 - **Do not** log anything in `Applications/` or the Live applications list. Only when Bradley says he's applied: log it with the next `APP-` ID, set the opening's `opening_status` to `applied`, and link the two.
 - If he says no to one: set `opening_status: skipped` and move it on.
@@ -81,6 +97,7 @@ views:
 - Claude can't submit applications or create accounts. Bradley applies.
 
 ## Status log
+- 02-12-2026: instructions expanded: sources in order, ATS and VC board searches, [[Target companies]] hit list, [[Experience bank]] as the only CV source, daily outreach suggestions into [[Outreach]].
 - 02-12-2026 run: 3 kept: investment data startup via GRB (8/10, closes 04-12-2026), Zable Graduate Analyst (7/10, larger than target size), Longshot Systems Sports Betting Trading Analyst (6/10). Skipped: ARQ Junior Data Analyst (needs 1 to 3 years, strong SQL and dbt, says US visa only), Mustard Systems Cricket Trader (needs deep cricket following and value betting, not evidenced), LiveScore Graduate Insights Analyst (closed 28-10-2026), Mustard graduate quant roles and Spotlight Sports Associate Data Analyst (no longer listed), Smartodds junior quant (needs an MSc).
 - 02-12-2026: moved to Bradley's own computer (local session), so the cloud Career chat isn't interrupted; cloud scheduled task switched off. CVs now named `CV - Role - Company`, not numbered.
 - 02-12-2026: changed to every 5 hours, every day, at Bradley's request. No summary after each run; openings and CVs sent when he asks.
