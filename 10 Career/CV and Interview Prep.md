@@ -62,6 +62,7 @@ Real examples to draw on for CVs and STAR answers. Only what actually happened, 
 - SQL, Excel and stats questions to practise: see [[Skills Roadmap]].
 
 ## Status log
+- 02-12-2026: Carnall Farrar, Zable and Longshot CVs made ATS-friendlier: advert keywords added (only where evidenced), standard date format, ligatures off in the PDFs. Tip: upload files named `Bradley Duke CV - Company.pdf`.
 - 02-12-2026: three tailored CVs made by the openings search (see [[Openings search]]).
 - 16-11-2026: ION interview prep note and Excel practice workbook made.
 - 15-11-2026: CV-v8 and cover letter made for G MASS (PDFs in Exports/G MASS).
