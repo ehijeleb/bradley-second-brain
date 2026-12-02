@@ -57,7 +57,7 @@ views:
 ```
 
 ## Next actions
-- [ ] Review new openings in [[Openings search]] (found Mondays and Thursdays, each with a tailored CV ready)
+- [ ] Review new openings in [[Openings search]] (searched every 5 hours, each with a tailored CV ready; ask the Career chat to send them)
 - [x] **Today (13-11-2026):** Betway's 2-week window ends. If no contact, mark [[APP-003 Betway - Junior Data Scientist]] Rejected
 - [x] **By 14-11-2026:** play the Equalture games for [[APP-006 Sigma Labs - Data Tech Graduate Training Programme]] (30 to 40 mins, one attempt)
 - [ ] Fix module grades across CVs, and change "five seasons" to three in CV-v2, v3 and v4 (see "Accuracy checks" in [[CV and Interview Prep]])
@@ -85,7 +85,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
-- 02-12-2026: set up [[Openings search]]: a twice-weekly scheduled search for startup and smaller-company openings, each with a tailored CV. Claude never applies; Bradley does, then it's logged here.
+- 02-12-2026: set up [[Openings search]]: a scheduled search (every 5 hours from 02-12-2026) for startup and smaller-company openings, each with a tailored CV. Claude never applies; Bradley does, then it's logged here.
 - 13-11-2026: hub created
 - 13-11-2026: logged APP-001 ION Asset Architecture (via Datatech), Trading Operations Assistant, stage Recruiter screening. More applications still to add.
 - 13-11-2026: logged APP-002 The Data School, stage Applied. Date applied not known yet.

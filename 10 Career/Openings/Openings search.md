@@ -6,7 +6,7 @@ status: active
 # Openings search
 
 > [!info] What this is
-> A scheduled task fires into the Career chat every **Monday and Thursday at 07:40** and runs the instructions below: find openings at smaller companies and startups, check them, and get a tailored CV ready for each good one. **Claude never applies.** Bradley reviews each opening and applies himself, then tells the Career chat so it can be logged in [[Job Hunt]].
+> A scheduled task fires into the Career chat **every 5 hours, every day** and runs the instructions below: find openings at smaller companies and startups, check them, and get a tailored CV ready for each good one. **Claude never applies.** Bradley reviews each opening and applies himself, then tells the Career chat so it can be logged in [[Job Hunt]].
 > Set up 02-12-2026 at Bradley's request. Edit this note to change what Claude looks for.
 
 ## Openings found
@@ -57,7 +57,7 @@ views:
 
 ### 3. Pick
 - Score each with the "Assessing a job advert" rules in [[Job Hunt]]: honest fit score out of 10.
-- Keep only **fit 6/10 or higher**. Aim for **up to 5 openings per run**. Fewer is fine; never pad with weak ones.
+- Keep only **fit 6/10 or higher**. Aim for **up to 5 new openings per run**. Runs are frequent, so most will find only a few, or none: that's fine. Fewer is fine; never pad with weak ones.
 
 ### 4. For each opening kept
 1. **Opening note** in this folder: `YYYY-MM-DD Company - Role.md` (date found), with these properties:
@@ -72,11 +72,13 @@ views:
 - **Do not** log anything in `Applications/` or the Live applications list. Only when Bradley says he's applied: log it with the next `APP-` ID, set the opening's `opening_status` to `applied`, and link the two.
 - If he says no to one: set `opening_status: skipped` and move it on.
 - Commit and push to `main`.
-- Reply in the Career chat with a short summary: each opening (company, role, fit, closing date, link) and where its CV is. Mention which closes soonest.
+- Don't send a summary after a scheduled run: end with one short line (for example "Openings run: 2 new, 6 to review"). If nothing new turned up, say so in that line.
+- **When Bradley asks for them:** send the CV PDFs (and any cover letters) as files in the Career chat, and give the details of each "to review" opening: company and what it does, role, fit and why, closing date (soonest first), link, how to apply, and anything to check.
 
 ## Limits
 - The cloud session's network blocks many job sites, so pages may only be checkable through web search. If an opening can't be verified, leave it out rather than guess.
 - Claude can't submit applications or create accounts. Bradley applies.
 
 ## Status log
+- 02-12-2026: changed to every 5 hours, every day, at Bradley's request. No summary after each run; openings and CVs sent when he asks.
 - 02-12-2026: set up. Runs Monday and Thursday 07:40 via a scheduled task into the Career chat.
