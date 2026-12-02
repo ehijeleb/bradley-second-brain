@@ -194,7 +194,7 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 - **Grades:** use the table above. Older CVs (v1 to v6) overstate Mathematical Enterprise and Differential Equations, and list Medical Statistics.
 - **Made-up figures:** never use the internship's 2-day reduction or 15% saving.
 - **Seasons:** the dissertation used three seasons, not five (CV-v2 to v4 are wrong).
-- **SQL:** "basics / developing". Don't oversell.
+- **SQL:** on CVs write "SQL (W3Schools SQL course completed)", not "basics" (Bradley, 02-12-2026). Don't claim more than the course: no commercial or project SQL yet.
 - **Money Buys Points stats** were done with Claude's help.
 - **Graduates dashboard** uses synthetic data.
 

@@ -46,7 +46,7 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who loves numbe
 
 ## Skills
 - **Statistics and modelling:** hypothesis testing, regression, GLMs, predictive modelling, machine learning (neural networks), time series (ARIMA), survival analysis, experimental design
-- **Tools:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, Excel (pivot tables, VLOOKUP, financial modelling), Tableau; SQL (basics; W3Schools SQL course completed)
+- **Tools:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, Excel (pivot tables, VLOOKUP, financial modelling), Tableau; SQL (W3Schools SQL course completed)
 - **Communication:** presenting findings and written reports for non-specialists (industry partner project, Tableau dashboards)
 - **Also:** Minitab, Statistica, MATLAB, LaTeX, Microsoft Office
 

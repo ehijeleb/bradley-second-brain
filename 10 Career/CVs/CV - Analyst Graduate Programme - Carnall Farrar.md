@@ -44,7 +44,7 @@ Mathematics and Sports Science graduate (High 2:1, Nottingham Trent, 2026) who e
 - Checked general ledger data in Excel with pivot tables and VLOOKUP and recommended process improvements; supported budget variance analysis, cash flow forecasts and management reporting packs.
 
 ## Skills
-- **Data analysis and coding:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, SQL (basics; W3Schools SQL course completed), Excel (pivot tables, VLOOKUP), Minitab, Statistica
+- **Data analysis and coding:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, SQL (W3Schools SQL course completed), Excel (pivot tables, VLOOKUP), Minitab, Statistica
 - **Statistics:** regression (including LASSO and ridge), GLMs, ANOVA, survival analysis, time series, hypothesis testing
 - **Visualisation and communication:** interactive visualisations in Tableau (two published dashboards), PowerPoint, Word, Excel charts; written client reports and presentations for non-specialists; team-working in a group business simulation
 

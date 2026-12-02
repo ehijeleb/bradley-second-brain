@@ -46,7 +46,7 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026) who thinks abou
 
 ## Skills
 - **Sports betting:** bookmaker odds and implied probability, comparing model probabilities with the market, live testing over two matchweeks
-- **Data analysis:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, Excel, Tableau; SQL (basics; W3Schools SQL course completed)
+- **Data analysis:** Python (pandas, NumPy, scikit-learn, Matplotlib), R, Excel, Tableau; SQL (W3Schools SQL course completed)
 - **Quantitative analysis and statistical modelling:** regression, GLMs, time series, probability and statistical inference, neural networks
 - **Communication and teamwork:** written technical reports for non-specialists; football team captain
 - **Also:** Minitab, Statistica, MATLAB, LaTeX
