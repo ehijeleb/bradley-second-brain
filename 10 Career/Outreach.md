@@ -54,7 +54,7 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
    > Hi [Name], I'm a 2026 Maths and Sports Science graduate interested in Longshot's Sports Betting Trading Analyst role. For my dissertation I built a neural network for Premier League results, compared its probabilities with bookmaker odds and tested it with real bets over two matchweeks. I'd love to hear what separates a good trading analyst at Longshot before I apply. Thanks, Bradley
 
 ### Chase for Jake Sparshott (GRB), drafted 02-12-2026
-> Hi Jake, I messaged you in September about the Junior Data Analyst role at the investment data startup in Soho, and I see it's still advertised until Friday. I'm still very interested: I can start immediately and work five days a week in the office. Since then I've published a second Tableau dashboard and kept building my Python and SQL. Is the role still open, and is there anything else I can send you? Thanks, Bradley
+> Hi Jake, I messaged you in September about the Junior Data Analyst role at the investment data startup in Soho, and I see it's still advertised until Friday. I'm still very interested: I can start immediately and work five days a week in the office. Since then I've been building my SQL and adding projects to my portfolio site. Is the role still open, and is there anything else I can send you? Thanks, Bradley
 
 ## Outreach log
 | Date | Who | Company | How | Next step |
