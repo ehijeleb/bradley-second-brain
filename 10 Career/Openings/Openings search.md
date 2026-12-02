@@ -6,7 +6,7 @@ status: active
 # Openings search
 
 > [!info] What this is
-> A scheduled task fires into the Career chat **every 5 hours, every day** and runs the instructions below: find openings at smaller companies and startups, check them, and get a tailored CV ready for each good one. **Claude never applies.** Bradley reviews each opening and applies himself, then tells the Career chat so it can be logged in [[Job Hunt]].
+> A scheduled task on **Bradley's own computer** (a local Claude Code session in this vault, not a cloud chat) runs **every 5 hours** and runs the instructions below: find openings at smaller companies and startups, check them, and get a tailored CV ready for each good one. **Claude never applies.** Bradley reviews each opening and applies himself, then tells the Career chat so it can be logged in [[Job Hunt]].
 > Set up 02-12-2026 at Bradley's request. Edit this note to change what Claude looks for.
 
 ## Openings found
@@ -63,7 +63,7 @@ views:
 1. **Opening note** in this folder: `YYYY-MM-DD Company - Role.md` (date found), with these properties:
    `type: reference`, `area: career`, `company`, `role`, `location`, `advert` (URL), `closing_date`, `deadline` (closing date if known, so it shows on [[Home]]), `fit_score`, `cv_version`, `opening_status: to review`, `company_size` (if known), `found: YYYY-MM-DD`.
    Body: what the company does (2 lines, with source), why it fits, requirements he meets (with evidence), gaps (dealbreaker / address / learn), realistic graduate target?, how to apply (portal, email, questions asked), sources.
-2. **Tailored CV:** a new version `CV-vN` (next number after the highest existing), following "Rewriting CVs and cover letters" in [[Job Hunt]]: one page, only real experience, mirror the advert's terms where they genuinely match, respect the accuracy checks in [[CV and Interview Prep]]. Save the note as `10 Career/CV-vN.md` (with an "About this version" callout naming the opening) and a PDF in `10 Career/Exports/Openings/Company/Bradley Duke CV.pdf`. Add the row to the CV versions table in [[CV and Interview Prep]].
+2. **Tailored CV, named by role and company, not by number:** `CV - Role - Company` (for example `CV - Junior Data Analyst - Acme`). Follow "Rewriting CVs and cover letters" in [[Job Hunt]]: one page, only real experience, mirror the advert's terms where they genuinely match, respect the accuracy checks in [[CV and Interview Prep]]. Save the note as `10 Career/CVs/CV - Role - Company.md` (with an "About this version" callout linking the opening) and a PDF named the same way in `10 Career/Exports/Openings/Company/`. Put the CV name in the opening's `cv_version`. Add the row to the CV versions table in [[CV and Interview Prep]]. Make the PDF with whatever works on the computer (for example Python, or Word); if nothing does, save a .docx and say so.
 3. **Cover letter** only if the application asks for one or it would clearly help: one page, each paragraph tied to the advert. Save beside the CV PDF. Otherwise draft 3 short answers to any application questions you can see.
 4. Flag judgement calls and anything you couldn't verify in the opening note.
 
@@ -76,9 +76,11 @@ views:
 - **When Bradley asks for them:** send the CV PDFs (and any cover letters) as files in the Career chat, and give the details of each "to review" opening: company and what it does, role, fit and why, closing date (soonest first), link, how to apply, and anything to check.
 
 ## Limits
-- The cloud session's network blocks many job sites, so pages may only be checkable through web search. If an opening can't be verified, leave it out rather than guess.
+- Runs need Bradley's computer on and Claude running. A missed run is fine; the next one catches up.
+- On his computer Claude can open job sites directly, so verify on the live listing. If an opening can't be verified, leave it out rather than guess.
 - Claude can't submit applications or create accounts. Bradley applies.
 
 ## Status log
+- 02-12-2026: moved to Bradley's own computer (local session), so the cloud Career chat isn't interrupted; cloud scheduled task switched off. CVs now named `CV - Role - Company`, not numbered.
 - 02-12-2026: changed to every 5 hours, every day, at Bradley's request. No summary after each run; openings and CVs sent when he asks.
 - 02-12-2026: set up. Runs Monday and Thursday 07:40 via a scheduled task into the Career chat.

@@ -146,7 +146,7 @@ For each: the likely role type, why it could suit him, and how competitive it's 
 - Missing information (for example a project result): ask, don't estimate.
 - Show the rewritten version in full, then brief bullets on the main changes and why.
 - Flag judgement calls (for example reframing a sports science project as data work) so he can decide.
-- Save versions in [[CV and Interview Prep]] with a version name (`CV-v1`, `CV-v2 data analyst`...) so applications can record which was used.
+- Save versions in [[CV and Interview Prep]] with a version name so applications can record which was used. From 02-12-2026, new CVs are named by role and company, `CV - Role - Company` (in `10 Career/CVs/`), not numbered. Older ones keep `CV-v1` to `CV-v8`.
 
 ### Tracking applications
 - **Only log a role once Bradley confirms he's applied.** Don't log roles he's considering.
