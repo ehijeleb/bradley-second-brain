@@ -16,7 +16,7 @@ area: career
 ## Profile and links
 - Bradley Duke. London (Rainham), willing to relocate. Graduated July 2026.
 - Email and phone: on the CVs. LinkedIn: linkedin.com/in/bradley-duke26
-- Portfolio website: [bradleyduke48-creator.github.io](https://bradleyduke48-creator.github.io/) (both Tableau dashboards plus 8 university projects)
+- Portfolio website: [bradleyduke48-creator.github.io](https://bradleyduke48-creator.github.io/): both Tableau dashboards, then 8 university projects (Beating the Bookies, Post-Match Report, Commercial Business Analysis, Jigsaw24, Energy Consumption, NatWest vs the FTSE, Clinical Trial, Design of Experiments). Checked 02-12-2026.
 - Tableau Public: public.tableau.com/app/profile/bradley.duke
 - Target: graduate role on a data, finance or technology route. Data analyst first; also trading operations, sports and betting analytics, BI, insights, junior data science, insurance.
 
@@ -71,17 +71,12 @@ Tool: R.
 - Chose the best model by validation-set MSE.
 - Turned results into plain-language operational recommendations for a non-specialist client, within a page limit.
 
-### Time series and financial modelling (2025 to 2026)
-Tools: R, Minitab.
-- Collected FTSE-listed stock data at 30-second, daily and monthly scales.
-- Built ARIMA models; wrote model selection rules from ACF and PACF diagnostics; cross-correlated with external variables; formal technical report.
-
-### Share price project: NatWest vs the FTSE
-Tool: Excel. **Check:** which module this was (possibly Mathematical Enterprise), and whether it's the same project as the time series one above.
-- Built test data in Excel with functions such as RAND and SIN; used charts to check shape and trend.
-- Wrote five rules for spotting patterns in time series.
+### NatWest vs the FTSE (time series, 2025 to 2026)
+*Website title: "NatWest vs the FTSE".* Tools: Excel, R (and Minitab per older CVs). One project, confirmed 02-12-2026.
+- Built test data in Excel with functions such as RAND and SIN; used charts to check shape and trend; wrote five rules for spotting patterns in time series.
 - Collected around 60 NatWest and FTSE prices at 30-second, daily and monthly scales, leaving out non-trading days so they wouldn't distort results.
-- Measured volatility to assess NatWest as a pension investment.
+- Analysed NatWest's trends and volatility to assess it as a pension investment.
+- ARIMA modelling with model selection rules from ACF and PACF diagnostics; cross-correlation with external variables; formal technical report.
 
 ### Performance Analysis post-match report (Performance Analysis, First)
 Tools: Dartfish, Excel.
@@ -89,18 +84,20 @@ Tools: Dartfish, Excel.
 - Corrected the pitch-zone data after the teams swapped ends at half-time.
 - Built a one-page dashboard of team and player performance with pivot tables and Excel charts.
 
-### Business simulation (Commercial Awareness and Business Analysis, 2024)
+### Commercial Business Analysis: business simulation (2024)
+*Website title: "Commercial Business Analysis".* Tools: R, Excel.
 Tools: RStudio, Excel.
 - Data Analyst in a group business simulation; multivariate analysis of public databases to find market opportunities.
 - Designed a survey with 150+ responses; hypothesis testing and error bounds found three significant consumer behaviour trends.
 - Structured reports, Excel visualisations, group video pitch and A1 poster.
 
-### Design of Experiments coursework
-Tools: R, Minitab.
-- ANOVA, factorial design, GLMs and logistic regression on experimental data, with full diagnostic and assumption checks.
+### Design of Experiments
+Tools: R (Minitab per older CVs).
+- ANOVA, factorial design, GLMs and logistic regression on real experimental data, with every model's assumptions checked.
+- Explained the results for a non-specialist audience.
 
-### Clinical trial and survival analysis (2025)
-Tool: Minitab. **Check:** which module; "Medical Statistics" isn't on the transcript.
+### Clinical Trial (2025)
+*Website heading: "Medical statistics".* Tool: Minitab. On CVs, call it the clinical trial project rather than listing "Medical Statistics" as a module (it isn't on the transcript).
 - Planned and evaluated a clinical trial for a family of experimental drugs: Kaplan-Meier plots, log-rank test, randomisation, ethics.
 - Two-page referenced essay on a specialist medical statistics topic.
 
@@ -133,11 +130,11 @@ See [[What Gets International Graduates Hired]].
 - Customer-facing sales in a busy store.
 - Helped at another store (Bluewater) when needed.
 - **Trains new starters** (Bradley, 02-12-2026).
-- **Stock replenishment:** picks stock in the stockroom to refill the shop floor. **Check:** what "pick 25" means (25 items, 25 lines, a target?).
+- **Stock replenishment ("picking 25s"):** picks the items the stock app lists from the stockroom into crates, ready to be hung, priced and put on the shop floor.
 - **Does a bit of everything** across the shop floor, stockroom and tills.
 - **Till discrepancies at close:** when the till totals don't match at closing, he flags it to a manager to resolve.
 - **Unhappy customers:** deals with angry customers regularly and escalates to a manager when needed.
-- **Asked whether he'd like to become Visual Commercial Manager** (Bradley, 02-12-2026). **Check:** when, and whether he took it up.
+- **Asked whether he'd like to become Visual Commercial Manager;** he said no because it isn't the direction he wants (Bradley, 02-12-2026). If asked why in an interview: he's focused on a career in data and analysis, not retail management.
 
 ### Finance Intern, USP College Finance Office (June to August 2023)
 - Reconciled **200+ accounts payable and receivable transactions a week** in line with internal controls and audit standards; found and fixed discrepancies or escalated them to his line manager.
@@ -205,9 +202,9 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 
 ## Still to add (Bradley)
 Tell the Career chat and it'll be added here:
-- [ ] Any university projects not listed (the website has 8: which are they?)
+- [x] Website projects checked (02-12-2026): all 8 university projects and both dashboards are in this bank
 - [x] Bershka examples (02-12-2026): training new starters, replenishment, till discrepancies, customers, Visual Commercial Manager offer
-- [ ] Bershka: what "pick 25" means; Visual Commercial Manager offer details
+- [x] Bershka details (02-12-2026): picking 25s explained; Visual Commercial Manager offer declined
 - [x] Finance internship (02-12-2026): 200+ a week, process improvements, budget and forecast work are accurate
 - [x] Dissertation data story (02-12-2026): corrupted dataset rebuilt after FBref lost Opta data
 - [ ] Dissertation: were the 52 statistics from before each match or from the match itself?
