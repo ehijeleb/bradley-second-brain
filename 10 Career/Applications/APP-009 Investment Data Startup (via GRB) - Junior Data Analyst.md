@@ -12,8 +12,8 @@ fit_score: 8
 stage: Applied
 cv_version:
 cover_letter: no
-next_step: Chase Jake Sparshott (GRB) before the advert closes on 04-12-2026
-deadline: 2026-12-04
+next_step: None planned; Bradley isn't chasing (02-12-2026)
+deadline:
 status: active
 ---
 # APP-009 Investment Data Startup (via GRB) - Junior Data Analyst
@@ -33,6 +33,6 @@ status: active
 ## Log
 - 07-09-2026 22:03: Bradley messaged Jake Sparshott on LinkedIn about the role: introduced himself (Maths and Sports Science, High 2:1, R, Python, Excel, statistical modelling), said the startup environment and seeing analysis shape investment decisions is what draws him, and asked for a quick chat. Reply not known.
 - 02-12-2026: logged as APP-009 after Bradley confirmed he had already applied.
-- 02-12-2026: Bradley confirmed no reply from Jake or GRB. Chase drafted (in [[Outreach]]).
+- 02-12-2026: Bradley confirmed no reply from Jake or GRB. Chase drafted, but Bradley decided not to send it.
 
 Back to [[Job Hunt]]
