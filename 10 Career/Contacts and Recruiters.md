@@ -23,6 +23,7 @@ status: active
 - 
 
 ## Status log
+- 03-12-2026: Olivia Ross: no ION feedback yet, their contact has been off unwell. She'll update.
 - 02-12-2026: added Jake Sparshott (GRB), messaged 07-09-2026 about APP-009.
 - 02-12-2026: Olivia Ross had no ION feedback. Email drafted asking for any feedback and future roles.
 - 24-11-2026: Oliver O'Brien (Hamilton Barnes) emailed the rejection for APP-008; keeping Bradley's details on file for the new year.

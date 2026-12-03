@@ -70,6 +70,7 @@ views:
 - [ ] Draft a target list of 10 to 15 less saturated employers (see "Suggesting companies")
 
 ## Waiting on
+- [[APP-001 ION Asset Architecture - Trading Operations Assistant]]: ION's feedback via Olivia (their contact has been off unwell). Check in 10-12-2026 if nothing.
 - [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]]: applied via GRB (date not known), messaged Jake Sparshott 07-09-2026, no reply. Bradley isn't chasing.
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
@@ -84,6 +85,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 03-12-2026: APP-001 ION back to awaiting outcome: Olivia says ION's contact has been off unwell, feedback to follow.
 - 02-12-2026: logged APP-012 Longshot Systems, Sports Betting Trading Analyst (applied 02-12-2026, fit 6/10, CV and cover letter). Next: 30-minute intro call if shortlisted.
 - 02-12-2026: logged APP-011 Carnall Farrar, Analyst Graduate Programme, Technical Consulting (applied 02-12-2026, fit 7/10, CV and cover letter). Next: numerical test if shortlisted; assessment centre 15 or 16 December 2026.
 - 02-12-2026: logged APP-010 Zable, Graduate Analyst (applied 02-12-2026, fit 7/10, CV - Graduate Analyst - Zable). Found by the openings search; advert first published 28-08-2026.

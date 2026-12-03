@@ -9,13 +9,13 @@ advert:
 date_applied: 
 closing_date: 
 fit_score: 8
-stage: Rejected (assumed: no formal outcome)
+stage: Interview done, awaiting outcome
 cv_version: CV-v7
 cover_letter: 
-next_step: None. Feedback and future roles email to Olivia drafted 02-12-2026.
-deadline: 
-status: done
-waiting_on: ION's decision via Olivia Ross (early next week)
+next_step: Wait for Olivia's update (ION contact off unwell). If nothing by Wed 10-12-2026, check in with Olivia.
+deadline: 2026-12-10
+status: waiting
+waiting_on: ION feedback via Olivia Ross (ION contact off unwell)
 ---
 # APP-001 ION Asset Architecture - Trading Operations Assistant
 
@@ -74,5 +74,6 @@ Bradley Duke
 - 19-11-2026: Round 1 online interview with Drish (Talent Acquisition), 11:00. Drish will take it to the team; outcome to Olivia by early next week. Next stage would be on site. Debrief in [[ION interview prep]].
 - 24-11-2026: Olivia Ross rang; Bradley missed it (at the gym). Calling her back 25-11-2026.
 - By 02-12-2026: Bradley spoke to Olivia. She had no feedback from ION and wanted his. Bradley is counting it as a rejection for now (no formal outcome). Email asking for any feedback and future roles drafted.
+- 03-12-2026: Olivia replied ([[2026-12-03 Datatech - ION feedback update]]): ION's contact has been off unwell, so no feedback yet; she'll update when she has it. No longer counted as a rejection. Check in 10-12-2026 if nothing.
 
 Back to [[Job Hunt]]
