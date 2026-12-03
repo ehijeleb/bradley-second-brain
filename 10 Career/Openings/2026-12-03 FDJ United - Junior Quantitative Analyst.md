@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Junior Quantitative Analyst - FDJ United
-opening_status: to review
+opening_status: closed
 company_size: large European betting and lottery group (headcount not checked)
 found: 2026-12-03
 ---
@@ -51,5 +51,8 @@ Yes. It's labelled junior, asks for no years of experience and treats commercial
 ## Sources
 - [FDJ United careers: Junior Quantitative Analyst](https://careers.fdjunited.com/en/job/london/junior-quantitative-analyst/3226/47218493504) (read 03-12-2026, live)
 - [Adzuna listing](https://www.adzuna.co.uk/jobs/details/5979401497) (posted 26-11-2026)
+
+## Update
+- 03-12-2026: Bradley found the listing no longer exists (closed or removed before he applied). FDJ United's Junior ML DataOps Engineer role is live instead (assessed in the Career chat, 03-12-2026).
 
 Back to [[Openings search]]
