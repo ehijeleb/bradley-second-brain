@@ -30,6 +30,7 @@ area: career
 | DV Trading | Prop trading firm, 600+ people (London office) | Junior Trading Operations Analyst, London, open since 22-09-2026 | Larger than target; [Greenhouse](https://job-boards.greenhouse.io/dvtrading/jobs/4736720005) |
 | Quantum | Comparison and affiliate marketing business with a Commercial Insights team (London, hybrid) | Ran a Graduate Commercial Insights Analyst role (maths or science degree, Excel or SQL, Tableau); closed 23-11-2026 | Watch for the next one; [TargetJobs](https://targetjobs.co.uk/jobs/graduate-commercial-insights-analyst-244527) |
 | Carnall Farrar | Healthcare consultancy and data science (London) | Analyst graduate programme, closes 06-12-2026 | See [[2026-12-02 Carnall Farrar - Analyst Graduate Programme]] |
+| FDJ United | European betting and lottery group; London sportsbook Quant Team builds sports pricing models | Junior Quantitative Analyst, found 03-12-2026 | Larger than target; see [[2026-12-03 FDJ United - Junior Quantitative Analyst]]. [Careers](https://careers.fdjunited.com/en/search-jobs/Quantitative/London) |
 
 ## Where startups list jobs (check every day)
 - **VC portfolio job boards:** Seedcamp talent portal (talent.seedcamp.com), Balderton careers portal, Venture Capital Careers (London startups).
