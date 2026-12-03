@@ -22,6 +22,7 @@ Not yet contacted. Agencies get paid by employers, so they're free for Bradley.
 | Eligo Recruitment | iGaming, incl. data analyst roles | Sports betting | |
 | Pentasia | Online betting and gaming | Sports betting | |
 | Uniting Ambition | Gaming and gambling, incl. data analysts | Sports betting | |
+| STEM Solutions | Graduate STEM roles, incl. graduate sports traders | Sports trading | Added 03-12-2026; [ITJobsWatch listing](https://www.itjobswatch.co.uk/jv/STEM-Solutions/Graduate-Football-Trader-Job-London-UK-4vy1yv) |
 
 ## People to reach out to (types, with LinkedIn searches)
 1. **Nottingham Trent alumni in data roles:** LinkedIn, Nottingham Trent University page, Alumni tab, search "data analyst" or "trader", filter London. Warmest route: shared university.
@@ -53,6 +54,13 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 3. **Someone in Longshot Systems' modelling or trading team** (live Sports Betting Trading Analyst role; see [[2026-12-02 Longshot Systems - Sports Betting Trading Analyst]]). LinkedIn: search "Longshot Systems", People tab, keywords "trading" or "analyst". It's a team of about 14, so a short, specific note stands out.
    > Hi [Name], I'm a 2026 Maths and Sports Science graduate interested in Longshot's Sports Betting Trading Analyst role. For my dissertation I built a neural network for Premier League results, compared its probabilities with bookmaker odds and tested it with real bets over two matchweeks. I'd love to hear what separates a good trading analyst at Longshot before I apply. Thanks, Bradley
 
+### 03-12-2026
+1. **Someone in White Swan Data's sports trading and execution team.** Its in-office Sports Trader role (entry level, London) is still on its own careers site, but the posting dates from 29-09-2026, so the openings search didn't add it as an opening. A short note first could tell you whether they're still hiring before you apply. LinkedIn: search "White Swan Data", People tab, keywords "trader" or "trading". Small startup (founded 2019), so a specific message stands out.
+   > Hi [Name], I'm a 2026 Maths and Sports Science graduate (High 2:1) and I've seen White Swan Data's Sports Trader role. For my dissertation I built a neural network for Premier League results, compared its probabilities with bookmaker odds and placed real bets on it over two matchweeks. I already work evenings and weekends, so the shift pattern suits me. Is the team still hiring for this role? Thanks, Bradley
+2. **Nottingham Trent graduates working as sports traders or trading analysts in London.** LinkedIn: Nottingham Trent University page, Alumni tab, search "trader" or "trading analyst", filter London. Ask for 15 minutes on how they got in (most sports trading teams hire from people already known to them).
+   > Hi [Name], I'm a recent Nottingham Trent Maths and Sports Science graduate and noticed you work in sports trading. I'm trying to get into a trading analyst or junior trader role, and my dissertation compared a Premier League prediction model with bookmaker odds. Would you have 15 minutes to tell me how you got started? No worries if you're busy. Thanks, Bradley
+3. **STEM Solutions (recruiter).** Has advertised Graduate Football Trader and Graduate Rugby Trader roles in London ([ITJobsWatch](https://www.itjobswatch.co.uk/jv/STEM-Solutions/Graduate-Football-Trader-Job-London-UK-4vy1yv)); not checked whether they're still live. Use the recruiter template above, mentioning sports trading, or search LinkedIn for "STEM Solutions" consultants covering trading.
+
 ### Chase for Jake Sparshott (GRB), drafted 02-12-2026 (Bradley chose not to send it)
 > Hi Jake, I messaged you in September about the Junior Data Analyst role at the investment data startup in Soho, and I see it's still advertised until Friday. I'm still very interested: I can start immediately and work five days a week in the office. Since then I've been building my SQL and adding projects to my portfolio site. Is the role still open, and is there anything else I can send you? Thanks, Bradley
 
@@ -67,6 +75,7 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 - [BettingJobs: Analytics and BI](https://www.bettingjobs.com/analytics-bi/) · [BetStaffing](https://betstaffing.com/) · [Eligo](https://www.eligo.co.uk/vertical_markets/igaming-recruitment-europe) · [Pentasia](https://www.pentasia.com/) · [Uniting Ambition](https://unitingambition.com/industries/gaming-gambling)
 
 ## Status log
+- 03-12-2026: 3 suggestions added (White Swan Data trading team, NTU alumni in sports trading, STEM Solutions); STEM Solutions added to the recruiters table.
 - 02-12-2026: Jake Sparshott suggestion marked done (Bradley messaged him 07-09-2026).
 - 02-12-2026: first 3 suggestions added (GRB's Jake Sparshott, a Carnall Farrar analyst, Longshot Systems team).
 - 02-12-2026: created with 8 recruiters, people-finding searches and message templates.

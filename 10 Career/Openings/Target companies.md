@@ -26,8 +26,9 @@ area: career
 ## Found by the openings search
 | Company | What they do | Why | Notes |
 | --- | --- | --- | --- |
-| White Swan Data | Small quant and iGaming trading startup (London, in office) | Had a Junior Data Analyst role on trading data (removed 13-11-2026) | Wants strong SQL and Python; [Built In London](https://builtinlondon.uk/job/junior-data-analyst/12090184) |
+| White Swan Data | Small quant and iGaming trading startup (London, in office) | Had a Junior Data Analyst role on trading data (removed 13-11-2026) | Wants strong SQL and Python; [Built In London](https://builtinlondon.uk/job/junior-data-analyst/12090184). Careers: [Pinpoint](https://whiteswandata.pinpointhq.com/). 03-12-2026: two London Sports Trader roles listed (entry level, in office, shifts; posted 03-07-2026 and 29-09-2026, reposted on Built In 16-11-2026) |
 | DV Trading | Prop trading firm, 600+ people (London office) | Junior Trading Operations Analyst, London, open since 22-09-2026 | Larger than target; [Greenhouse](https://job-boards.greenhouse.io/dvtrading/jobs/4736720005) |
+| Quantum | Comparison and affiliate marketing business with a Commercial Insights team (London, hybrid) | Ran a Graduate Commercial Insights Analyst role (maths or science degree, Excel or SQL, Tableau); closed 23-11-2026 | Watch for the next one; [TargetJobs](https://targetjobs.co.uk/jobs/graduate-commercial-insights-analyst-244527) |
 | Carnall Farrar | Healthcare consultancy and data science (London) | Analyst graduate programme, closes 06-12-2026 | See [[2026-12-02 Carnall Farrar - Analyst Graduate Programme]] |
 
 ## Where startups list jobs (check every day)
