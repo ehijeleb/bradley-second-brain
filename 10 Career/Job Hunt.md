@@ -85,6 +85,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 03-12-2026: logged APP-014 dunnhumby Shopper Insights Client Associate (applied 03-12-2026, fit 6/10) and APP-015 TfL Data Analyst ref 4355 (rejected 01-12-2026; date applied not known), both found in Bradley's Gmail.
 - 03-12-2026: APP-010 Zable moved to Online test: CCAT invite 03-12-2026, due within 48 hours (by about 09:40 on 05-12-2026). Found by checking Bradley's Gmail.
 - 03-12-2026: logged APP-013 Aon Graduate Programme 2027, Actuarial Consulting, Pensions (Regional), applied 03-12-2026, fit 6/10, CV - Graduate Actuarial Consulting Pensions - Aon.
 - 03-12-2026: Aon reminder email filed: Actuarial Pensions (Regional) application started, not submitted, closes 07-12-2026. Not logged as an application.

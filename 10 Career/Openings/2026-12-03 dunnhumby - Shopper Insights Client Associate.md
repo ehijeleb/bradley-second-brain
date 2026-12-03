@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 6
 cv_version: CV - Shopper Insights Client Associate - dunnhumby
-opening_status: to review
+opening_status: applied
 company_size: nearly 3,000 (own advert)
 found: 2026-12-03
 ---
@@ -36,6 +36,8 @@ An early-career insights role: interpret customer data, turn it into clear recom
 Probably yes: the requirements are about interest, communication and interpreting data, not experience.
 
 ## How to apply
+**Applied 03-12-2026:** see [[APP-014 dunnhumby - Shopper Insights Client Associate]].
+
 Greenhouse form on the advert (CV upload; questions on the form not checked). No closing date.
 
 ## Judgement calls and unverified
