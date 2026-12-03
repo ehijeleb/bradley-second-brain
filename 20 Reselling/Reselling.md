@@ -106,7 +106,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Switch 2 Zelda 40th console (2nd) | GAME online (GAME40000135877536, delivered 25-11-2026) | 28 days from delivery (GAME help centre), returns portal by post only, not in store | 23-12-2026 | Unused, all parts, original condition; keep proof of postage | Verified (GAME help centre) |
 | PS5 standard (2nd) | PlayStation Direct (787097779087745, delivered by 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | About 31-12-2026 (check 27-12-2026) | Sealed | Verified (PS Direct order email) |
 | LEGO X-Mansion (last one) | Smyths Romford (in store, 17-11-2026) | 28 days from purchase | 15-12-2026 (check 11-12-2026) | Unopened, resaleable, receipt | Verified (Smyths returns page via search) |
-| PS5 Digital + 2 controllers bundle | PlayStation Direct (787097862122784, ordered 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
+| PS5 Digital + 2 controllers bundle | PlayStation Direct (787097862122784, delivered by 03-12-2026) | PS Direct terms: 30 days after delivery, free returns | About 02-01-2027 | Sealed | Verified (PS Direct order email) |
 | PS5 Disc Edition | PlayStation Direct (787097916368249, ordered 03-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
 | PS5 Digital Slim (Argos) | Argos online (delivery Sun 06-12-2026, 7am to 2pm) | Argos usually 30 days if unopened | About 05-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
@@ -234,3 +234,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 03-12-2026: PS5 Digital Slim from Argos, £519.99, delivery Sun 06-12-2026. Unsold stock now: 1 Slim at home, 2 Zelda Switches, X-Mansion (returning), plus on order: bundle, Disc Edition, Argos Slim, Topps pack.
 - 03-12-2026: returning the GAME Zelda Switch (£461.98 on the Amex). GAME online orders go back by post through GAME's returns portal only (not in store), 28 days from delivery (so by 23-12-2026, not 09-12). Refund within 14 working days of them receiving it; the £11.99 delivery may not be refunded.
 - 03-12-2026: confirmed refunds landed: earbud case, Elie Saab dress, Red Bull calendars, PS5 Pro #4. clairsatch will rebuy the X-Mansion once the returned parcel is back.
+- 03-12-2026: PS5 two-controller bundle arrived. GAME Switch return postage costs £5 (logged in [[Reselling expenses]]).
