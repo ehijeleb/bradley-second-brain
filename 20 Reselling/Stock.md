@@ -44,3 +44,5 @@ One line per item. Add the sold fields to the same line when it sells. Format an
 - PlayStation 5 Pro Console 2TB (friend's console, sold through my Vinted) [bought:: 30-11-2026] [cost:: 999.00] [from:: Friend (pass-through, he keeps the full sale)] [paid:: owed to friend when Vinted releases] [state:: sold] [sold:: 30-11-2026] [price:: 999.00] [platform:: Vinted]
 - PlayStation 5 Console Disc Edition [bought:: 03-12-2026] [cost:: 569.99] [from:: PlayStation Direct (order 787097916368249)] [paid:: (card to confirm)] [state:: in stock]
 - PlayStation 5 Digital Edition Slim (Argos) [bought:: 03-12-2026] [cost:: 519.99] [from:: Argos online] [paid:: (card to confirm)] [state:: in stock]
+- PlayStation 5 Digital Edition 825GB, two DualSense controllers bundle (Argos) [bought:: 03-12-2026] [cost:: 559.99] [from:: Argos, Dagenham Merrielands (click and collect)] [paid:: (card to confirm)] [state:: in stock]
+- PlayStation 5 Digital Edition Slim (Argos, click and collect) [bought:: 03-12-2026] [cost:: 519.99] [from:: Argos, Dagenham Merrielands (click and collect)] [paid:: (card to confirm)] [state:: in stock]

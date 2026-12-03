@@ -87,6 +87,7 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **When the bundle arrives:** list the PS5 Digital Edition two-controller bundle (order 787097862122784, £559.99) as its own listing with your own photos. Aim about £635 (about £75 profit). Don't list before it's in hand.
 - [ ] **03-12-2026:** eBay block still on (£2,029.20 held, listings hidden) past the 5 days after delivery. Contact eBay (Help & Contact in a browser, or request a call), quote the 30-11-2026 call and both orders (07-15490-17813, 06-15492-34433, delivered 28-11-2026). Ask for a reference number.
 - [ ] **Listings to do (Vinted, own photos, only items in hand):** PS5 Digital Slim (unsold one at home, £599), Argos Zelda Switch 2, GAME Zelda Switch 2 (or return by 09-12-2026). When they arrive: two-controller bundle (about £635), Disc Edition (about £750, check sold prices), Argos Digital Slim (06-12-2026). X-Mansion once it's back.
+- [ ] **From Sun 06-12-2026 10:00:** collect the Argos order (£1,079.98: PS5 two-controller bundle + PS5 Digital Slim) from Dagenham Merrielands Retail Park Argos. Wait for the ready email; bring it and the card used. Separate from the Argos Slim being home-delivered the same day.
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
@@ -235,3 +236,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 03-12-2026: returning the GAME Zelda Switch (£461.98 on the Amex). GAME online orders go back by post through GAME's returns portal only (not in store), 28 days from delivery (so by 23-12-2026, not 09-12). Refund within 14 working days of them receiving it; the £11.99 delivery may not be refunded.
 - 03-12-2026: confirmed refunds landed: earbud case, Elie Saab dress, Red Bull calendars, PS5 Pro #4. clairsatch will rebuy the X-Mansion once the returned parcel is back.
 - 03-12-2026: PS5 two-controller bundle arrived. GAME Switch return postage costs £5 (logged in [[Reselling expenses]]).
+- 03-12-2026: Argos click and collect, £1,079.98 (PS5 bundle £559.99 + Digital Slim £519.99), Dagenham, from 06-12-2026. Bradley: done buying after this. Unsold stock now about £3,800 (5 Digital PS5s, Disc Edition, Argos Zelda Switch, X-Mansion).
