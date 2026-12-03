@@ -57,7 +57,6 @@ views:
 ```
 
 ## Next actions
-- [ ] **By Mon 07-12-2026:** decide whether to finish the Aon Graduate Programme 2027, Actuarial Consulting, Pensions (Regional Locations) application (started, not submitted; [[2026-12-03 Aon Careers - Application reminder (Actuarial Pensions)]]). Aon only accepts one Early Careers application, and there's a separate London-only Pensions stream.
 - [ ] Review new openings in [[Openings search]] (searched every 5 hours, each with a tailored CV ready; ask the Career chat to send them)
 - [x] **Today (13-11-2026):** Betway's 2-week window ends. If no contact, mark [[APP-003 Betway - Junior Data Scientist]] Rejected
 - [x] **By 14-11-2026:** play the Equalture games for [[APP-006 Sigma Labs - Data Tech Graduate Training Programme]] (30 to 40 mins, one attempt)
@@ -76,7 +75,6 @@ views:
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
 ## Considered, not applied
-- Aon, Graduate Programme 2027, Actuarial Consulting, Pensions (Regional Locations). Started, not submitted (03-12-2026). Closes 07-12-2026; starts March or September 2027. Fit 6/10: maths degree, 2:1 and numeracy fit; actuarial pensions is a long exam route away from his data and sports focus. Only one Aon Early Careers application allowed.
 - British Airways, Data Science Apprentice, Heathrow (Level 6 BSc Data Science degree apprenticeship, £27,611, 3 years, start 01-09-2027, closes 19-11-2026). Fit 5/10: strong on skills, but a second bachelor's, and existing degree holders may not be eligible for apprenticeship funding. Not applied: dropped by Bradley (02-12-2026).
 - Betway, Sports Trader (Esports), Gzira, Malta (hybrid, req JR13815). Fit 3/10.
 - Graduate Sports Data Scientist, Exeter (aggregator listing, thought to be ATASS Sports). The role turned out not to exist.
@@ -87,6 +85,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 03-12-2026: logged APP-013 Aon Graduate Programme 2027, Actuarial Consulting, Pensions (Regional), applied 03-12-2026, fit 6/10, CV - Graduate Actuarial Consulting Pensions - Aon.
 - 03-12-2026: Aon reminder email filed: Actuarial Pensions (Regional) application started, not submitted, closes 07-12-2026. Not logged as an application.
 - 03-12-2026: APP-001 ION back to awaiting outcome: Olivia says ION's contact has been off unwell, feedback to follow.
 - 02-12-2026: logged APP-012 Longshot Systems, Sports Betting Trading Analyst (applied 02-12-2026, fit 6/10, CV and cover letter). Next: 30-minute intro call if shortlisted.
