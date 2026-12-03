@@ -85,6 +85,8 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **By 05-12-2026:** GAME Zelda Switch: return if unsold (last day 09-12-2026). Argos Zelda Switch and PS5 Slim Digital: list on Vinted, check sold prices first.
 - [ ] **When Vinted releases the £999** for the friend's PS5 Pro (buyer adeprakasa81, TN109205273GB): pay the friend £999. No profit for me; it's his sale.
 - [ ] **When the bundle arrives:** list the PS5 Digital Edition two-controller bundle (order 787097862122784, £559.99) as its own listing with your own photos. Aim about £635 (about £75 profit). Don't list before it's in hand.
+- [ ] **03-12-2026:** eBay block still on (£2,029.20 held, listings hidden) past the 5 days after delivery. Contact eBay (Help & Contact in a browser, or request a call), quote the 30-11-2026 call and both orders (07-15490-17813, 06-15492-34433, delivered 28-11-2026). Ask for a reference number.
+- [ ] **Listings to do (Vinted, own photos, only items in hand):** PS5 Digital Slim (unsold one at home, £599), Argos Zelda Switch 2, GAME Zelda Switch 2 (or return by 09-12-2026). When they arrive: two-controller bundle (about £635), Disc Edition (about £750, check sold prices), Argos Digital Slim (06-12-2026). X-Mansion once it's back.
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
@@ -106,6 +108,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | LEGO X-Mansion (last one) | Smyths Romford (in store, 17-11-2026) | 28 days from purchase | 15-12-2026 (check 11-12-2026) | Unopened, resaleable, receipt | Verified (Smyths returns page via search) |
 | PS5 Digital + 2 controllers bundle | PlayStation Direct (787097862122784, ordered 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
 | PS5 Disc Edition | PlayStation Direct (787097916368249, ordered 03-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
+| PS5 Digital Slim (Argos) | Argos online (delivery Sun 06-12-2026, 7am to 2pm) | Argos usually 30 days if unopened | About 05-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
 | Topps NOW Ronaldo pack | Topps UK | Printed to order; Topps' store policy says sales are final | No return | n/a | Unconfirmed for the UK site |
 
@@ -228,3 +231,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 01-12-2026: second PS5 Slim (787097779087745) has arrived, so 2 Slims at home: one sold to dunkydoo999 (post to Vinted verification), one unsold.
 - 02-12-2026: Vinted: the X-Mansion parcel to clairsatch couldn't be delivered and is being returned to me; the £300 sale falls through (buyer refunded once I mark it received). Back in stock. Check the box when it's back, then resell or return to Smyths by 15-12-2026.
 - 03-12-2026: PS5 Disc Edition from PlayStation Direct, £569.99 (order 787097916368249, 'Simba' account, same address). A friend sold one for £750, so about £180 profit if it arrives. Cancellation risk: PS5 #4 was cancelled on the 'Lelouch' account, not Simba; Simba now has the bundle and this order. Don't sell until it's in hand.
+- 03-12-2026: PS5 Digital Slim from Argos, £519.99, delivery Sun 06-12-2026. Unsold stock now: 1 Slim at home, 2 Zelda Switches, X-Mansion (returning), plus on order: bundle, Disc Edition, Argos Slim, Topps pack.
