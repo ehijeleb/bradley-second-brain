@@ -84,6 +84,7 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **30-11-2026:** Taylor Swift returns via the Royal Mail returns portal (free): sherpa (TS1334188) by 16-12-2026, sweatpants, slippers, notebook by 17-12-2026. Need the TS order numbers for the last three.
 - [ ] **By 05-12-2026:** GAME Zelda Switch: return if unsold (last day 09-12-2026). Argos Zelda Switch and PS5 Slim Digital: list on Vinted, check sold prices first.
 - [ ] **When Vinted releases the £999** for the friend's PS5 Pro (buyer adeprakasa81, TN109205273GB): pay the friend £999. No profit for me; it's his sale.
+- [ ] **When the bundle arrives:** list the PS5 Digital Edition two-controller bundle (order 787097862122784, £559.99) as its own listing with your own photos. Aim about £635 (about £75 profit). Don't list before it's in hand.
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
