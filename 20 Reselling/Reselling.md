@@ -105,6 +105,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | PS5 standard (2nd) | PlayStation Direct (787097779087745, delivered by 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | About 31-12-2026 (check 27-12-2026) | Sealed | Verified (PS Direct order email) |
 | LEGO X-Mansion (last one) | Smyths Romford (in store, 17-11-2026) | 28 days from purchase | 15-12-2026 (check 11-12-2026) | Unopened, resaleable, receipt | Verified (Smyths returns page via search) |
 | PS5 Digital + 2 controllers bundle | PlayStation Direct (787097862122784, ordered 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
+| PS5 Disc Edition | PlayStation Direct (787097916368249, ordered 03-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
 | Topps NOW Ronaldo pack | Topps UK | Printed to order; Topps' store policy says sales are final | No return | n/a | Unconfirmed for the UK site |
 
@@ -226,3 +227,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 01-12-2026: 4 Royal Mail Tracked returns labels created (QR codes in Gmail, 23:22 to 23:30) for the sherpa, sweatpants, slippers and notebook. Post them at the Post Office (sherpa by 16-12-2026, others by 17-12-2026), with a note of each TS number inside, keep proof of postage. Last snow globe (TS1341036) still to do once it arrives (by 03-12-2026).
 - 01-12-2026: second PS5 Slim (787097779087745) has arrived, so 2 Slims at home: one sold to dunkydoo999 (post to Vinted verification), one unsold.
 - 02-12-2026: Vinted: the X-Mansion parcel to clairsatch couldn't be delivered and is being returned to me; the £300 sale falls through (buyer refunded once I mark it received). Back in stock. Check the box when it's back, then resell or return to Smyths by 15-12-2026.
+- 03-12-2026: PS5 Disc Edition from PlayStation Direct, £569.99 (order 787097916368249, 'Simba' account, same address). A friend sold one for £750, so about £180 profit if it arrives. Cancellation risk: this account already has the bundle order and #4 was cancelled. Don't sell until it's in hand.
