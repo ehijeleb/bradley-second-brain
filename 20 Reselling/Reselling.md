@@ -237,3 +237,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 03-12-2026: confirmed refunds landed: earbud case, Elie Saab dress, Red Bull calendars, PS5 Pro #4. clairsatch will rebuy the X-Mansion once the returned parcel is back.
 - 03-12-2026: PS5 two-controller bundle arrived. GAME Switch return postage costs £5 (logged in [[Reselling expenses]]).
 - 03-12-2026: Argos click and collect, £1,079.98 (PS5 bundle £559.99 + Digital Slim £519.99), Dagenham, from 06-12-2026. Bradley: done buying after this. Unsold stock now about £3,800 (5 Digital PS5s, Disc Edition, Argos Zelda Switch, X-Mansion).
+- 03-12-2026: X-Mansion back home from the failed clairsatch sale. Mark as received on Vinted (releases her refund), then relist with Large parcel size. Smyths return deadline 15-12-2026 if it doesn't sell. Both Argos orders (£1,599.97) on the Amex.

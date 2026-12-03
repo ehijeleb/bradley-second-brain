@@ -148,6 +148,7 @@ One line per balance check, for the spending dashboard's savings page. Take the 
 - 24-11-2026 [saving:: Moneybox LISA] [balance:: 790.00]
 
 ## Status log
+- 03-12-2026: three Argos PS5s went on the Amex (£519.99 delivery + £1,079.98 click and collect = £1,599.97), so the Amex is about £2,207 of roughly £2,400 before the GAME Switch refund (about £450). Breaks the NatWest-credit-card-only rule for reselling. Amex statement closes 07-12-2026: pay in full when due.
 - 01-12-2026: NatWest credit card balance £2,785.35 (limit £3,800, so £1,014.65 available), plus two M&S £90 holds pending. Amex balance £606.83 (£1,793 available, so the limit looks like about £2,400), current statement closes 07-12-2026 (£756.83 of transactions this period).
 - 01-12-2026: NatWest credit card shows both PS5 Slims (£519.99 x2) and the PS5 #4 refund (-£789.99) already credited. Two M&S £90 payments pending on this card (one cancelled order refunding). Reselling balance on the card about £2,580.46 before the second Slim is sold or returned.
 - 28-11-2026 (Bradley): rule from now: reselling stock goes only on the NatWest credit card (limit £3,704.10 on file, Bradley says about £3.8k). When the limit's used up, no more buying until sales pay it down. Pay the statement balance in full every month.
