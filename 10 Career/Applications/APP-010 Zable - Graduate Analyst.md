@@ -9,11 +9,11 @@ advert: https://jobs.ashbyhq.com/Zable/a0ed2d2c-1c24-4d53-8ab4-af7e7ac06e20
 date_applied: 2026-12-02
 closing_date:
 fit_score: 7
-stage: Applied
+stage: Online test (CCAT)
 cv_version: CV - Graduate Analyst - Zable
 cover_letter: no
-next_step: Wait for the 15-minute online test invite
-deadline:
+next_step: Do the 15-minute Criteria CCAT test on a laptop by about 09:40 on 05-12-2026 (48 hours from the invite)
+deadline: 2026-12-05
 status: active
 ---
 # APP-010 Zable - Graduate Analyst
@@ -34,5 +34,6 @@ status: active
 
 ## Log
 - 02-12-2026: applied (Bradley said 02-12-2026)
+- 03-12-2026: CCAT cognitive assessment invite (numerical, verbal, spatial; 15 minutes; minimum pass score; complete within 48 hours), found in Bradley's Gmail ([[2026-12-03 Zable - Cognitive Assessment]])
 
 Back to [[Job Hunt]]
