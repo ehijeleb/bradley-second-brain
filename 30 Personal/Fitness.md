@@ -33,6 +33,13 @@ Sent to Bradley as `Gym plan.ics` to import into Google Calendar on 13-11-2026.
 - Fallbacks at checkout: PureGym UK national landing page (£0 joining fee + 5% off Core), then codes ZEROJF, SAVEHALF. All unverified on 13-11-2026.
 - Not eligible: UNiDAYS student plans (graduated 2026).
 
+## Breakfasts
+Vanilla protein powder bought 04-12-2026. Doesn't like yoghurt bowls.
+- **Usual: protein oats.** Microwave oats with milk, let it sit 30 seconds, stir in 1 scoop with a splash of cold milk (not before cooking, it goes clumpy), berries on top. About 35-40g protein.
+- **Protein pancakes:** 1 scoop, 1 banana, 2 eggs, 30g oats, blended and fried on a low heat.
+- **Protein French toast:** half a scoop whisked into 2 eggs and a splash of milk.
+- **Toast with avocado and honey** as well.
+
 ## Log
 - 
 
@@ -40,3 +47,4 @@ Sent to Bradley as `Gym plan.ics` to import into Google Calendar on 13-11-2026.
 - 13-11-2026: hub created
 - 13-11-2026: routine added; gym plan for 13-11-2026 to 22-11-2026 and Pilates 14-11-2026 added.
 - 13-11-2026: PureGym membership plan added; buying on Black Friday 27-11-2026.
+- 04-12-2026: breakfast rotation added (protein oats, pancakes, French toast, avocado toast).
