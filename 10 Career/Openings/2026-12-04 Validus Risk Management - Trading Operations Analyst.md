@@ -1,4 +1,4 @@
----
+﻿---
 type: reference
 area: career
 company: Validus Risk Management
@@ -39,7 +39,7 @@ Pitched at "a recent graduate or early-career professional", up to 2 years' expe
 Yes. It explicitly welcomes recent graduates, and the experience asked for ("up to 2 years", "operational, analytical or process-driven role preferred") fits the internship.
 
 ## How to apply
-Workable form on the advert: CV upload, right-to-work status, salary expectations (required), current salary (optional), notice period, city and country, years of relevant experience. Cover letter optional (not drafted). Draft answers:
+Workable form on the advert: CV upload, right-to-work status, salary expectations (required), current salary (optional), notice period, city and country, years of relevant experience. Cover letter optional: drafted 04-12-2026, [[Cover letter - Trading Operations Analyst - Validus Risk Management]] (PDF beside the CV). Draft answers:
 - **Notice period:** check your Bershka contract (likely one or two weeks).
 - **Years of relevant experience:** "Less than 1 (finance internship, June to August 2023)".
 - **Salary expectations:** not stated in the advert. Typical London graduate operations salaries are around £30,000 to £35,000 (not verified for Validus); pick a figure you're comfortable with.
