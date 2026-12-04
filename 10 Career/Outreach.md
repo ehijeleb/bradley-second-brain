@@ -61,6 +61,14 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
    > Hi [Name], I'm a recent Nottingham Trent Maths and Sports Science graduate and noticed you work in sports trading. I'm trying to get into a trading analyst or junior trader role, and my dissertation compared a Premier League prediction model with bookmaker odds. Would you have 15 minutes to tell me how you got started? No worries if you're busy. Thanks, Bradley
 3. **STEM Solutions (recruiter).** Has advertised Graduate Football Trader and Graduate Rugby Trader roles in London ([ITJobsWatch](https://www.itjobswatch.co.uk/jv/STEM-Solutions/Graduate-Football-Trader-Job-London-UK-4vy1yv)); not checked whether they're still live. Use the recruiter template above, mentioning sports trading, or search LinkedIn for "STEM Solutions" consultants covering trading.
 
+### 04-12-2026
+1. **Someone in Validus Risk Management's Capital Markets Operations or Client Operations team** (live Trading Operations Analyst role for recent graduates, posted 03-12-2026; see [[2026-12-04 Validus Risk Management - Trading Operations Analyst]]). LinkedIn: search "Validus Risk Management", People tab, keywords "operations analyst" or "capital markets operations", filter London. Apply first, then send:
+   > Hi [Name], I've just applied for Validus's Trading Operations Analyst role and noticed you work in the operations team. I'm a 2026 Maths graduate (High 2:1) and in a finance internship I reconciled 200+ transactions a week and chased down discrepancies, which is the part of the role I'm most drawn to. What do new analysts find hardest in their first few months? Thanks, Bradley
+2. **A pricing analyst at Policy Expert, ideally a Nottingham Trent or maths graduate** (live Pricing Analyst role; see [[2026-12-04 Policy Expert - Pricing Analyst]]). LinkedIn: search "Policy Expert", People tab, keywords "pricing analyst", filter London; also try School: Nottingham Trent University.
+   > Hi [Name], I'm a 2026 Maths and Sports Science graduate applying for Policy Expert's Pricing Analyst role and saw you work in the pricing team. My dissertation turned match data into outcome probabilities and compared them with bookmaker odds, and I'd like to apply that kind of modelling to insurance. Would you have 10 minutes to tell me what the day to day is like? No worries if you're busy. Thanks, Bradley
+3. **Nottingham Trent graduates in insurance pricing or actuarial roles in London.** LinkedIn: Nottingham Trent University page, Alumni tab, search "pricing analyst" or "actuarial analyst", filter London. Useful for Policy Expert and the Aon application ([[APP-013 Aon - Graduate Programme Actuarial Consulting Pensions]]): ask how they got their first role and which tools (Radar, Emblem, SQL) mattered most.
+   > Hi [Name], I'm a recent Nottingham Trent Maths and Sports Science graduate and noticed you work in insurance pricing. I'm applying for pricing and actuarial graduate roles and would really value 15 minutes on how you got started and which skills made the difference. No worries if you're busy. Thanks, Bradley
+
 ### Chase for Jake Sparshott (GRB), drafted 02-12-2026 (Bradley chose not to send it)
 > Hi Jake, I messaged you in September about the Junior Data Analyst role at the investment data startup in Soho, and I see it's still advertised until Friday. I'm still very interested: I can start immediately and work five days a week in the office. Since then I've been building my SQL and adding projects to my portfolio site. Is the role still open, and is there anything else I can send you? Thanks, Bradley
 
@@ -75,6 +83,7 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 - [BettingJobs: Analytics and BI](https://www.bettingjobs.com/analytics-bi/) · [BetStaffing](https://betstaffing.com/) · [Eligo](https://www.eligo.co.uk/vertical_markets/igaming-recruitment-europe) · [Pentasia](https://www.pentasia.com/) · [Uniting Ambition](https://unitingambition.com/industries/gaming-gambling)
 
 ## Status log
+- 04-12-2026: 3 suggestions added (Validus operations team, Policy Expert pricing team, NTU alumni in insurance pricing).
 - 03-12-2026: 3 suggestions added (White Swan Data trading team, NTU alumni in sports trading, STEM Solutions); STEM Solutions added to the recruiters table.
 - 02-12-2026: Jake Sparshott suggestion marked done (Bradley messaged him 07-09-2026).
 - 02-12-2026: first 3 suggestions added (GRB's Jake Sparshott, a Carnall Farrar analyst, Longshot Systems team).

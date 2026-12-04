@@ -31,6 +31,8 @@ area: career
 | Quantum | Comparison and affiliate marketing business with a Commercial Insights team (London, hybrid) | Ran a Graduate Commercial Insights Analyst role (maths or science degree, Excel or SQL, Tableau); closed 23-11-2026 | Watch for the next one; [TargetJobs](https://targetjobs.co.uk/jobs/graduate-commercial-insights-analyst-244527) |
 | Carnall Farrar | Healthcare consultancy and data science (London) | Analyst graduate programme, closes 06-12-2026 | See [[2026-12-02 Carnall Farrar - Analyst Graduate Programme]] |
 | FDJ United | European betting and lottery group; London sportsbook Quant Team builds sports pricing models | Junior Quantitative Analyst, found 03-12-2026 | Larger than target; see [[2026-12-03 FDJ United - Junior Quantitative Analyst]]. [Careers](https://careers.fdjunited.com/en/search-jobs/Quantitative/London) |
+| Validus Risk Management | FX and interest rate risk advisory and hedging platform for private capital (London HQ) | Trading Operations Analyst for recent graduates, found 04-12-2026 | Mid-sized; see [[2026-12-04 Validus Risk Management - Trading Operations Analyst]]. [Workable board](https://apply.workable.com/validus-risk-management/) |
+| Policy Expert | Digital home, motor and pet insurer (London head office) | Pricing Analyst open to numerate graduates, found 04-12-2026 | Scale-up, larger than target; see [[2026-12-04 Policy Expert - Pricing Analyst]]. [Careers](https://careers.policyexpert.co.uk/) |
 
 ## Where startups list jobs (check every day)
 - **VC portfolio job boards:** Seedcamp talent portal (talent.seedcamp.com), Balderton careers portal, Venture Capital Careers (London startups).

@@ -29,6 +29,8 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Graduate Actuarial Consulting Pensions - Aon | 03-12-2026 | Aon Graduate Programme 2027, Actuarial Consulting, Pensions (Regional) | [[CV - Graduate Actuarial Consulting Pensions - Aon]] (Exports/Openings/Aon/) |
 | CV - Junior ML DataOps Engineer - FDJ United | 03-12-2026 | FDJ United Junior ML DataOps Engineer | [[CV - Junior ML DataOps Engineer - FDJ United]] (Exports/Openings/FDJ United/) |
 | CV - Shopper Insights Client Associate - dunnhumby | 03-12-2026 | dunnhumby Shopper Insights Client Associate (openings search) | [[CV - Shopper Insights Client Associate - dunnhumby]] (Exports/Openings/dunnhumby/) |
+| CV - Trading Operations Analyst - Validus Risk Management | 04-12-2026 | Validus Risk Management Trading Operations Analyst, Capital Markets Operations (openings search) | [[CV - Trading Operations Analyst - Validus Risk Management]] (Exports/Openings/Validus Risk Management/) |
+| CV - Pricing Analyst - Policy Expert | 04-12-2026 | Policy Expert Pricing Analyst (openings search) | [[CV - Pricing Analyst - Policy Expert]] (Exports/Openings/Policy Expert/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.
