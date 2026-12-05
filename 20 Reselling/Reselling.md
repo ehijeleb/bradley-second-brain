@@ -242,3 +242,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 03-12-2026: PS5 two-controller bundle (PS Direct 787097862122784) sold to kristian0044 for £630, collected in person, paid by bank transfer (£70.01 profit). Vinted bundle listing kept up for the Argos bundle collecting 06-12-2026.
 - 04-12-2026: Argos Zelda Switch 2 listed at £485 (about £55 profit) but not looking likely to sell. Fallback: return it unopened to Argos by about 28-12-2026 for the £429.99. If every unsold item sold at its listing price (Slims £599, Disc £750, Argos bundle £630, X-Mansion £305, Zelda £485, Topps at cost), that's £3,985 for £3,427.93 of stock, about £557 profit before fees and postage.
 - 05-12-2026: another PS5 two-controller bundle from Argos, £559.99 on NatWest current, delivery Wed 09-12-2026. The last bundle sold for £630 by collection.
+- 05-12-2026: eBay block lifted; £2,029.20 ready to withdraw. Vinted about £2,500 still pending.
