@@ -30,6 +30,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Junior ML DataOps Engineer - FDJ United | 03-12-2026 | FDJ United Junior ML DataOps Engineer | [[CV - Junior ML DataOps Engineer - FDJ United]] (Exports/Openings/FDJ United/) |
 | CV - Shopper Insights Client Associate - dunnhumby | 03-12-2026 | dunnhumby Shopper Insights Client Associate (openings search) | [[CV - Shopper Insights Client Associate - dunnhumby]] (Exports/Openings/dunnhumby/) |
 | CV - Trading Operations Analyst - Validus Risk Management | 04-12-2026 | Validus Risk Management Trading Operations Analyst, Capital Markets Operations (openings search) | [[CV - Trading Operations Analyst - Validus Risk Management]] (Exports/Openings/Validus Risk Management/) |
+| CV - Graduate Quantitative Credit Risk Trader - Rothesay | 05-12-2026 | Rothesay 2027 Graduate Programme, Quantitative Credit Risk Trader (Bradley asked; fit 5/10) | [[CV - Graduate Quantitative Credit Risk Trader - Rothesay]] (Exports/Openings/Rothesay/) |
 | CV - Pricing Analyst - Policy Expert | 04-12-2026 | Policy Expert Pricing Analyst (openings search) | [[CV - Pricing Analyst - Policy Expert]] (Exports/Openings/Policy Expert/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
