@@ -42,7 +42,7 @@ The advert asks for "a strong graduate or early-career professional" with a math
 Yes. The advert names strong graduates directly, says charity experience isn't needed, and separates this hands-on role from a Head of Research, Policy & Impact hired at the same time, who you'd likely report to.
 
 ## How to apply
-Greenhouse form on the advert: CV (required), cover letter optional (not drafted, per the search rules; a short one could help here to explain the interest in early years, so ask the Career chat if you want one), LinkedIn optional, and one required "further information" question (a single choice, not visible until you open the form).
+Greenhouse form on the advert: CV (required), cover letter optional (drafted 05-12-2026: [[Cover letter - Economics and Research Analyst - Babyzone]], PDF beside the CV), LinkedIn optional, and one required "further information" question (a single choice, not visible until you open the form).
 
 First published 23-11-2026, no closing date. Salary not stated (Adzuna estimates about £35,500, which is a guess).
 
