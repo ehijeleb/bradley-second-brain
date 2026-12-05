@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Pricing Analyst - Policy Expert
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (insurtech founded 2011, 1.5 million customers; offices in London, Milton Keynes and Motherwell)
 found: 2026-12-04
 ---
@@ -40,6 +40,8 @@ Every essential requirement is met: a numerate degree, "some SQL or Python, or a
 Probably yes. The essentials are entry level, the desirable list says "more likely with some experience", and the advert encourages people to apply without meeting every requirement. A separate Senior Pricing Analyst role exists, so this one is the junior level. The Risk Pricing Analyst role on the same board was skipped (needs 1+ years in insurance pricing).
 
 ## How to apply
+**Applied 05-12-2026:** see [[APP-017 Policy Expert - Pricing Analyst]].
+
 Greenhouse form on the advert: CV, cover letter optional (drafted 05-12-2026: [[Cover letter - Pricing Analyst - Policy Expert]], PDF beside the CV), sponsorship (no), salary expectations (required), happy with 50/50 hybrid (yes). They aim to reply within 14 working days.
 - **Salary expectations:** not stated in the advert; pick a figure you're comfortable with for a London entry-level pricing role.
 
