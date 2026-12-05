@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 4
 cv_version: CV - Metadata and Data Quality Analyst - Sainsburys
-opening_status: to review
+opening_status: applied
 company_size: large (household-name retailer)
 found: 2026-12-04
 ---
@@ -38,6 +38,8 @@ The data quality side fits you well: checking datasets, finding and fixing error
 - **Seniority:** probably more experienced than graduate level, though not stated in the pasted text.
 
 ## How to apply
+**Applied 05-12-2026:** see [[APP-018 Sainsburys - Metadata and Data Quality Analyst]].
+
 On Sainsbury's careers site ([sainsburys.jobs](https://www.sainsburys.jobs/jobs/)); the listing page was down (HR system outage) on 05-12-2026, so the closing date isn't known.
 
 ## Judgement calls and unverified

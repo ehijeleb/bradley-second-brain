@@ -85,6 +85,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 05-12-2026: logged APP-018 Sainsbury's Metadata & Data Quality Analyst (applied 05-12-2026, fit 4/10, tailored CV and cover letter).
 - 05-12-2026: logged APP-017 Policy Expert Pricing Analyst (applied 05-12-2026, fit 7/10, tailored CV and cover letter).
 - 05-12-2026: logged APP-016 Validus Risk Management Trading Operations Analyst (applied 04-12-2026, fit 7/10, tailored CV and cover letter).
 - 03-12-2026: logged APP-014 dunnhumby Shopper Insights Client Associate (applied 03-12-2026, fit 6/10) and APP-015 TfL Data Analyst ref 4355 (rejected 01-12-2026; date applied not known), both found in Bradley's Gmail.
