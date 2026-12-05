@@ -32,6 +32,7 @@ area: career
 | Carnall Farrar | Healthcare consultancy and data science (London) | Analyst graduate programme, closes 06-12-2026 | See [[2026-12-02 Carnall Farrar - Analyst Graduate Programme]] |
 | FDJ United | European betting and lottery group; London sportsbook Quant Team builds sports pricing models | Junior Quantitative Analyst, found 03-12-2026 | Larger than target; see [[2026-12-03 FDJ United - Junior Quantitative Analyst]]. [Careers](https://careers.fdjunited.com/en/search-jobs/Quantitative/London) |
 | Validus Risk Management | FX and interest rate risk advisory and hedging platform for private capital (London HQ) | Trading Operations Analyst for recent graduates, found 04-12-2026 | Mid-sized; see [[2026-12-04 Validus Risk Management - Trading Operations Analyst]]. [Workable board](https://apply.workable.com/validus-risk-management/) |
+| Babyzone | Fast-growing early childhood charity, 14 community hubs (White City, London) | Economics & Research Analyst for strong maths or statistics graduates, found 05-12-2026 | See [[2026-12-05 Babyzone - Economics and Research Analyst]]. [Greenhouse board](https://job-boards.greenhouse.io/babyzone) |
 | Policy Expert | Digital home, motor and pet insurer (London head office) | Pricing Analyst open to numerate graduates, found 04-12-2026 | Scale-up, larger than target; see [[2026-12-04 Policy Expert - Pricing Analyst]]. [Careers](https://careers.policyexpert.co.uk/) |
 
 ## Where startups list jobs (check every day)

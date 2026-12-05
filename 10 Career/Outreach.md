@@ -69,6 +69,14 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 3. **Nottingham Trent graduates in insurance pricing or actuarial roles in London.** LinkedIn: Nottingham Trent University page, Alumni tab, search "pricing analyst" or "actuarial analyst", filter London. Useful for Policy Expert and the Aon application ([[APP-013 Aon - Graduate Programme Actuarial Consulting Pensions]]): ask how they got their first role and which tools (Radar, Emblem, SQL) mattered most.
    > Hi [Name], I'm a recent Nottingham Trent Maths and Sports Science graduate and noticed you work in insurance pricing. I'm applying for pricing and actuarial graduate roles and would really value 15 minutes on how you got started and which skills made the difference. No worries if you're busy. Thanks, Bradley
 
+### 05-12-2026
+1. **Someone in Babyzone's research, data or impact team** (live Economics & Research Analyst role; see [[2026-12-05 Babyzone - Economics and Research Analyst]]). LinkedIn: search "Babyzone", People tab, keywords "research", "impact", "data" or "evaluation". It's a small charity, so a short, specific note will be read. Apply first, then send:
+   > Hi [Name], I've applied for Babyzone's Economics & Research Analyst role and saw you work on the research side. I'm a 2026 Maths and Sports Science graduate (High 2:1, Firsts in Applied Statistics and Statistical Modelling), and the part I'd most like to do is the evaluation work on outcomes like the Parent Confidence Index. What does a good first year in the role look like to you? Thanks, Bradley
+2. **Nottingham Trent graduates in research, evaluation or impact analyst roles at charities or think tanks in London.** LinkedIn: Nottingham Trent University page, Alumni tab, search "impact analyst", "evaluation" or "research analyst", filter London. Useful for the Babyzone application and to test whether social impact analysis appeals as a route.
+   > Hi [Name], I'm a recent Nottingham Trent Maths and Sports Science graduate and noticed you work in research and evaluation. I'm applying for analyst roles that measure programme outcomes and would really value 15 minutes on how you got started and what skills mattered most. No worries if you're busy. Thanks, Bradley
+3. **Someone in Spotlight Sports Group's Data Intelligence Unit.** No analyst role is open on its board today (05-12-2026), but it ran an entry-level Associate Data Analyst role in 2026, so a contact there could flag the next one. LinkedIn: search "Spotlight Sports Group", People tab, keywords "data analyst" or "data intelligence", filter London.
+   > Hi [Name], I'm a 2026 Maths and Sports Science graduate and saw you work in Spotlight's Data Intelligence Unit. For my dissertation I built a neural network for Premier League results and compared its probabilities with bookmaker odds, and I'd love to work on sports data like yours. If an associate analyst role opens again, could you let me know, or tell me what the team looks for? Thanks, Bradley
+
 ### Chase for Jake Sparshott (GRB), drafted 02-12-2026 (Bradley chose not to send it)
 > Hi Jake, I messaged you in September about the Junior Data Analyst role at the investment data startup in Soho, and I see it's still advertised until Friday. I'm still very interested: I can start immediately and work five days a week in the office. Since then I've been building my SQL and adding projects to my portfolio site. Is the role still open, and is there anything else I can send you? Thanks, Bradley
 
@@ -83,6 +91,7 @@ Claude adds up to 3 a day. Bradley picks, edits and sends; nothing here has been
 - [BettingJobs: Analytics and BI](https://www.bettingjobs.com/analytics-bi/) · [BetStaffing](https://betstaffing.com/) · [Eligo](https://www.eligo.co.uk/vertical_markets/igaming-recruitment-europe) · [Pentasia](https://www.pentasia.com/) · [Uniting Ambition](https://unitingambition.com/industries/gaming-gambling)
 
 ## Status log
+- 05-12-2026: 3 suggestions added (Babyzone research team, NTU alumni in research and evaluation, Spotlight Sports Data Intelligence Unit).
 - 04-12-2026: 3 suggestions added (Validus operations team, Policy Expert pricing team, NTU alumni in insurance pricing).
 - 03-12-2026: 3 suggestions added (White Swan Data trading team, NTU alumni in sports trading, STEM Solutions); STEM Solutions added to the recruiters table.
 - 02-12-2026: Jake Sparshott suggestion marked done (Bradley messaged him 07-09-2026).

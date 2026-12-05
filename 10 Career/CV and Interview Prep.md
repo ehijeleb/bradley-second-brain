@@ -32,6 +32,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Trading Operations Analyst - Validus Risk Management | 04-12-2026 | Validus Risk Management Trading Operations Analyst, Capital Markets Operations (openings search) | [[CV - Trading Operations Analyst - Validus Risk Management]] (Exports/Openings/Validus Risk Management/) |
 | CV - Graduate Quantitative Credit Risk Trader - Rothesay | 05-12-2026 | Rothesay 2027 Graduate Programme, Quantitative Credit Risk Trader (Bradley asked; fit 5/10) | [[CV - Graduate Quantitative Credit Risk Trader - Rothesay]] (Exports/Openings/Rothesay/) |
 | CV - Metadata and Data Quality Analyst - Sainsburys | 05-12-2026 | Sainsbury's Metadata & Data Quality Analyst (Bradley asked; fit 4/10) | [[CV - Metadata and Data Quality Analyst - Sainsburys]] (Exports/Openings/Sainsburys/) |
+| CV - Economics and Research Analyst - Babyzone | 05-12-2026 | Babyzone Economics & Research Analyst, early childhood charity (openings search) | [[CV - Economics and Research Analyst - Babyzone]] (Exports/Openings/Babyzone/) |
 | CV - Pricing Analyst - Policy Expert | 04-12-2026 | Policy Expert Pricing Analyst (openings search) | [[CV - Pricing Analyst - Policy Expert]] (Exports/Openings/Policy Expert/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
