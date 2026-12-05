@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Trading Operations Analyst - Validus Risk Management
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (offices in London, New York, Toronto, Oslo, Singapore and Windsor)
 found: 2026-12-04
 ---
@@ -39,6 +39,8 @@ Pitched at "a recent graduate or early-career professional", up to 2 years' expe
 Yes. It explicitly welcomes recent graduates, and the experience asked for ("up to 2 years", "operational, analytical or process-driven role preferred") fits the internship.
 
 ## How to apply
+**Applied 04-12-2026:** see [[APP-016 Validus Risk Management - Trading Operations Analyst]].
+
 Workable form on the advert: CV upload, right-to-work status, salary expectations (required), current salary (optional), notice period, city and country, years of relevant experience. Cover letter optional: drafted 04-12-2026, [[Cover letter - Trading Operations Analyst - Validus Risk Management]] (PDF beside the CV). Draft answers:
 - **Notice period:** check your Bershka contract (likely one or two weeks).
 - **Years of relevant experience:** "Less than 1 (finance internship, June to August 2023)".
