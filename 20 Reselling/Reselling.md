@@ -105,7 +105,6 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Snow globes x6 | Taylor Swift UK Store | TS1343164 (1): refunded 28-11-2026. TS1344044 (4): full refund once returned to sender. TS1341036 (1): arriving by 03-12-2026, then 28 days | TS1341036: about 31-12-2026 | Unopened | Verified (store support email) |
 | Switch 2 Zelda 40th console | Argos online (1562154254, delivered 28-11-2026 by InPost) | Argos usually 30 days if unopened | About 28-12-2026 (check 24-12-2026) | Sealed, order email | Unconfirmed: check Argos terms in the order email |
 | Switch 2 Zelda 40th console (2nd) | GAME online (GAME40000135877536, delivered 25-11-2026) | 28 days from delivery (GAME help centre), returns portal by post only, not in store | 23-12-2026 | Unused, all parts, original condition; keep proof of postage | Verified (GAME help centre) |
-| PS5 standard (2nd) | PlayStation Direct (787097779087745, delivered by 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | About 31-12-2026 (check 27-12-2026) | Sealed | Verified (PS Direct order email) |
 | LEGO X-Mansion (last one) | Smyths Romford (in store, 17-11-2026) | 28 days from purchase | 15-12-2026 (check 11-12-2026) | Unopened, resaleable, receipt | Verified (Smyths returns page via search) |
 | PS5 Disc Edition | PlayStation Direct (787097916368249, delivered 06-12-2026) | PS Direct terms: 30 days after delivery, free returns | 05-01-2027 (check 01-01-2027) | Sealed | Verified (PS Direct order email) |
 | PS5 Digital Slim (Argos) | Argos online (delivery Sun 06-12-2026, 7am to 2pm) | Argos usually 30 days if unopened | About 05-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
@@ -244,3 +243,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 05-12-2026: another PS5 two-controller bundle from Argos, £559.99 on NatWest current, delivery Wed 09-12-2026. The last bundle sold for £630 by collection.
 - 05-12-2026: eBay block lifted; £2,029.20 ready to withdraw. Vinted about £2,500 still pending.
 - 06-12-2026: PS5 Disc Edition (787097916368249) delivered. List on Vinted with own photos (about £749). Card still to confirm.
+- 06-12-2026: PS5 Digital Slim (787097779087745) sold on eBay for £630.68 incl. buyer-paid postage (£110.69 before my label cost). Post tracked and signed for; add the label cost when bought.
