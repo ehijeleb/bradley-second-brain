@@ -107,7 +107,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Switch 2 Zelda 40th console (2nd) | GAME online (GAME40000135877536, delivered 25-11-2026) | 28 days from delivery (GAME help centre), returns portal by post only, not in store | 23-12-2026 | Unused, all parts, original condition; keep proof of postage | Verified (GAME help centre) |
 | PS5 standard (2nd) | PlayStation Direct (787097779087745, delivered by 01-12-2026) | PS Direct terms: 30 days after delivery, free returns | About 31-12-2026 (check 27-12-2026) | Sealed | Verified (PS Direct order email) |
 | LEGO X-Mansion (last one) | Smyths Romford (in store, 17-11-2026) | 28 days from purchase | 15-12-2026 (check 11-12-2026) | Unopened, resaleable, receipt | Verified (Smyths returns page via search) |
-| PS5 Disc Edition | PlayStation Direct (787097916368249, ordered 03-12-2026) | PS Direct terms: 30 days after delivery, free returns | Set on delivery | Sealed | Verified (PS Direct order email) |
+| PS5 Disc Edition | PlayStation Direct (787097916368249, delivered 06-12-2026) | PS Direct terms: 30 days after delivery, free returns | 05-01-2027 (check 01-01-2027) | Sealed | Verified (PS Direct order email) |
 | PS5 Digital Slim (Argos) | Argos online (delivery Sun 06-12-2026, 7am to 2pm) | Argos usually 30 days if unopened | About 05-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
 | PS5 bundle (Argos delivery, 2nd) | Argos online (delivery Wed 09-12-2026) | Argos usually 30 days if unopened | About 08-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
@@ -243,3 +243,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 04-12-2026: Argos Zelda Switch 2 listed at £485 (about £55 profit) but not looking likely to sell. Fallback: return it unopened to Argos by about 28-12-2026 for the £429.99. If every unsold item sold at its listing price (Slims £599, Disc £750, Argos bundle £630, X-Mansion £305, Zelda £485, Topps at cost), that's £3,985 for £3,427.93 of stock, about £557 profit before fees and postage.
 - 05-12-2026: another PS5 two-controller bundle from Argos, £559.99 on NatWest current, delivery Wed 09-12-2026. The last bundle sold for £630 by collection.
 - 05-12-2026: eBay block lifted; £2,029.20 ready to withdraw. Vinted about £2,500 still pending.
+- 06-12-2026: PS5 Disc Edition (787097916368249) delivered. List on Vinted with own photos (about £749). Card still to confirm.
