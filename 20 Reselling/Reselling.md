@@ -243,4 +243,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 05-12-2026: another PS5 two-controller bundle from Argos, £559.99 on NatWest current, delivery Wed 09-12-2026. The last bundle sold for £630 by collection.
 - 05-12-2026: eBay block lifted; £2,029.20 ready to withdraw. Vinted about £2,500 still pending.
 - 06-12-2026: PS5 Disc Edition (787097916368249) delivered. List on Vinted with own photos (about £749). Card still to confirm.
-- 06-12-2026: PS5 Digital Slim (787097779087745) sold on eBay for £630.68 incl. buyer-paid postage (£110.69 before my label cost). Post tracked and signed for; add the label cost when bought.
+- 06-12-2026: PS5 Digital Slim (787097779087745) sold on eBay for £630.68 incl. buyer-paid postage (£110.69 profit). Label free (covered by the buyer's postage). Post tracked and signed for.
