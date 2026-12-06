@@ -49,6 +49,7 @@ Give an account a `pct` to split your wages between accounts; the percentages mu
 - [account:: HSBC] may become the reselling account once buying picks up (15-11-2026)
 - [account:: Amex] credit card, arrived 17-11-2026. Limit £2,300. From 28-11-2026: petrol and fast food (everyday spending), no reselling. Paid off in full every statement.
 - [account:: Revolut] card used by a friend's checkout bot for reselling drops. Topped up with £1,000 on 19-11-2026 (a transfer, so not logged as spending). The £1,000 came back to NatWest current by 20-11-2026, so it's about empty; top it up again before a bot drop. Keep a spending limit on it.
+- [account:: Chase] everyday spending (first logged 06-12-2026)
 - [account:: Moneybox LISA] savings only: £50 a week plus £500 every payday go in automatically (transfers, so not logged as spending)
 
 ### Categories and monthly budgets
