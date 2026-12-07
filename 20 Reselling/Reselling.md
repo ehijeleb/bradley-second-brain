@@ -245,3 +245,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 06-12-2026: PS5 Disc Edition (787097916368249) delivered. List on Vinted with own photos (about £749). Card still to confirm.
 - 06-12-2026: PS5 Digital Slim (787097779087745) sold on eBay for £630.68 incl. buyer-paid postage (£110.69 profit). Label free (covered by the buyer's postage). Post tracked and signed for.
 - 07-12-2026: return started for the GAME Zelda Switch (GAME40000135877536). Post it (keep proof of postage); refund to the Amex within 14 working days of GAME receiving it.
+- 07-12-2026: Slim sold to dunkydoo999 (£585, Vinted) already posted to the verification hub.
