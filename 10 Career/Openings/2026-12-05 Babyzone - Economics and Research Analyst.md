@@ -9,7 +9,7 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Economics and Research Analyst - Babyzone
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (charity founded 2019, 14 hubs, aiming for 20 by end of 2027)
 found: 2026-12-05
 ---
@@ -42,6 +42,8 @@ The advert asks for "a strong graduate or early-career professional" with a math
 Yes. The advert names strong graduates directly, says charity experience isn't needed, and separates this hands-on role from a Head of Research, Policy & Impact hired at the same time, who you'd likely report to.
 
 ## How to apply
+**Applied 07-12-2026:** see [[APP-019 Babyzone - Economics and Research Analyst]].
+
 Greenhouse form on the advert: CV (required), cover letter optional (drafted 05-12-2026: [[Cover letter - Economics and Research Analyst - Babyzone]], PDF beside the CV), LinkedIn optional, and one required "further information" question (a single choice, not visible until you open the form).
 
 First published 23-11-2026, no closing date. Salary not stated (Adzuna estimates about £35,500, which is a guess).
