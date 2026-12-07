@@ -87,7 +87,7 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **When the bundle arrives:** list the PS5 Digital Edition two-controller bundle (order 787097862122784, £559.99) as its own listing with your own photos. Aim about £635 (about £75 profit). Don't list before it's in hand.
 - [ ] **03-12-2026:** eBay block still on (£2,029.20 held, listings hidden) past the 5 days after delivery. Contact eBay (Help & Contact in a browser, or request a call), quote the 30-11-2026 call and both orders (07-15490-17813, 06-15492-34433, delivered 28-11-2026). Ask for a reference number.
 - [ ] **Listings to do (Vinted, own photos, only items in hand):** PS5 Digital Slim (unsold one at home, £599), Argos Zelda Switch 2, GAME Zelda Switch 2 (or return by 09-12-2026). When they arrive: two-controller bundle (about £635), Disc Edition (about £750, check sold prices), Argos Digital Slim (06-12-2026). X-Mansion once it's back.
-- [ ] **From Sun 06-12-2026 10:00:** collect the Argos order (£1,079.98: PS5 two-controller bundle + PS5 Digital Slim) from Dagenham Merrielands Retail Park Argos. Wait for the ready email; bring it and the card used. Separate from the Argos Slim being home-delivered the same day. 06-12-2026: working today, so collecting later. Check the collect-by date in the ready email (Argos usually holds about 7 days).
+- [x] **From Sun 06-12-2026 10:00:** collect the Argos order (£1,079.98: PS5 two-controller bundle + PS5 Digital Slim) from Dagenham Merrielands Retail Park Argos. Wait for the ready email; bring it and the card used. Separate from the Argos Slim being home-delivered the same day. 06-12-2026: working today, so collecting later. Check the collect-by date in the ready email (Argos usually holds about 7 days).
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
@@ -248,3 +248,6 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 07-12-2026: Slim sold to dunkydoo999 (£585, Vinted) already posted to the verification hub.
 - 07-12-2026: clairsatch bought an X-Mansion elsewhere, so she's not rebuying. New buyer offered £300 (about £10 profit). If nothing sells, return to Smyths by 15-12-2026 for £289.99.
 - 07-12-2026: posted at the Post Office: Taylor Swift returns (sherpa, sweatpants, slippers, notebook; Royal Mail returns labels), GAME Zelda Switch return, and the eBay PS5 Slim sale (£630.68). Refunds due: Taylor Swift £275.75 to NatWest current (up to about 2 weeks), GAME up to £461.98 to the Amex (within 14 working days of receipt).
+
+| PS5 bundle + Digital Slim (Argos Dagenham collection) | Argos (collected 07-12-2026) | Argos usually 30 days if unopened | About 06-01-2027 | Sealed, receipt | Unconfirmed: check Argos terms |
+- 07-12-2026: Argos Dagenham order collected (PS5 bundle + Digital Slim, £1,079.98 on Amex). Both already listed.
