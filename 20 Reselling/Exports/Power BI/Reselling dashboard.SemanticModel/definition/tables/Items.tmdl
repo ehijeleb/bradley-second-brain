@@ -61,6 +61,18 @@ table Items
 		formatString: 0.0%;-0.0%;0.0%
 		lineageTag: b3318330-7401-4704-b68d-e174f0a71cd2
 
+	measure 'Profit % of sales' = DIVIDE ( [Gross profit], [Revenue] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 559d6b8a-4aa2-4827-93af-cc705c2eae9b
+
+	measure 'Sales running total' = IF ( MIN ( Calendar[Date] ) > TODAY (), BLANK (), CALCULATE ( [Revenue], FILTER ( ALL ( Calendar ), Calendar[Date] <= MAX ( Calendar[Date] ) ) ) )
+		formatString: \£#,0.00;-\£#,0.00;\£#,0.00
+		lineageTag: f314941e-b37e-46d9-aa22-c357bcb1c418
+
+	measure 'Net profit running total' = IF ( MIN ( Calendar[Date] ) > TODAY (), BLANK (), CALCULATE ( [Net profit], FILTER ( ALL ( Calendar ), Calendar[Date] <= MAX ( Calendar[Date] ) ) ) )
+		formatString: \£#,0.00;-\£#,0.00;\£#,0.00
+		lineageTag: 504f64d6-ee27-438e-8279-1dcefb642a5f
+
 	column 'Item ID'
 		dataType: string
 		lineageTag: 70b1237f-bba8-456f-b198-b8aa0bb4c4a5

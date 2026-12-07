@@ -111,18 +111,29 @@ Spent, Capital tied up, Refunds due, Revenue, Gross profit, Other costs and Net 
 
 This page fills up once the PS5 Pros, Switches and X-Mansions sell.
 
+### Step 5b: Money made page (added 07-12-2026)
+Sales against profit, so you can see how much of what comes in is actually kept.
+1. Five **Cards**: Sales (Revenue), Gross profit, Net profit (after other costs), Profit as % of sales, Items sold.
+2. **Clustered column**: Calendar[Month] on the axis, Revenue, Gross profit and Net profit as values. The gap between the sales bar and the profit bars is what went back into buying the stock.
+3. **Line chart**: running totals of sales and net profit by month.
+4. **Table**: one row per month with Items sold, Revenue, Gross profit, Profit % of sales, Margin %, Other costs, Net profit.
+
+New measures (Items table):
+```
+Profit % of sales = DIVIDE ( [Gross profit], [Revenue] )
+Sales running total = IF ( MIN ( Calendar[Date] ) > TODAY (), BLANK (), CALCULATE ( [Revenue], FILTER ( ALL ( Calendar ), Calendar[Date] <= MAX ( Calendar[Date] ) ) ) )
+Net profit running total = IF ( MIN ( Calendar[Date] ) > TODAY (), BLANK (), CALCULATE ( [Net profit], FILTER ( ALL ( Calendar ), Calendar[Date] <= MAX ( Calendar[Date] ) ) ) )
+```
+*Learning points:* Profit % of sales is profit divided by the selling price, while Margin % is profit divided by what you paid, so the same sale gives two different percentages. The running totals use `ALL ( Calendar )` to clear the month filter, then add back every date up to the end of the month being shown.
+
+With the 07-12-2026 export, the cards should read: Sales **£6,719.18**, Gross profit **£1,038.98**, Net profit **£988.99**, Profit as % of sales **15.5%**, Items sold **12**. Sales include the friend's £999 PS5 (I035), which makes no profit, so it pulls the percentage down.
+
 ### Step 6: refresh routine
 1. After updating [[Stock]]: run the export script, open the .pbip, Home, **Refresh**.
 2. Power BI remembers the file path. If the vault moves, use Transform data, Data source settings, Change source.
 3. Note in [[Skills Roadmap]] what you learnt and set the Power BI level.
 
 ## Ideas
-- **Money made page (Bradley wants this once sales start, asked 24-11-2026).** Tracks gross sales and profit as the months tick over:
-  - Cards: gross sales this month, net profit this month, gross sales all time, net profit all time.
-  - Column chart by month: gross sales (Revenue), Gross profit, Net profit.
-  - Line chart: running totals of gross sales and net profit.
-  - Table, month by month: items sold, gross sales, gross profit, margin, other costs, net profit.
-  - New measures: `Sales this month = CALCULATE ( [Revenue], Calendar[Month number] = YEAR ( TODAY () ) * 100 + MONTH ( TODAY () ) )`, the same for Net profit, and running totals `IF ( MIN ( Calendar[Date] ) > TODAY (), BLANK (), CALCULATE ( [Revenue], FILTER ( ALL ( Calendar ), Calendar[Date] <= MAX ( Calendar[Date] ) ) ) )` (and for Net profit).
 - Credit card view: Capital tied up by Paid with, to check what needs paying off before the statement.
 - Return deadlines on the stock table, once returns are recorded.
 - Expected profit on held stock, using a target price per item.
@@ -137,6 +148,7 @@ This page fills up once the PS5 Pros, Switches and X-Mansions sell.
 - 24-11-2026: hub created. Export script written and first export run (28 items, 1 expense).
 - 24-11-2026: returning and returned states added to [[Stock]] (Reselling chat); export now includes a Refunded date. Dashboard built as a Power BI project in `20 Reselling/Exports/Power BI/` (Overview and Sales pages). Not yet opened in Power BI.
 - 24-11-2026: opened in Power BI Desktop on the laptop, refreshed, all five Overview cards matched the expected figures.
+- 07-12-2026: Money made page added (sales vs profit: cards, monthly columns, running totals, month-by-month table) with three new measures. Not yet opened in Power BI.
 
 ## Links
 - [[Stock]] · [[Reselling]] · [[Reselling expenses]] · [[Skills Roadmap]] · [[Portfolio Projects]]
