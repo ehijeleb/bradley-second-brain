@@ -105,7 +105,6 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Snow globes x6 | Taylor Swift UK Store | TS1343164 (1): refunded 28-11-2026. TS1344044 (4): full refund once returned to sender. TS1341036 (1): arriving by 03-12-2026, then 28 days | TS1341036: about 31-12-2026 | Unopened | Verified (store support email) |
 | Switch 2 Zelda 40th console | Argos online (1562154254, delivered 28-11-2026 by InPost) | Argos usually 30 days if unopened | About 28-12-2026 (check 24-12-2026) | Sealed, order email | Unconfirmed: check Argos terms in the order email |
 | Switch 2 Zelda 40th console (2nd) | GAME online (GAME40000135877536, delivered 25-11-2026) | 28 days from delivery (GAME help centre), returns portal by post only, not in store | 23-12-2026 | Unused, all parts, original condition; keep proof of postage | Verified (GAME help centre) |
-| LEGO X-Mansion (last one) | Smyths Romford (in store, 17-11-2026) | 28 days from purchase | 15-12-2026 (check 11-12-2026) | Unopened, resaleable, receipt | Verified (Smyths returns page via search) |
 | PS5 Disc Edition | PlayStation Direct (787097916368249, delivered 06-12-2026) | PS Direct terms: 30 days after delivery, free returns | 05-01-2027 (check 01-01-2027) | Sealed | Verified (PS Direct order email) |
 | PS5 Digital Slim (Argos) | Argos online (delivery Sun 06-12-2026, 7am to 2pm) | Argos usually 30 days if unopened | About 05-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
 | PS5 bundle (Argos delivery, 2nd) | Argos online (delivery Wed 09-12-2026) | Argos usually 30 days if unopened | About 08-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
@@ -251,3 +250,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 07-12-2026: posted at the Post Office: Taylor Swift returns (sherpa, sweatpants, slippers, notebook; Royal Mail returns labels), GAME Zelda Switch return, and the eBay PS5 Slim sale (£630.68). Refunds due: Taylor Swift £275.75 to NatWest current (up to about 2 weeks), GAME up to £461.98 to the Amex (within 14 working days of receipt).
 
 - 07-12-2026: Argos Dagenham order collected (PS5 bundle + Digital Slim, £1,079.98 on Amex). Both already listed.
+- 07-12-2026: last X-Mansion sold for £315 (£25.01 profit), platform assumed Vinted. Large parcel, not InPost.
