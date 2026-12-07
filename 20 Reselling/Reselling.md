@@ -111,6 +111,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | PS5 bundle (Argos delivery, 2nd) | Argos online (delivery Wed 09-12-2026) | Argos usually 30 days if unopened | About 08-01-2027 | Sealed, order email | Unconfirmed: check Argos terms |
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
 | Topps NOW Ronaldo pack | Topps UK | Printed to order; Topps' store policy says sales are final | No return | n/a | Unconfirmed for the UK site |
+| PS5 bundle + Digital Slim (Argos Dagenham collection) | Argos (collected 07-12-2026) | Argos usually 30 days if unopened | About 06-01-2027 | Sealed, receipt | Unconfirmed: check Argos terms |
 
 ## Notes
 - 13-11-2026: no stock yet. Previous experience reselling shoes, about 2021 to 2023.
@@ -249,5 +250,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 07-12-2026: clairsatch bought an X-Mansion elsewhere, so she's not rebuying. New buyer offered £300 (about £10 profit). If nothing sells, return to Smyths by 15-12-2026 for £289.99.
 - 07-12-2026: posted at the Post Office: Taylor Swift returns (sherpa, sweatpants, slippers, notebook; Royal Mail returns labels), GAME Zelda Switch return, and the eBay PS5 Slim sale (£630.68). Refunds due: Taylor Swift £275.75 to NatWest current (up to about 2 weeks), GAME up to £461.98 to the Amex (within 14 working days of receipt).
 
-| PS5 bundle + Digital Slim (Argos Dagenham collection) | Argos (collected 07-12-2026) | Argos usually 30 days if unopened | About 06-01-2027 | Sealed, receipt | Unconfirmed: check Argos terms |
 - 07-12-2026: Argos Dagenham order collected (PS5 bundle + Digital Slim, £1,079.98 on Amex). Both already listed.
