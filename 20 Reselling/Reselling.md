@@ -255,3 +255,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 - 07-12-2026: Argos Dagenham order collected (PS5 bundle + Digital Slim, £1,079.98 on Amex). Both already listed.
 - 07-12-2026: last X-Mansion sold for £315 (£25.01 profit), platform assumed Vinted. Large parcel, not InPost.
 - 08-12-2026: 2 Clickeez Bubble Pops Keyboard Mega Packs from Smyths, £29.99 each (one Beckton, one Thurrock click and collect), NatWest current. Resale said £50+ on eBay.
+- 08-12-2026: eBay account (bradu_8363) PERMANENTLY SUSPENDED. eBay says funds held about 250 days. Agent hung up when asked for a supervisor. Plan: formal complaint to eBay Commerce UK (payments, FCA-regulated) asking for reasons and early release; Financial Ombudsman if no fair answer; subject access request for the data behind the decision. Sell on Vinted only. Don't open another eBay account.
