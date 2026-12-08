@@ -122,7 +122,7 @@ Rule: pay each statement balance **in full** by the due date, so no interest. Be
 - 26-11-2026: NatWest said they'll remove the blocks and reinstate the card (same card, so saved details should still work). Still to check: the card is back in the app, both PS5 payments went through, the balance and the payment due date.
 
 ### Amex (limit £2,300)
-- Statement date: 07-12-2026  Payment due: ? (shown on the statement)  Direct debit for full balance: ?
+- Statement 08-11 to 07-12-2026: balance due £2,206.80, pay IN FULL by 01-01-2027 (minimum £44.14; paying only the minimum means interest). Direct debit for full balance: ?
 - Reselling charges: 18-11-2026 Red Bull calendars £150.00 (refunded 25-11-2026); 24-11-2026 Switch 2 Zelda £461.98 (GAME); 25-11-2026 GTA VI controller £74.99 (Smyths).
 - Smyths Beckton order UK304590537 (£149.98) cancelled 24-11-2026: no charge on the Amex statement (checked 26-11-2026).
 - Red Bull refunds (£50 + £100) showed on the Amex 25-11-2026. Current statement: £686.97 spent, £536.97 owed after refunds (Switch £461.98, controller £74.99).
@@ -148,6 +148,7 @@ One line per balance check, for the spending dashboard's savings page. Take the 
 - 24-11-2026 [saving:: Moneybox LISA] [balance:: 790.00]
 
 ## Status log
+- 08-12-2026: Amex statement closed 07-12-2026: £2,206.80 due by 01-01-2027 (pay in full), only £193 credit left. GAME Switch refund (up to £461.98) will come back onto it.
 - 03-12-2026: three Argos PS5s went on the Amex (£519.99 delivery + £1,079.98 click and collect = £1,599.97), so the Amex is about £2,207 of roughly £2,400 before the GAME Switch refund (about £450). Breaks the NatWest-credit-card-only rule for reselling. Amex statement closes 07-12-2026: pay in full when due.
 - 01-12-2026: NatWest credit card balance £2,785.35 (limit £3,800, so £1,014.65 available), plus two M&S £90 holds pending. Amex balance £606.83 (£1,793 available, so the limit looks like about £2,400), current statement closes 07-12-2026 (£756.83 of transactions this period).
 - 01-12-2026: NatWest credit card shows both PS5 Slims (£519.99 x2) and the PS5 #4 refund (-£789.99) already credited. Two M&S £90 payments pending on this card (one cancelled order refunding). Reselling balance on the card about £2,580.46 before the second Slim is sold or returned.

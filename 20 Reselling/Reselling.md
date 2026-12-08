@@ -89,6 +89,7 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **Listings to do (Vinted, own photos, only items in hand):** PS5 Digital Slim (unsold one at home, £599), Argos Zelda Switch 2, GAME Zelda Switch 2 (or return by 09-12-2026). When they arrive: two-controller bundle (about £635), Disc Edition (about £750, check sold prices), Argos Digital Slim (06-12-2026). X-Mansion once it's back.
 - [x] **From Sun 06-12-2026 10:00:** collect the Argos order (£1,079.98: PS5 two-controller bundle + PS5 Digital Slim) from Dagenham Merrielands Retail Park Argos. Wait for the ready email; bring it and the card used. Separate from the Argos Slim being home-delivered the same day. 06-12-2026: working today, so collecting later. Check the collect-by date in the ready email (Argos usually holds about 7 days).
 - [ ] **Collect 2 Clickeez Bubble Pops keyboards** from Smyths Beckton and Thurrock (separate orders, £29.99 each, NatWest current) once the ready emails arrive. Bring the email and card. Check eBay sold prices (said £50+).
+- [ ] **By 01-01-2027:** pay the Amex statement IN FULL, £2,206.80 (minimum £44.14 would mean interest). Use the eBay/Vinted payouts or the 10-12-2026 pay.
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
