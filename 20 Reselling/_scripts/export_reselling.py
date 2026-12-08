@@ -28,6 +28,7 @@ FIELD = re.compile(r"\[(\w+)::\s*([^\]]*)\]")
 CATEGORIES = [
     (r"playstation|ps5|dualsense|switch|xbox|nintendo", "Gaming"),
     (r"lego", "LEGO"),
+    (r"clickeez|bubble pop|fidget", "Toys"),
     (r"topps|panini|pok[eé]mon|riftbound|card", "Trading cards"),
     (r"taylor swift", "Music merch"),
     (r"dress|jacket|trainer|shoe|nike|adidas|h&m", "Fashion"),
