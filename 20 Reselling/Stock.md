@@ -47,3 +47,5 @@ One line per item. Add the sold fields to the same line when it sells. Format an
 - PlayStation 5 Digital Edition 825GB, two DualSense controllers bundle (Argos) [bought:: 03-12-2026] [cost:: 559.99] [from:: Argos, Dagenham Merrielands (click and collect)] [paid:: Amex] [state:: in stock]
 - PlayStation 5 Digital Edition Slim (Argos, click and collect) [bought:: 03-12-2026] [cost:: 519.99] [from:: Argos, Dagenham Merrielands (click and collect)] [paid:: Amex] [state:: in stock]
 - PlayStation 5 Digital Edition 825GB, two DualSense controllers bundle (Argos delivery) [bought:: 05-12-2026] [cost:: 559.99] [from:: Argos online (delivery Wed 09-12-2026)] [paid:: NatWest current] [state:: in stock]
+- Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 08-12-2026] [cost:: 29.99] [from:: Smyths Toys, Beckton (click and collect)] [paid:: NatWest current] [state:: in stock]
+- Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 08-12-2026] [cost:: 29.99] [from:: Smyths Toys, Thurrock (click and collect)] [paid:: NatWest current] [state:: in stock]

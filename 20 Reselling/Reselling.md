@@ -88,6 +88,7 @@ Reselling money also counts as income: when profit is taken out, log it in that 
 - [ ] **03-12-2026:** eBay block still on (£2,029.20 held, listings hidden) past the 5 days after delivery. Contact eBay (Help & Contact in a browser, or request a call), quote the 30-11-2026 call and both orders (07-15490-17813, 06-15492-34433, delivered 28-11-2026). Ask for a reference number.
 - [ ] **Listings to do (Vinted, own photos, only items in hand):** PS5 Digital Slim (unsold one at home, £599), Argos Zelda Switch 2, GAME Zelda Switch 2 (or return by 09-12-2026). When they arrive: two-controller bundle (about £635), Disc Edition (about £750, check sold prices), Argos Digital Slim (06-12-2026). X-Mansion once it's back.
 - [x] **From Sun 06-12-2026 10:00:** collect the Argos order (£1,079.98: PS5 two-controller bundle + PS5 Digital Slim) from Dagenham Merrielands Retail Park Argos. Wait for the ready email; bring it and the card used. Separate from the Argos Slim being home-delivered the same day. 06-12-2026: working today, so collecting later. Check the collect-by date in the ready email (Argos usually holds about 7 days).
+- [ ] **Collect 2 Clickeez Bubble Pops keyboards** from Smyths Beckton and Thurrock (separate orders, £29.99 each, NatWest current) once the ready emails arrive. Bring the email and card. Check eBay sold prices (said £50+).
 
 ## Returns
 Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means it comes from the shop's own terms or support; "unconfirmed" means third-party guides only, so check the receipt or order email. Update the last day once delivery dates are known. Keep every receipt and order email, and keep items unopened with tags on.
@@ -111,6 +112,7 @@ Return windows for everything in [[Stock]], checked 18-11-2026. "Verified" means
 | Earbud case | Taylor Swift UK Store | Returned to sender, refunded 28-11-2026 | Done | n/a | Verified (store support email) |
 | Topps NOW Ronaldo pack | Topps UK | Printed to order; Topps' store policy says sales are final | No return | n/a | Unconfirmed for the UK site |
 | PS5 bundle + Digital Slim (Argos Dagenham collection) | Argos (collected 07-12-2026) | Argos usually 30 days if unopened | About 06-01-2027 | Sealed, receipt | Unconfirmed: check Argos terms |
+| Clickeez Bubble Pops Keyboard x2 | Smyths click and collect (Beckton, Thurrock), bought 08-12-2026 | 28 days from purchase, unopened | 05-01-2027 | Unopened, receipt | Verified (Smyths returns page via search) |
 
 ## Notes
 - 13-11-2026: no stock yet. Previous experience reselling shoes, about 2021 to 2023.
@@ -251,3 +253,4 @@ dv.view("20 Reselling/_scripts/reselling", { view: "check" })
 
 - 07-12-2026: Argos Dagenham order collected (PS5 bundle + Digital Slim, £1,079.98 on Amex). Both already listed.
 - 07-12-2026: last X-Mansion sold for £315 (£25.01 profit), platform assumed Vinted. Large parcel, not InPost.
+- 08-12-2026: 2 Clickeez Bubble Pops Keyboard Mega Packs from Smyths, £29.99 each (one Beckton, one Thurrock click and collect), NatWest current. Resale said £50+ on eBay.
