@@ -115,7 +115,7 @@ Imported 13-11-2026 from Bradley's tax refund chat. Sensitive details (NI number
 Rule: pay each statement balance **in full** by the due date, so no interest. Best set up a direct debit for the full statement balance on both cards.
 
 ### NatWest credit card (limit £3,800, updated 01-12-2026)
-- Statement date: ?  Payment due: ?  Direct debit for full balance: ?
+- Last statement balance £3,355.34, pay IN FULL by 01-01-2027 (minimum £33.56). Direct debit set to the full statement balance, so it comes out of NatWest current on 01-01: the money must be there that day (checked 09-12-2026).
 - Reselling charges: 24-11-2026 PS5 Pro 2TB £750.49 (PS Direct); 24-11-2026 PS5 Pro 2TB £789.99 (PS Direct, 19:31); 26-11-2026 PS5 Pro 2TB £789.99 (PS Direct, cancelled, refunded to the card 01-12-2026); 27-11-2026 PS5 Slim £519.99 (PS Direct, sold); 28-11-2026 PS5 standard £519.99 (PS Direct). Total £2,850.46 (plus the 27-11 standard PS5 £519.99 if that was on this card too).
 - Plus everyday petrol and fast food.
 - 26-11-2026: card no longer shows in the NatWest app. NatWest had asked whether recent payments were fraudulent (Bradley said no, they were his reselling buys), then sent a notification about the card. To do: contact NatWest through the app chat or the number on the back of the card, and ask whether the card is blocked, replaced or closed, whether both PS5 payments went through, the balance, and the payment due date.
@@ -128,7 +128,7 @@ Rule: pay each statement balance **in full** by the due date, so no interest. Be
 - Red Bull refunds (£50 + £100) showed on the Amex 25-11-2026. Current statement: £686.97 spent, £536.97 owed after refunds (Switch £461.98, controller £74.99).
 
 ### Credit card to-do
-- [ ] Find the statement and payment due dates for both cards (NatWest app, Amex app) and fill them in above
+- [x] Find the statement and payment due dates for both cards (NatWest app, Amex app) and fill them in above (both due 01-01-2027, checked 09-12-2026)
 - [ ] Set up a direct debit for the full statement balance on both cards
 - [ ] Pay both in full each month; sell or return the stock on them before the due date
 
@@ -148,6 +148,7 @@ One line per balance check, for the spending dashboard's savings page. Take the 
 - 24-11-2026 [saving:: Moneybox LISA] [balance:: 790.00]
 
 ## Status log
+- 09-12-2026: NatWest credit card statement £3,355.34 due 01-01-2027 by full-balance direct debit. With the Amex (£2,206.80) that's £5,562.14 due on 01-01-2027. Nothing due before then. Plan: keep December pay in NatWest, return or sell stock by about 20-12 so refunds and sales cover it.
 - 08-12-2026: Amex statement closed 07-12-2026: £2,206.80 due by 01-01-2027 (pay in full), only £193 credit left. GAME Switch refund (up to £461.98) will come back onto it.
 - 03-12-2026: three Argos PS5s went on the Amex (£519.99 delivery + £1,079.98 click and collect = £1,599.97), so the Amex is about £2,207 of roughly £2,400 before the GAME Switch refund (about £450). Breaks the NatWest-credit-card-only rule for reselling. Amex statement closes 07-12-2026: pay in full when due.
 - 01-12-2026: NatWest credit card balance £2,785.35 (limit £3,800, so £1,014.65 available), plus two M&S £90 holds pending. Amex balance £606.83 (£1,793 available, so the limit looks like about £2,400), current statement closes 07-12-2026 (£756.83 of transactions this period).
