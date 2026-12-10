@@ -33,6 +33,11 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
 - Paid holiday 02-11-2026 to 06-11-2026 and 23-11-2026 to 27-11-2026.
 - November pay estimate (paid 10-12-2026): about £2,537 gross. 152 hours at £14.96 plus 16 weekend hours at £16.46. Assumes each holiday and sick day pays 8 hours at the basic rate. Before tax and NI. Compare with the payslip.
 - Sick day 09-11-2026 (paid). Check it shows on the November payslip (paid 10-12-2026).
+- November payslip (10-12-2026): gross £2,259.01, net £2,804.53 with a £642.40 tax refund. Paid: holiday 80 hours (£1,196.80), worked 66.67 hours (£997.38), weekend premium 8 hours (£12.00), sick payment £52.83. About £278 below the estimate. To check with the manager or payroll:
+  - [ ] Worked hours: the rota gives 80 worked hours in November (32 in the week of 09-11, 40 in the week of 16-11, 8 on 30-11), the payslip pays 66.67. The app's worked-time total only rose about 34 hours between 12-11 and 27-11 against 48 rostered, so some clock-ins may be missing. Check day by day in the app.
+  - [ ] Weekend premium: 8 hours paid, rota has 16 (Sat 14 and Sat 21).
+  - [ ] Sick day 09-11-2026: paid £52.83, not a full day (£119.68). Ask how sick pay is worked out.
+  - [ ] Dart Charge £35 not on this payslip. Claim it in Inet.
 - Tax code fixed to 1257L from 11-11-2026; refund expected on the December payslip. See Tax in [[Finance]].
 - Owed £35 for a Dart Charge from helping at Bluewater. Can be claimed in the Inet app; not claimed yet (17-11-2026). Chase if not in the next payslip.
 
@@ -45,3 +50,4 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
 - 13-11-2026: holiday 02-11-2026 to 06-11-2026 added; November pay estimated.
 - 17-11-2026: Dart Charge can be claimed in the Inet app.
 - 28-11-2026: shifts added for 14-12-2026 to 27-12-2026 from the rota. Working Boxing Day (26-12-2026, bank holiday): check whether it pays extra.
+- 10-12-2026: November payslip checked; possible missing hours, weekend premium and sick pay queries listed in Notes.

@@ -80,7 +80,7 @@ A budget of 0 means no monthly budget yet (or one-off costs).
 ## Debts and money owed
 - **University accommodation: £2,800 owed.** Plan: pay in instalments on the Amex card (arrived 17-11-2026, limit £2,300, so it can't take the full £2,800 in one go). Things to weigh before deciding: interest if the Amex isn't cleared in full each month, and how much of the limit it uses (high use can lower a credit score). The NatWest balance could cover it outright. Not financial advice: check the terms of the Amex and the accommodation's payment options.
 - **Owed to me: £35** Dart Charge from Bershka (Bluewater trip). Claim it through the Inet app (Bradley heard this 17-11-2026). Chase if not in the next payslip.
-- **Tax refund: about £884.60** overpaid, expected back automatically on the December payslip. See Tax below.
+- **Tax refund: done.** £642.40 refunded on the 10-12-2026 payslip; year-to-date tax is now correct.
 
 ## Tax
 Imported 13-11-2026 from Bradley's tax refund chat. Sensitive details (NI number, bank details, HMRC login) stay on payslips and in the HMRC app, not here.
@@ -99,10 +99,11 @@ Imported 13-11-2026 from Bradley's tax refund chat. Sensitive details (NI number
 | 10-09-2026 | August | 1255L M1 | £3,231.51 | £436.80 | £174.68 | £2,620.03 |
 | 10-10-2026 | September | 1255L M1 | £2,454.69 | £281.60 | £112.53 | £2,060.56 |
 | 10-11-2026 | October | 1255L M1 | £2,907.44 | £372.00 | £148.75 | £2,386.69 |
+| 10-12-2026 | November | 1257L | £2,259.01 | −£642.40 (refund) | £96.88 | £2,804.53 |
 
 ### Tax to-do
-- [ ] Check the December payslip (about 10-12-2026): code 1257L with no M1 or X, and the refund shown
-- [ ] If no refund on the December payslip, contact ITX payroll
+- [x] Check the December payslip (about 10-12-2026): code 1257L with no M1 or X, and the refund shown. Done 10-12-2026: 1257L, refund £642.40, year-to-date tax now £448.00, which matches what's due on £11,674.65
+- [x] If no refund on the December payslip, contact ITX payroll. Not needed: refunded 10-12-2026
 - [x] Check the HMRC account shows estimated income of £21,000 (confirmed 17-11-2026)
 - [ ] Check whether untaxed savings interest is over £1,000 a year (if so, about £3.60 tax may be due)
 - [ ] Student loan: repayments start April 2027, confirmed by SLC on 17-11-2026 ([[2026-11-17 Student Loans Company - Repaying your student loan]]). Still to check in the SLC account: which plan, the balance, and that the email on the account is personal, not a university one
@@ -165,3 +166,4 @@ One line per balance check, for the spending dashboard's savings page. Take the 
 - 25-11-2026: Savings balances log added for the Power BI [[Spending Dashboard]]. Export: `python "30 Personal/Finance/_scripts/export_spending.py"`.
 - 26-11-2026: NatWest credit card missing from the app after a fraud check; contacting NatWest.
 - 26-11-2026: NatWest removing the blocks and reinstating the credit card.
+- 10-12-2026: November payslip: gross £2,259.01, tax refund £642.40, NI £96.88, net £2,804.53. Tax now correct. Gross about £278 below the estimate: see [[Bershka]].
