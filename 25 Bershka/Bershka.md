@@ -21,8 +21,8 @@ status: active
 | 09-11-2026 | Mon 9 sick day (paid). Tue 10 12:30-16:00 and 17:00-21:30. Wed 11 12:30-15:30 and 16:30-21:30. Thu 12 10:00-19:00. Sat 14 14:00-22:00. Fri 13 and Sun 15 off. | 32 (weekend 8) + sick day |
 | 16-11-2026 | Tue 17 10:00-19:00. Wed 18 10:00-19:00 (planned to call in sick, then went in, 18-11-2026; check the hours worked). Thu 19 12:30-21:30. Fri 20 12:30-21:30. Sat 21 13:00-22:00. Mon 16 and Sun 22 off. | 40 (weekend 8) |
 | 23-11-2026 | Mon 23 to Fri 27 paid holiday. Sat 28 and Sun 29 off. | Holiday |
-| 30-11-2026 | Mon 30 12:00-21:00. Tue 1 Dec 12:30-21:30. Fri 4 12:30-21:30. Sat 5 11:00-19:00. Sun 6 10:00-18:00. Wed 2 and Thu 3 off. | 40 (weekend 16) |
-| 07-12-2026 | Tue 8 13:30-21:30. Wed 9 13:30-21:30. Thu 10 11:00-19:00. Fri 11 13:30-21:30. Sat 12 10:00-18:00. Mon 7 and Sun 13 off. | 40 (weekend 8) |
+| 30-11-2026 | Mon 30 12:00-21:00. Tue 1 and Wed 2 Dec shown grey in the app (holiday or absence, to confirm). Thu 3 09:30-17:30. Fri 4 12:30-17:00 and 18:00-21:30. Sat 5 11:05-19:00. Sun 6 10:00-18:00. | 8 in November; about 32 in December (weekend 16), plus 1 and 2 Dec if paid |
+| 07-12-2026 | Tue 8 13:30-21:30. Wed 9 13:30-21:30. Thu 10 11:00-19:00. Sat 12 08:00-17:00. Sun 13 10:00-18:00. Mon 7 (grey) and Fri 11 off. | 40 (weekend 16) |
 | 14-12-2026 | Mon 14 13:30-22:30. Wed 16 13:30-22:30. Thu 17 09:30-18:30. Fri 18 13:30-22:30. Sat 19 14:00-23:00. Tue 15 and Sun 20 off. | 40 (weekend 8) |
 | 21-12-2026 | Mon 21 12:30-21:30. Wed 23 12:30-21:30. Thu 24 10:00-19:00. Sat 26 (Boxing Day, bank holiday) 10:00-19:00. Sun 27 10:00-18:00. Tue 22 off, Fri 25 Christmas Day (closed). | 40 (weekend 16) |
 | 28-12-2026 | Mon 28 bank holiday. Rest not published yet. | |
@@ -38,6 +38,7 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
   - [ ] Weekend premium: 8 hours paid, rota has 16 (Sat 14 and Sat 21).
   - [ ] Sick day 09-11-2026: paid £52.83, not a full day (£119.68). Ask how sick pay is worked out.
   - [ ] Dart Charge £35 not on this payslip. Claim it in Inet.
+- December pay estimate (paid 10-01-2027), from the app rota on 11-12-2026, 3 to 27 December: about 152 paid hours, 56 at weekends. Gross about £2,357, net about £1,990 (tax about £262, NI about £105). If 18 and 19 December are unpaid: about £2,105 gross, £1,810 net. Not included: 1 and 2 December (grey in the app) and any shifts from 29 to 31 December (each 8-hour shift about +£120 gross, +£86 net). Check against clocked hours, as November paid clocked hours.
 - Tax code fixed to 1257L from 11-11-2026; refund expected on the December payslip. See Tax in [[Finance]].
 - Owed £35 for a Dart Charge from helping at Bluewater. Can be claimed in the Inet app; not claimed yet (17-11-2026). Chase if not in the next payslip.
 
@@ -51,3 +52,4 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
 - 17-11-2026: Dart Charge can be claimed in the Inet app.
 - 28-11-2026: shifts added for 14-12-2026 to 27-12-2026 from the rota. Working Boxing Day (26-12-2026, bank holiday): check whether it pays extra.
 - 10-12-2026: November payslip checked; possible missing hours, weekend premium and sick pay queries listed in Notes.
+- 11-12-2026: rota updated from the app (changes in the weeks of 30-11 and 07-12); December pay estimated.
