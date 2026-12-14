@@ -38,7 +38,7 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
   - [x] Weekend premium: 8 hours paid is right, Sat 21 was not worked (checked 12-12-2026).
   - [ ] Sick day 09-11-2026: paid £52.83, not a full day (£119.68). Ask how sick pay is worked out.
   - [ ] Dart Charge £35 not on this payslip. Claim it in Inet.
-- December pay estimate (paid 10-01-2027), from the app rota on 11-12-2026, 3 to 27 December: about 152 paid hours, 56 at weekends. Gross about £2,955, net about £2,421 (tax about £381, NI about £153), including double pay for 8 hours on Boxing Day and on 28 December, plus 30 and 31 December at 8 hours each (times to confirm). If 18 and 19 December are unpaid: about £2,704 gross, £2,240 net. Check against clocked hours, as November paid clocked hours.
+- December pay estimate (paid 10-01-2027), from the app rota on 11-12-2026, 3 to 31 December: about 176 paid hours, 56 at weekends. Gross about £2,955, net about £2,421 (tax about £381, NI about £153), including double pay for 8 hours on Boxing Day and on 28 December, plus 30 and 31 December at 8 hours each (times to confirm). If 18 and 19 December are unpaid: about £2,704 gross, £2,240 net. Check against clocked hours, as November paid clocked hours.
 - Tax code fixed to 1257L from 11-11-2026; refund expected on the December payslip. See Tax in [[Finance]].
 - Owed £35 for a Dart Charge from helping at Bluewater. Can be claimed in the Inet app; not claimed yet (17-11-2026). Chase if not in the next payslip.
 
