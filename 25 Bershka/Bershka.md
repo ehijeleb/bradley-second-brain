@@ -7,7 +7,7 @@ status: active
 
 > [!info] Snapshot
 > **What:** Bradley's current job, sales assistant at Bershka Lakeside. Employer on payslips: ITX UK Limited. Started 20-07-2026.
-> **Pay:** £14.96 an hour from September 2026 (£13.50 in July, £14.85 in August), plus £1.50 at weekends. 40 hours a week. Pay period is the calendar month (1st to last day), paid on the 10th of the next month.
+> **Pay:** £14.96 an hour from September 2026 (£13.50 in July, £14.85 in August), plus £1.50 at weekends. Bank holidays pay double. 40 hours a week. Pay period is the calendar month (1st to last day), paid on the 10th of the next month.
 > **Logging pay:** in the month the money arrives, for example `- 10-12-2026 Bershka (November) [income:: Wages] [hours:: 140] [deductions:: 0]` plus a weekend line with `[rate:: 16.46]`. Or just `[amt::]` from the payslip.
 > **Breaks:** 9-hour shift: 1 hour unpaid lunch plus 20-minute paid break (8 paid). 8-hour shift: 30-minute lunch, paid (8 paid).
 > **Shifts:** Bradley will send his schedule; Claude can send it as an `.ics` file for his Google Calendar (see [[CLAUDE]] rules) and work out expected pay from it.
@@ -38,7 +38,7 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
   - [x] Weekend premium: 8 hours paid is right, Sat 21 was not worked (checked 12-12-2026).
   - [ ] Sick day 09-11-2026: paid £52.83, not a full day (£119.68). Ask how sick pay is worked out.
   - [ ] Dart Charge £35 not on this payslip. Claim it in Inet.
-- December pay estimate (paid 10-01-2027), from the app rota on 11-12-2026, 3 to 27 December: about 152 paid hours, 56 at weekends. Gross about £2,357, net about £1,990 (tax about £262, NI about £105). If 18 and 19 December are unpaid: about £2,105 gross, £1,810 net. Not included: any shifts from 29 to 31 December (each 8-hour shift about +£120 gross, +£86 net). Check against clocked hours, as November paid clocked hours.
+- December pay estimate (paid 10-01-2027), from the app rota on 11-12-2026, 3 to 27 December: about 152 paid hours, 56 at weekends. Gross about £2,477, net about £2,076 (tax about £286, NI about £115), including double pay for 8 hours on Boxing Day (+£119.68). If 18 and 19 December are unpaid: about £2,225 gross, £1,896 net. Not included: any shifts from 29 to 31 December (each 8-hour shift about +£120 gross, +£86 net). Check against clocked hours, as November paid clocked hours.
 - Tax code fixed to 1257L from 11-11-2026; refund expected on the December payslip. See Tax in [[Finance]].
 - Owed £35 for a Dart Charge from helping at Bluewater. Can be claimed in the Inet app; not claimed yet (17-11-2026). Chase if not in the next payslip.
 
@@ -50,7 +50,8 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
 - 13-11-2026: corrected, 30-minute lunch on 8-hour shifts is paid.
 - 13-11-2026: holiday 02-11-2026 to 06-11-2026 added; November pay estimated.
 - 17-11-2026: Dart Charge can be claimed in the Inet app.
-- 28-11-2026: shifts added for 14-12-2026 to 27-12-2026 from the rota. Working Boxing Day (26-12-2026, bank holiday): check whether it pays extra.
+- 28-11-2026: shifts added for 14-12-2026 to 27-12-2026 from the rota. Working Boxing Day (26-12-2026, bank holiday): bank holidays pay double (Bradley, 14-12-2026).
 - 10-12-2026: November payslip checked; possible missing hours, weekend premium and sick pay queries listed in Notes.
 - 11-12-2026: rota updated from the app (changes in the weeks of 30-11 and 07-12); December pay estimated.
 - 12-12-2026: November hours checked against the app: none missing. 20 and 21 November show as absences; 18 November started 10:20. In the app, grey = day off, blue bar = holiday, half-blue = absence.
+- 14-12-2026: bank holidays pay double; December estimate updated for Boxing Day.
