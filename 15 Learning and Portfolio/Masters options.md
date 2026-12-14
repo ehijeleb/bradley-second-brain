@@ -9,6 +9,9 @@ status: active
 > Bradley is considering a master's in machine learning / AI (14-12-2026). Shortlist below from web searches on 14-12-2026; fees and requirements change, so check each university's own page before applying. Most start September 2027 and applications are open now.
 > **Big plus:** he lives in Rainham, so a London course could be done from home, which cuts the cost a lot.
 
+## Direction (14-12-2026)
+Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: technical ML/AI courses or Computer Science conversion MSc courses, not statistics or data science. Biggest gap is software engineering (Git, testing, building apps) and deep learning frameworks. Not searching for ML engineer jobs yet; build skills first (CS50, CS50 AI, PyTorch, one AI app on GitHub).
+
 ## Shortlist (UK fees unless stated)
 | University | Course | Entry | UK fee | Deadline | Fit |
 | --- | --- | --- | --- | --- | --- |
@@ -54,4 +57,5 @@ status: active
 - [GOV.UK: Funding for postgraduate study](https://www.gov.uk/postgraduate-loan) · [GOV.UK: 2026/27 postgraduate applications open](https://www.gov.uk/government/news/postgraduate-student-finance-applications-are-now-open-for-2627)
 
 ## Status log
+- 14-12-2026: direction set: build AI. Job search not changed.
 - 14-12-2026: created. Shortlist of London ML/AI master's for September 2027.
