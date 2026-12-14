@@ -21,6 +21,15 @@ status: active
 | Brunel | MSc Artificial Intelligence | Check | Check | Check | Safer option |
 | Imperial | MSc Computing (AI and ML) | First in a subject with substantial computing | Not checked | Round 3: 07-01-2027 to 10-03-2027 | Not eligible (needs a First in computing) |
 
+## Research checklist (for each course)
+- [ ] **Modules:** how much is machine learning and AI theory, how much coding, any sports or finance applications?
+- [ ] **Entry:** exact requirement for a joint Maths and Sports Science degree; do they want programming evidence?
+- [ ] **Fees (2027/28, Home)** and any scholarships or alumni discounts (Nottingham Trent alumni discount if looking there).
+- [ ] **Deadline** and what the application needs (personal statement, references, transcript).
+- [ ] **Careers:** where graduates go (LinkedIn: search the course name, People tab), industry projects or placements.
+- [ ] **Format:** full or part-time, days on campus, commute from Rainham.
+- [ ] **Open days or webinars:** most run virtual events in January to March. Ask: "What background do successful applicants from maths-type degrees have?"
+
 ## Funding
 - **Postgraduate Master's Loan (England):** up to **£13,206** for courses starting from 01-08-2026 (2026/27 rate; 2027/28 not published yet). One loan for the whole course, full or part-time; must be a full master's (180 credits) and his first postgraduate course. Repaid alongside the undergraduate loan.
 - Fees of £13k to £21.5k mean the loan covers some or all of the fee but little or none of living costs. Living at home helps.
