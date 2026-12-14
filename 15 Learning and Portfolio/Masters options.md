@@ -37,6 +37,13 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 - **Postgraduate Master's Loan (England):** up to **£13,206** for courses starting from 01-08-2026 (2026/27 rate; 2027/28 not published yet). One loan for the whole course, full or part-time; must be a full master's (180 credits) and his first postgraduate course. Repaid alongside the undergraduate loan.
 - Fees of £13k to £21.5k mean the loan covers some or all of the fee but little or none of living costs. Living at home helps.
 
+## Scholarships and discounts (14-12-2026, check each before applying)
+- **Martingale Foundation scholarships** (Google DeepMind's UK AI master's scholarships now run through it, per several sites): full tuition, research costs and a living stipend for selected maths and AI master's and PhDs at partner universities (UCL ML and data science routes named). Aimed at UK home-fee students; eligibility rules (schooling in the UK, likely financial need) vary between sources. **Deadline for 2027 may already have passed (one source says 18-10-2026 for UCL).** Check the Martingale Foundation's own site.
+- **NTU alumni discount:** 20% off most NTU postgraduate fees for alumni who graduated within 6 years; can't be combined beyond 50% with other awards. Only useful for an NTU course (Nottingham or online).
+- **Each university's own scholarships:** check the fees and funding page of every course on the shortlist (merit awards, low-income bursaries, women in tech or underrepresented-group awards).
+- **Charities and trusts:** small grants (often £500 to £2,000) from educational trusts; university funding offices and postgraduate funding databases list them.
+- **Employer sponsorship:** a part-time master's paid by an employer later on.
+
 ## Things to weigh
 - ML/AI master's are coding-heavy and competitive. His Python is academic; CS50 (in progress) and a Python ML project would strengthen an application.
 - For sports betting quant or data science roles, an MSc in Statistics or Data Science is just as useful as "AI".
@@ -57,5 +64,6 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 - [GOV.UK: Funding for postgraduate study](https://www.gov.uk/postgraduate-loan) · [GOV.UK: 2026/27 postgraduate applications open](https://www.gov.uk/government/news/postgraduate-student-finance-applications-are-now-open-for-2627)
 
 ## Status log
+- 14-12-2026: scholarships and discounts added (Martingale, NTU alumni 20%, university awards, trusts).
 - 14-12-2026: direction set: build AI. Job search not changed.
 - 14-12-2026: created. Shortlist of London ML/AI master's for September 2027.
