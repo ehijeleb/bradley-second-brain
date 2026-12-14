@@ -1,0 +1,48 @@
+---
+type: reference
+area: learning
+status: active
+---
+# Masters options
+
+> [!info] What this is
+> Bradley is considering a master's in machine learning / AI (14-12-2026). Shortlist below from web searches on 14-12-2026; fees and requirements change, so check each university's own page before applying. Most start September 2027 and applications are open now.
+> **Big plus:** he lives in Rainham, so a London course could be done from home, which cuts the cost a lot.
+
+## Shortlist (UK fees unless stated)
+| University | Course | Entry | UK fee | Deadline | Fit |
+| --- | --- | --- | --- | --- | --- |
+| UCL | MSc Machine Learning | 2:1 in a highly quantitative subject; comfortable with linear algebra and calculus | £21,500 (2027/28) | 19-10-2026 to 27-08-2027 (no visa needed) | Stretch: very competitive, coding-heavy |
+| UCL | MSc Data Science and Machine Learning | 2:1, quantitative | Check | Check | Stretch |
+| King's College London | MSc Artificial Intelligence | High 2:1 (65%+) in computer science or a quantitative subject such as maths; calculus, linear algebra, vectors | Check (international listed £40,450 for 2026) | Check | Realistic if final mark is 65%+ |
+| Queen Mary | MSc Artificial Intelligence | 2:1 in computing, engineering, maths or related | Check (not confirmed) | Check | Realistic |
+| Queen Mary | MSc AI and Machine Learning in Science | Check | £13,550 (Home) | Check | Realistic |
+| City St George's | MSc Artificial Intelligence | 2:1 | Not found | Check | Realistic |
+| Brunel | MSc Artificial Intelligence | Check | Check | Check | Safer option |
+| Imperial | MSc Computing (AI and ML) | First in a subject with substantial computing | Not checked | Round 3: 07-01-2027 to 10-03-2027 | Not eligible (needs a First in computing) |
+
+## Funding
+- **Postgraduate Master's Loan (England):** up to **£13,206** for courses starting from 01-08-2026 (2026/27 rate; 2027/28 not published yet). One loan for the whole course, full or part-time; must be a full master's (180 credits) and his first postgraduate course. Repaid alongside the undergraduate loan.
+- Fees of £13k to £21.5k mean the loan covers some or all of the fee but little or none of living costs. Living at home helps.
+
+## Things to weigh
+- ML/AI master's are coding-heavy and competitive. His Python is academic; CS50 (in progress) and a Python ML project would strengthen an application.
+- For sports betting quant or data science roles, an MSc in Statistics or Data Science is just as useful as "AI".
+- Part-time (2 years while working) is an option at some universities.
+- Applying now keeps the option open; a place can be declined if a good job comes up.
+
+## To find out (Bradley)
+- [ ] Final degree percentage (KCL needs 65%+)
+- [ ] Full-time or part-time
+- [ ] Budget: how much of fees and living costs is manageable
+
+## Sources (14-12-2026)
+- [UCL MSc Machine Learning](https://www.ucl.ac.uk/study/prospective-students/graduate/courses/machine-learning-msc) · [UCL Data Science and Machine Learning MSc](https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/data-science-and-machine-learning-msc)
+- [KCL MSc AI entry requirements](https://www.kcl.ac.uk/study/postgraduate-taught/courses/artificial-intelligence-msc/requirements) · [IDP: KCL MSc AI](https://www.idp.com/universities-and-colleges/kings-college-london/msc-artificial-intelligence/PRG-UK-00299268/?lang=zk)
+- [QMUL AI and Machine Learning in Science MSc](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/artificial-intelligence-and-machine-learning-in-science-msc/) · [Hotcourses: QMUL AI MSc](https://www.hotcoursesabroad.com/india/course/uk/artificial-intelligence-msc/57158966/program.html)
+- [City St George's MSc AI](https://www.citystgeorges.ac.uk/prospective-students/courses/postgraduate/artificial-intelligence) · [Brunel AI MSc](https://www.brunel.ac.uk/study/courses/artificial-intelligence-msc)
+- [Imperial Computing (AI and ML) MSc](https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/)
+- [GOV.UK: Funding for postgraduate study](https://www.gov.uk/postgraduate-loan) · [GOV.UK: 2026/27 postgraduate applications open](https://www.gov.uk/government/news/postgraduate-student-finance-applications-are-now-open-for-2627)
+
+## Status log
+- 14-12-2026: created. Shortlist of London ML/AI master's for September 2027.
