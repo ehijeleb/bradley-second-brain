@@ -22,6 +22,9 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 | Queen Mary | MSc AI and Machine Learning in Science | Good 2:2+ in maths, physics, chemistry, computing, engineering or another STEM subject; **no programming experience required** (UCAS 2027 listing) | £13,550 (Home) | Check | **Top candidate (15-12-2026):** designed for people with no coding background; theoretical or practical strand; real science data (CERN, astronomy); commutable from Rainham |
 | City St George's | MSc Artificial Intelligence | 2:1 | Not found | Check | Realistic |
 | Brunel | MSc Artificial Intelligence | Check | Check | Check | Safer option |
+| Queen Mary | **MSc Computer Science (Conversion)** | For non-computing graduates (check exact entry) | £13,550 full time; part time £7,000 a year over 2 years (listed for 2027, not confirmed) | Check | **Best fit for "building" (16-12-2026):** software development foundations for people from other subjects. QMUL alumni discounts don't apply (NTU graduate) |
+| UCL | MSc Computer Science (conversion) | Check | Check | Check | Well known conversion route; details not verified |
+| London South Bank | MSc Computer Science (Conversion) | Check | About £12,400 to £14,040 (sources conflict) | Check, January 2027 start listed | Safer option |
 | Imperial | MSc Computing (AI and ML) | First in a subject with substantial computing | Not checked | Round 3: 07-01-2027 to 10-03-2027 | Not eligible (needs a First in computing) |
 
 ## Research checklist (for each course)
@@ -64,6 +67,7 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 - [GOV.UK: Funding for postgraduate study](https://www.gov.uk/postgraduate-loan) · [GOV.UK: 2026/27 postgraduate applications open](https://www.gov.uk/government/news/postgraduate-student-finance-applications-are-now-open-for-2627)
 
 ## Status log
+- 16-12-2026: Bradley felt QMUL AI and ML in Science has little building and developing (it applies ML to science data). Added Computer Science conversion courses (QMUL, UCL, LSBU), which teach software development from scratch.
 - 15-12-2026: QMUL entry confirmed via the UCAS 2027 listing (good 2:2 STEM, no programming needed). Personal statement drafted: [[QMUL personal statement]].
 - 15-12-2026: watched Queen Mary's video on the MSc AI and Machine Learning in Science: built for non-coders, two strands (theoretical or practical), projects on real science data, covers LLMs and agentic AI. Marked top candidate. To check: joint degree accepted, non-physics project possible, modules, careers, 2027 fee and deadline.
 - 14-12-2026: scholarships and discounts added (Martingale, NTU alumni 20%, university awards, trusts).
