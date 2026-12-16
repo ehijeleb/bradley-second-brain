@@ -36,6 +36,9 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 - [ ] **Format:** full or part-time, days on campus, commute from Rainham.
 - [ ] **Open days or webinars:** most run virtual events in January to March. Ask: "What background do successful applicants from maths-type degrees have?"
 
+## Jobs after a CS conversion (16-12-2026)
+Best fits for maths + data + sport: **data engineer, analytics engineer, ML / AI engineer, quant developer (betting and trading), backend developer, sports tech developer.** Easier first steps: QA / test engineer, support engineer, BI developer. Others: frontend / full-stack, mobile, cloud / DevOps, SRE, cybersecurity, solutions engineer, game developer, technical product manager (later).
+
 ## Funding
 - **Postgraduate Master's Loan (England):** up to **£13,206** for courses starting from 01-08-2026 (2026/27 rate; 2027/28 not published yet). One loan for the whole course, full or part-time; must be a full master's (180 credits) and his first postgraduate course. Repaid alongside the undergraduate loan.
 - Fees of £13k to £21.5k mean the loan covers some or all of the fee but little or none of living costs. Living at home helps.
