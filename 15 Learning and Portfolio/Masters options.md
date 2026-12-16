@@ -22,7 +22,7 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 | Queen Mary | MSc AI and Machine Learning in Science | Good 2:2+ in maths, physics, chemistry, computing, engineering or another STEM subject; **no programming experience required** (UCAS 2027 listing) | £13,550 (Home) | Check | **Top candidate (15-12-2026):** designed for people with no coding background; theoretical or practical strand; real science data (CERN, astronomy); commutable from Rainham |
 | City St George's | MSc Artificial Intelligence | 2:1 | Not found | Check | Realistic |
 | Brunel | MSc Artificial Intelligence | Check | Check | Check | Safer option |
-| Queen Mary | **MSc Computer Science (Conversion)** | For non-computing graduates (check exact entry) | £13,550 full time; part time £7,000 a year over 2 years (listed for 2027, not confirmed) | Check | **Best fit for "building" (16-12-2026):** software development foundations for people from other subjects. QMUL alumni discounts don't apply (NTU graduate) |
+| Queen Mary | **MSc Computer Science (Conversion)** | **Verified 16-12-2026:** 2:1+ in a degree not related to computing (good 2:2 considered) | **£13,550** full time (1 year) or **£7,000 a year** part time (2 years), September 2027; £2,000 deposit | No fixed deadline found; apply early (programmes can fill) | **Best fit for "building" (16-12-2026):** software development foundations for people from other subjects. QMUL alumni discounts don't apply (NTU graduate) |
 | UCL | MSc Computer Science (conversion) | Check | Check | Check | Well known conversion route; details not verified |
 | London South Bank | MSc Computer Science (Conversion) | Check | About £12,400 to £14,040 (sources conflict) | Check, January 2027 start listed | Safer option |
 | Imperial | MSc Computing (AI and ML) | First in a subject with substantial computing | Not checked | Round 3: 07-01-2027 to 10-03-2027 | Not eligible (needs a First in computing) |
@@ -35,6 +35,17 @@ Bradley wants to **build AI** (AI/ML engineering), not just analyse data. So: te
 - [ ] **Careers:** where graduates go (LinkedIn: search the course name, People tab), industry projects or placements.
 - [ ] **Format:** full or part-time, days on campus, commute from Rainham.
 - [ ] **Open days or webinars:** most run virtual events in January to March. Ask: "What background do successful applicants from maths-type degrees have?"
+
+## QMUL MSc Computer Science (Conversion): details (official page, 16-12-2026)
+- Mile End, September 2027. BCS accredited (partly meets Chartered IT Professional requirements).
+- **Core:** Computer Programming, Introduction to Software Engineering, Algorithms, Database Systems, Computer Architecture and Networks, Security and Authentication, Project.
+- **Guided electives:** Interactive System Design, **Web Application Development**, **Data Analytics**, **Risk and Decision-Making for Data Science and AI**. Business or Software Systems stream.
+- Assessment: 67% modules (coursework and exams), 33% final project. Past projects include a Python data platform, an Android app, a Bayesian network web app for cardiology.
+- **No dedicated machine learning or deep learning module**: strong for building software, light on AI. ML would come from electives, the project and self-study.
+- **Staff of interest:** Dr Anthony Constantinou (Bayesian AI, applied to sports, finance and gaming); Prof Martin Neil (Bayesian modelling and risk). A sports AI project could fit.
+- Careers listed: IT consultants, web developers, systems analysts, software designers, network engineers; employers of the School's graduates include Microsoft, Barclays Capital, KPMG, TfL, Sky.
+- **Applying:** "Apply now" on the course page; no application fee. Needs: degree transcript, 1 or 2 referees (academic, since graduated within 5 years; references must come from a university email), statement of purpose (about one side of A4: why this course and future career), CV. Max two taught programmes per cycle at QMUL, so he could also apply to AI and ML in Science.
+- Source: [QMUL course page](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/t1/2027/computer-science-conversion-msc/) · [QMUL how to apply](https://www.qmul.ac.uk/postgraduate/taught/applyfortaughtprogrammes/)
 
 ## Jobs after a CS conversion (16-12-2026)
 Best fits for maths + data + sport: **data engineer, analytics engineer, ML / AI engineer, quant developer (betting and trading), backend developer, sports tech developer.** Easier first steps: QA / test engineer, support engineer, BI developer. Others: frontend / full-stack, mobile, cloud / DevOps, SRE, cybersecurity, solutions engineer, game developer, technical product manager (later).
@@ -70,6 +81,7 @@ Best fits for maths + data + sport: **data engineer, analytics engineer, ML / AI
 - [GOV.UK: Funding for postgraduate study](https://www.gov.uk/postgraduate-loan) · [GOV.UK: 2026/27 postgraduate applications open](https://www.gov.uk/government/news/postgraduate-student-finance-applications-are-now-open-for-2627)
 
 ## Status log
+- 16-12-2026: QMUL CS Conversion page read (www.qmul.ac.uk allowed in the cloud environment). Details, modules and application requirements added.
 - 16-12-2026: Bradley felt QMUL AI and ML in Science has little building and developing (it applies ML to science data). Added Computer Science conversion courses (QMUL, UCL, LSBU), which teach software development from scratch.
 - 15-12-2026: QMUL entry confirmed via the UCAS 2027 listing (good 2:2 STEM, no programming needed). Personal statement drafted: [[QMUL personal statement]].
 - 15-12-2026: watched Queen Mary's video on the MSc AI and Machine Learning in Science: built for non-coders, two strands (theoretical or practical), projects on real science data, covers LLMs and agentic AI. Marked top candidate. To check: joint degree accepted, non-physics project possible, modules, careers, 2027 fee and deadline.
