@@ -75,6 +75,7 @@ views:
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
 ## Considered, not applied
+- Ascendion (agency) for an unnamed global financial client: Quantitative Data Analyst, about 8-month contract, London hybrid 2 to 3 days, ingesting and cleaning financial time series data (18-12-2026). Fit 6/10. Advert asks for an undergraduate student; pay not stated. Bradley to decide whether to reply.
 - British Airways, Data Science Apprentice, Heathrow (Level 6 BSc Data Science degree apprenticeship, £27,611, 3 years, start 01-09-2027, closes 19-11-2026). Fit 5/10: strong on skills, but a second bachelor's, and existing degree holders may not be eligible for apprenticeship funding. Not applied: dropped by Bradley (02-12-2026).
 - Betway, Sports Trader (Esports), Gzira, Malta (hybrid, req JR13815). Fit 3/10.
 - Graduate Sports Data Scientist, Exeter (aggregator listing, thought to be ATASS Sports). The role turned out not to exist.

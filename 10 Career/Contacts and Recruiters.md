@@ -23,6 +23,7 @@ status: active
 - 
 
 ## Status log
+- 18-12-2026: Sanket Shah (Ascendion, staffing agency, London) emailed about an 8-month contract Quantitative Data Analyst role at an unnamed global financial client ([[2026-12-18 Ascendion - Quantitative Data Analyst role]]). Fit 6/10; advert says "undergraduate student". Reply drafted.
 - 03-12-2026: Olivia Ross: no ION feedback yet, their contact has been off unwell. She'll update.
 - 02-12-2026: added Jake Sparshott (GRB), messaged 07-09-2026 about APP-009.
 - 02-12-2026: Olivia Ross had no ION feedback. Email drafted asking for any feedback and future roles.
