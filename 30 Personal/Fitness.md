@@ -36,6 +36,23 @@ Sent to Bradley as `Gym plan.ics` to import into Google Calendar on 13-11-2026.
 ## Breakfasts
 Vanilla protein powder bought 04-12-2026. In hand 16-12-2026: Applied Nutrition Diet Protein, Vanilla Ice Cream (450 g bag, 18 scoops of 25 g, best before 12-2028). Per 25 g scoop: 90 kcal, 20 g protein, 1.7 g carbs, 0.8 g sugar. Log it in Cronometer as 25 g per scoop. Doesn't like yoghurt bowls.
 - **Usual: protein oats.** Microwave oats with milk, let it sit 30 seconds, stir in 1 scoop with a splash of cold milk (not before cooking, it goes clumpy), berries on top. About 35-40g protein.
+
+### Protein oats recipe (18-12-2026)
+| Ingredient | Amount |
+| --- | --- |
+| Quaker Oat So Simple Golden Syrup | 2 sachets (72 g) |
+| Tesco semi-skimmed milk | 230 ml (200 ml to cook, 30 ml cold) |
+| Applied Nutrition Diet Protein, vanilla | 1 scoop (25 g) |
+| Banana | 1 medium, sliced |
+| Frozen blueberries | 80 g |
+| Nutella | about 15 g (optional) |
+
+1. Empty both sachets into a large bowl with 200 ml of milk. Microwave 2 minutes, stir, then 30 to 60 seconds more until thick.
+2. Leave 30 seconds. Mix the scoop with the 30 ml of cold milk in a mug until smooth, then stir it in.
+3. Top with the banana, blueberries (they thaw in the heat) and the Nutella. Add a splash of milk if too thick.
+
+Whole bowl, about: 690 kcal, 38 g protein, 105 g carbs, 15 g fat (estimates; without Nutella about 610 kcal, 10 g fat). Lighter: 1 sachet, 120 ml milk to cook. Cronometer: log each ingredient, or save it as a recipe and log a fraction of a serving (18-12-2026 ate 3/4: about 520 kcal, 29 g protein).
+
 - **Protein pancakes:** 1 scoop, 1 banana, 2 eggs, 30g oats, blended and fried on a low heat.
 - **Protein French toast:** half a scoop whisked into 2 eggs and a splash of milk.
 - **Toast with avocado and honey** as well.
@@ -49,3 +66,4 @@ Vanilla protein powder bought 04-12-2026. In hand 16-12-2026: Applied Nutrition 
 - 13-11-2026: PureGym membership plan added; buying on Black Friday 27-11-2026.
 - 04-12-2026: breakfast rotation added (protein oats, pancakes, French toast, avocado toast).
 - 16-12-2026: protein powder details added (Applied Nutrition Diet Protein, vanilla).
+- 18-12-2026: protein oats recipe added (Oat So Simple, protein, banana, blueberries).
