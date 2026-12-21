@@ -9,7 +9,7 @@ closing_date: 2027-01-31
 deadline: 2027-01-31
 fit_score: 6
 cv_version: CV - Graduate Data Analyst - Marketing Analytics Consultancy
-opening_status: to review
+opening_status: applied
 company_size: not stated ("growing agency")
 found: 2026-12-21
 ---
@@ -39,6 +39,8 @@ A genuine graduate data analyst job at a small, growing firm: campaign reporting
 Yes, it's a graduate role starting ASAP. The tool list reads like a wish list for a £28,000 graduate post, so worth applying despite the gaps.
 
 ## How to apply
+**Applied 21-12-2026:** see [[APP-022 Marketing Analytics Consultancy (via GRB) - Graduate Data Analyst]].
+
 Through GRB: "Apply now" leads to GRB registration (vacancy 38309), then a CV upload. No cover letter or questions visible before registering. **Closes 31-01-2027.** Updated by GRB 15-12-2026.
 
 Jake Sparshott is the GRB consultant you messaged about [[APP-009 Investment Data Startup (via GRB) - Junior Data Analyst]] on 07-09-2026 (no reply). Applying through the GRB site is the reliable route.
