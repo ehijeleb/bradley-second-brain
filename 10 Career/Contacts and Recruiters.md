@@ -23,6 +23,7 @@ status: active
 - 
 
 ## Status log
+- 21-12-2026: Sanket Shah (Ascendion) replied: recent graduates OK; £100 a day through an umbrella company; start around the second week of January 2027; client is S&P Global. Rate looks very low after umbrella deductions (possibly below minimum wage per hour); reply asking about hours, the umbrella and a higher rate drafted. CV not to be submitted until Bradley agrees.
 - By 21-12-2026: Bradley replied to Sanket Shah (Ascendion) with the drafted reply: interested; asked whether graduates are OK, the rate and pay route, start date and the client's name. Chase 05-01-2027 if no reply.
 - 18-12-2026: Sanket Shah (Ascendion, staffing agency, London) emailed about an 8-month contract Quantitative Data Analyst role at an unnamed global financial client ([[2026-12-18 Ascendion - Quantitative Data Analyst role]]). Fit 6/10; advert says "undergraduate student". Reply drafted.
 - 03-12-2026: Olivia Ross: no ION feedback yet, their contact has been off unwell. She'll update.
