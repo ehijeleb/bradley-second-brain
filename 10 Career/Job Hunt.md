@@ -57,6 +57,7 @@ views:
 ```
 
 ## Next actions
+- [ ] **05-01-2027:** if no reply from Sanket Shah (Ascendion), send a short chase ([[Contacts and Recruiters]])
 - [ ] Review new openings in [[Openings search]] (searched every 5 hours, each with a tailored CV ready; ask the Career chat to send them)
 - [x] **Today (13-11-2026):** Betway's 2-week window ends. If no contact, mark [[APP-003 Betway - Junior Data Scientist]] Rejected
 - [x] **By 14-11-2026:** play the Equalture games for [[APP-006 Sigma Labs - Data Tech Graduate Training Programme]] (30 to 40 mins, one attempt)
@@ -75,7 +76,7 @@ views:
 - [[APP-007 G MASS - Graduate Underwriting Assistant Consultant]]: response to the application (applied 15-11-2026).
 
 ## Considered, not applied
-- Ascendion (agency) for an unnamed global financial client: Quantitative Data Analyst, about 8-month contract, London hybrid 2 to 3 days, ingesting and cleaning financial time series data (18-12-2026). Fit 6/10. Advert asks for an undergraduate student; pay not stated. Bradley to decide whether to reply.
+- Ascendion (agency) for an unnamed global financial client: Quantitative Data Analyst, about 8-month contract, London hybrid 2 to 3 days, ingesting and cleaning financial time series data (18-12-2026). Fit 6/10. Advert asks for an undergraduate student; pay not stated. Bradley replied by 21-12-2026 (interested; asked about eligibility, rate, start and client). Log as an application once his CV is submitted.
 - British Airways, Data Science Apprentice, Heathrow (Level 6 BSc Data Science degree apprenticeship, £27,611, 3 years, start 01-09-2027, closes 19-11-2026). Fit 5/10: strong on skills, but a second bachelor's, and existing degree holders may not be eligible for apprenticeship funding. Not applied: dropped by Bradley (02-12-2026).
 - Betway, Sports Trader (Esports), Gzira, Malta (hybrid, req JR13815). Fit 3/10.
 - Graduate Sports Data Scientist, Exeter (aggregator listing, thought to be ATASS Sports). The role turned out not to exist.
