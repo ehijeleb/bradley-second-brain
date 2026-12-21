@@ -9,7 +9,7 @@ closing_date: 2027-01-08
 deadline: 2027-01-08
 fit_score: 7
 cv_version: CV - Graduate Quantitative Research Associate - Pharma Consultancy
-opening_status: to review
+opening_status: applied
 company_size: not stated ("growing management consultancy")
 found: 2026-12-21
 ---
@@ -37,6 +37,8 @@ Essentials are a BSc in maths or another quantitative subject (2:1), strong Exce
 Yes. Advertised as a graduate role with guidance from experienced consultants; no experience asked for.
 
 ## How to apply
+**Applied 21-12-2026:** see [[APP-021 Pharma Consultancy (via GRB) - Graduate Quantitative Research Associate]].
+
 Through GRB: "Apply now" leads to GRB registration (vacancy 38324), then a CV upload; GRB screens and forwards. No cover letter or questions visible before registering. **Closes 08-01-2027.** GRB updated the advert on 18-12-2026.
 
 Note: GRB has a second, similar role, Graduate Healthcare Research Associate (London, £30,000), likely at the same consultancy; it reads as more qualitative, so it wasn't added.
