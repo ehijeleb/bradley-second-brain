@@ -10,7 +10,7 @@ cv_version: CV - Graduate Analyst - Palladium Group
 > **PDF:** `10 Career/Exports/Openings/Palladium Group/CV - Graduate Analyst - Palladium Group.pdf`. Upload as `Bradley Duke CV - Palladium Group.pdf`.
 > **Built from:** [[Experience bank]] only. Nothing marked Check; no internship percentages or time savings.
 > **Main changes:** profile pitched at consulting (analysis into recommendations for clients); client projects and the market research in the business simulation lead the Projects section; the advert's words (market research, analytical and communication skills, senior stakeholders, problem-solving) used only where the bank backs them.
-> **Left out:** the Claude Code operations system (not in the Experience bank yet). Add it to the bank first if you want it here; it would suit the "AI & Technology Implementation" side.
+> **Left out:** the Claude Code operations system (added to the Experience bank on 21-12-2026, after this CV was built). Worth adding before you apply; it would suit the "AI & Technology Implementation" side.
 
 ---
 
