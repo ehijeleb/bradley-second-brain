@@ -34,6 +34,9 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Metadata and Data Quality Analyst - Sainsburys | 05-12-2026 | Sainsbury's Metadata & Data Quality Analyst (Bradley asked; fit 4/10) | [[CV - Metadata and Data Quality Analyst - Sainsburys]] (Exports/Openings/Sainsburys/) |
 | CV - Economics and Research Analyst - Babyzone | 05-12-2026 | Babyzone Economics & Research Analyst, early childhood charity (openings search) | [[CV - Economics and Research Analyst - Babyzone]] (Exports/Openings/Babyzone/) |
 | CV - Generalist - Jumpstart | 21-12-2026 | Jumpstart Generalist stream (Founder's Associate, Ops, AI & Automation at London startups; Bradley asked) | [[CV - Generalist - Jumpstart]] (Exports/Openings/Jumpstart/) |
+| CV - Credit Risk Analyst - Castle Trust Bank | 21-12-2026 | Castle Trust Bank Credit Risk Analyst (openings search) | [[CV - Credit Risk Analyst - Castle Trust Bank]] (Exports/Openings/Castle Trust Bank/) |
+| CV - Graduate Quantitative Research Associate - Pharma Consultancy | 21-12-2026 | pharma market access consultancy via GRB (openings search) | [[CV - Graduate Quantitative Research Associate - Pharma Consultancy]] (Exports/Openings/Pharma Consultancy/) |
+| CV - Graduate Data Analyst - Marketing Analytics Consultancy | 21-12-2026 | marketing analytics consultancy via GRB (openings search) | [[CV - Graduate Data Analyst - Marketing Analytics Consultancy]] (Exports/Openings/Marketing Analytics Consultancy/) |
 | CV - Pricing Analyst - Policy Expert | 04-12-2026 | Policy Expert Pricing Analyst (openings search) | [[CV - Pricing Analyst - Policy Expert]] (Exports/Openings/Policy Expert/) |
 | CV - Graduate Analyst - Palladium Group | 21-12-2026 | Palladium Group Graduate Analyst, consulting graduate programme (openings search) | [[CV - Graduate Analyst - Palladium Group]] (Exports/Openings/Palladium Group/) |
 
