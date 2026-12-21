@@ -161,6 +161,7 @@ For each: the likely role type, why it could suit him, and how competitive it's 
 - Mirror the advert's key terms where they genuinely match.
 - Lead with the most relevant evidence; cut or shorten what doesn't support the role.
 - CV: one page for graduate roles unless he says otherwise. Plain, specific wording; quantified outcomes only where he's given the figures.
+- Sending CVs to Bradley: also send an upload-ready copy named `Bradley Duke CV.pdf` (cover letters: `Bradley Duke Cover Letter.pdf`), one file per message with the company in the caption, so the employer never sees the role or company in the file name. Copies go in the scratchpad, not the vault (Bradley asked for this on 21-12-2026).
 - Cover letter: one page, each paragraph tied to a specific requirement in the advert. No generic phrases ("passionate about", "team player").
 - Missing information (for example a project result): ask, don't estimate.
 - Show the rewritten version in full, then brief bullets on the main changes and why.
