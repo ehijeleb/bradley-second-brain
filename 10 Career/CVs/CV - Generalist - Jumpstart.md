@@ -12,6 +12,7 @@ cv_version: CV - Generalist - Jumpstart
 > **Main changes:** profile pitched at working across a startup (ops, numbers, fixing problems nobody owns); Bershka framed around operations; projects cut to the ones that show ownership and problem solving.
 > **Updated 21-12-2026:** added the AI-run personal operations system (Bradley confirmed he set up this vault, the dashboards and the rest with Claude Code); NatWest project cut to keep one page.
 > **Updated 21-12-2026 (later):** reselling taken off as work experience (Bradley: people can frown on it); NatWest project back in.
+> **21-12-2026:** automated job search taken out of the AI project (Bradley: could read badly to employers).
 > **Be ready to say:** Claude Code wrote the code; you designed it, directed it and check it. Know in plain words how the daily plan task and the export to Power BI work.
 
 ---
@@ -21,7 +22,7 @@ BRADLEY DUKE
 bradleyduke48@gmail.com | +44 (0) 7452 952 260 | linkedin.com/in/bradley-duke26 | London
 
 ## Profile
-Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with Firsts in Applied Statistics and Statistical Modelling) who likes variety and learns fast. I work full time on the floor and in the stockroom at Bershka, and taught myself Tableau to publish two dashboards. I use Claude Code to run my own work, from Power BI dashboards to an automated job search, and I want to join a London startup working across the business alongside the founder, taking on whatever matters most.
+Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with Firsts in Applied Statistics and Statistical Modelling) who likes variety and learns fast. I work full time on the floor and in the stockroom at Bershka, and taught myself Tableau to publish two dashboards. I use Claude Code to run my own work, from a daily plan to Power BI dashboards, and I want to join a London startup working across the business alongside the founder, taking on whatever matters most.
 
 ## Education
 **Nottingham Trent University** | BSc Mathematics and Sports Science | High 2:1 | 2023 - 2026
@@ -43,7 +44,7 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with F
 - Checked general ledger data in Excel with pivot tables and VLOOKUP, and recommended process improvements.
 
 ## Projects
-- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to build my own operating system in Obsidian, synced through GitHub to laptop and phone: separate AI chats for each area of my life, a scheduled daily plan and phone notification, an automated job search using the Reed and Adzuna APIs that scores roles for fit, and Python exports feeding Power BI dashboards tracking my spending and sales.
+- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to build my own operating system in Obsidian, synced through GitHub to laptop and phone: separate AI chats for each area of my life, scheduled tasks such as a daily plan and phone notification, and Python exports feeding Power BI dashboards tracking my spending and sales.
 - **Money Buys Points (Tableau Public):** built a 100 club-season dataset by hand to test whether Premier League spending buys points; checked it row by row, found 6 wrong and 13 doubtful figures and rebuilt it before publishing.
 - **Commercial Business Analysis (business simulation):** Data Analyst in a group business proposal; designed a survey with 150+ responses and used hypothesis testing in Excel and R to find three significant consumer trends, presented in a report, video pitch and poster.
 - **Energy consumption modelling (R):** compared five regression methods for an industrial client, chose the best by validation error and turned it into plain-language recommendations within a page limit.

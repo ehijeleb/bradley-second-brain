@@ -10,6 +10,7 @@ cv_version: CV - Graduate Analyst - Palladium Group
 > **PDF:** `10 Career/Exports/Openings/Palladium Group/CV - Graduate Analyst - Palladium Group.pdf`. Upload as `Bradley Duke CV.pdf`.
 > **Built from:** [[Experience bank]] only. Nothing marked Check; no internship percentages or time savings.
 > **Main changes:** profile pitched at consulting (analysis into recommendations for clients); client projects and the market research in the business simulation lead the Projects section; the advert's words (market research, analytical and communication skills, senior stakeholders, problem-solving) used only where the bank backs them.
+> **21-12-2026:** automated job search taken out of the AI project (Bradley: could read badly to employers).
 > **Updated 21-12-2026 (Bradley asked):** added the AI-run personal operations system (Claude Code) for the "AI & Technology Implementation" side, plus Power BI and AI tools in Skills; Money Buys Points cut to keep one page. Be ready to say Claude Code wrote the code and you designed, directed and checked it.
 
 ---
@@ -28,7 +29,7 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with F
 **The Campion School** | A Levels: Mathematics (B), Biology (B), Physical Education (B) | 11 GCSEs (6 to 8), including Grade 8 Mathematics
 
 ## Projects
-- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to build my own operating system in Obsidian, synced through GitHub to laptop and phone: separate AI chats for each area of my life, a scheduled daily plan and phone notification, an automated job search using the Reed and Adzuna APIs that scores roles for fit, and Python exports feeding Power BI dashboards tracking my spending and sales.
+- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to build my own operating system in Obsidian, synced through GitHub to laptop and phone: separate AI chats for each area of my life, scheduled tasks such as a daily plan and phone notification, and Python exports feeding Power BI dashboards tracking my spending and sales.
 - **Jigsaw24 industry project (R):** analysed commercially sensitive business data from a real industry partner under a confidentiality agreement, using regression to answer the partner's business questions, and presented the findings in a structured report.
 - **Commercial Business Analysis (business simulation):** Data Analyst in a group business proposal; analysed public databases to find market opportunities, designed a survey with 150+ responses and used hypothesis testing to find three significant consumer behaviour trends, presented in a report, video pitch and A1 poster.
 - **Energy consumption modelling (R):** compared multiple linear regression, LASSO, ridge, PCR and PLS for an industrial client, chose the best model by validation error, and turned the results into plain-language operational recommendations within a page limit.
