@@ -34,7 +34,7 @@ A genuine graduate scheme at a smaller consultancy (structured training, mentori
 - **"Competitive university":** address. Can't change; lead with the High 2:1, the Firsts and the self-taught dashboards.
 - **Commercial strategy, transaction advisory, due diligence:** learn. No experience; read up on what a commercial due diligence involves (market sizing, customer research) before any interview. Don't claim it.
 - **Interest in consulting:** address. Your record points at data, sport and trading; be ready to say honestly why consulting, for example the client projects and turning analysis into recommendations.
-- **AI and technology implementation:** your Claude Code operations system (in [[CV - Generalist - Jumpstart]]) would fit this, and it was added to the [[Experience bank]] on 21-12-2026, just after this CV was built. Ask the Career chat to add it before you apply.
+- **AI and technology implementation:** your Claude Code operations system (in [[CV - Generalist - Jumpstart]]) would fit this, and it was added to the [[Experience bank]] on 21-12-2026, just after this CV was built. Added to the Palladium CV on 21-12-2026.
 
 ## Realistic graduate target?
 Yes for level (entry level, 2:1, training provided). Competitive, as consulting schemes are, and the "competitive university" line may count against NTU at screening.
