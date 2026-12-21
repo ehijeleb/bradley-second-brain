@@ -35,6 +35,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Economics and Research Analyst - Babyzone | 05-12-2026 | Babyzone Economics & Research Analyst, early childhood charity (openings search) | [[CV - Economics and Research Analyst - Babyzone]] (Exports/Openings/Babyzone/) |
 | CV - Generalist - Jumpstart | 21-12-2026 | Jumpstart Generalist stream (Founder's Associate, Ops, AI & Automation at London startups; Bradley asked) | [[CV - Generalist - Jumpstart]] (Exports/Openings/Jumpstart/) |
 | CV - Pricing Analyst - Policy Expert | 04-12-2026 | Policy Expert Pricing Analyst (openings search) | [[CV - Pricing Analyst - Policy Expert]] (Exports/Openings/Policy Expert/) |
+| CV - Graduate Analyst - Palladium Group | 21-12-2026 | Palladium Group Graduate Analyst, consulting graduate programme (openings search) | [[CV - Graduate Analyst - Palladium Group]] (Exports/Openings/Palladium Group/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.

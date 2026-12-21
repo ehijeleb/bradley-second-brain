@@ -1,0 +1,57 @@
+---
+type: reference
+area: career
+company: Palladium Group
+role: Graduate Analyst
+location: City of London (EC1), with offices in Oxford and New York
+advert: https://employmenthero.com/uk/jobs/position/palladium-group-limited-graduate-analyst-66if9/
+closing_date: 2027-01-31
+deadline: 2027-01-31
+fit_score: 6
+cv_version: CV - Graduate Analyst - Palladium Group
+opening_status: to review
+company_size: not confirmed (small to mid-sized consultancy, offices in London, Oxford and New York)
+found: 2026-12-21
+---
+# Palladium Group - Graduate Analyst
+
+## The company
+Palladium Group (Palladium Digital) is an evidence-led strategy and technology consultancy working for private equity investors, their portfolio companies and corporates, including Mastercard, Unilever, energy firms and FTSE 100 companies. Services: commercial strategy, market entry and growth, digital and technology advisory, transaction support and due diligence, operational excellence, and AI implementation. ([advert](https://employmenthero.com/uk/jobs/position/palladium-group-limited-graduate-analyst-66if9/), [Palladium job listing](https://employmenthero.com/jobs/position/palladium-group-limited-manager-commercial-and-market-strategy-87sm4))
+Not the same firm as Palladium International, the international development consultancy.
+
+## Why it fits (6/10)
+A genuine graduate scheme at a smaller consultancy (structured training, mentoring, rotations) asking for a 2:1 in a relevant discipline and "strong analytical and communication skills". Your evidence: client-facing analysis (Jigsaw24, energy project), market and consumer research (business simulation survey), a High 2:1 in maths. Held at 6 because it's strategy consulting rather than data analysis (your primary target), it asks for a "competitive university", there's no commercial or due diligence experience in your record, and it starts in September 2027, so it wouldn't replace a role now.
+
+## Requirements you meet
+- **2:1 in a relevant discipline:** BSc Mathematics and Sports Science, High 2:1, Firsts in Applied Statistics and Statistical Modelling.
+- **Strong analytical skills:** regression, forecasting and hypothesis testing across eight university projects; dissertation neural network.
+- **Communication, presenting to senior stakeholders:** structured report for Jigsaw24 (a real industry partner); plain-language recommendations for a non-specialist client (energy project); group video pitch and A1 poster (business simulation).
+- **Market research and competitor analysis (responsibility):** business simulation as Data Analyst: multivariate analysis of public databases to find market opportunities, survey of 150+ responses, three significant consumer trends.
+- **Digitally fluent:** Python, R, Tableau (two published dashboards), Excel, portfolio website.
+- **Problem-solver, proactive:** dissertation dataset corrupted and rebuilt from several sources; Money Buys Points rebuilt after checking row by row.
+
+## Gaps
+- **"Competitive university":** address. Can't change; lead with the High 2:1, the Firsts and the self-taught dashboards.
+- **Commercial strategy, transaction advisory, due diligence:** learn. No experience; read up on what a commercial due diligence involves (market sizing, customer research) before any interview. Don't claim it.
+- **Interest in consulting:** address. Your record points at data, sport and trading; be ready to say honestly why consulting, for example the client projects and turning analysis into recommendations.
+- **AI and technology implementation:** your Claude Code operations system (in [[CV - Generalist - Jumpstart]]) would fit this, but it isn't in the [[Experience bank]] yet, so it's left out of this CV. Add it to the bank if you want it in.
+
+## Realistic graduate target?
+Yes for level (entry level, 2:1, training provided). Competitive, as consulting schemes are, and the "competitive university" line may count against NTU at screening.
+
+## How to apply
+Employment Hero page on the advert ("Apply now"; you'll need an Employment Hero account, which you create yourself). The page doesn't list a cover letter or questions before you start; check when you open it. Process: applications close 31 January, virtual screening in February, in-person assessment event in March, final interviews in April. Programme starts September 2027. Salary £28,000 to £30,000.
+
+## Judgement calls and unverified
+- Kept at the threshold (6/10): it's a consulting scheme rather than data analysis, but it's at a smaller firm and asks for nothing you lack except experience nobody at graduate level has.
+- Posting date: Adzuna first saw it on 09-12-2026, and a related talent-pool listing says applications opened on 08-12-2026. The Employment Hero page shows no date.
+- Company size not confirmed.
+- Closing date says "31 January" with no year; taken as 31-01-2027 given the September 2027 start.
+
+## Sources
+- [Palladium Group: Graduate Analyst (Employment Hero)](https://employmenthero.com/uk/jobs/position/palladium-group-limited-graduate-analyst-66if9/) (read 21-12-2026)
+- [Adzuna listing](https://www.adzuna.co.uk/jobs/details/5995817875) (read 21-12-2026)
+- [Palladium Group: Graduate Program Talent Pool](https://employmenthero.com/jobs/position/palladium-group-limited-graduate-program-talent-pool-expression-of-interest-8n3dn) (search result, 21-12-2026)
+- [TargetJobs: Graduate Analyst](https://targetjobs.co.uk/jobs/graduate-analyst-265169) (search result, not opened)
+
+Back to [[Openings search]]
