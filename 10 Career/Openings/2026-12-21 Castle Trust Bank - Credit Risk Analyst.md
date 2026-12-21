@@ -42,7 +42,8 @@ The advert is written for "a numerically minded graduate or early-career analyst
 Yes. The advert names graduates directly and the essentials are all academic. Pay is up to £37,000 (stated in the application form). Note: "applications will not be reviewed until January after the festive period", so there's time to write good answers, but apply before early January.
 
 ## How to apply
-Workable form ([apply page](https://apply.workable.com/castle-trust/j/35A003314C/apply/)): CV (required), cover letter optional, and these required questions:
+Workable form ([apply page](https://apply.workable.com/castle-trust/j/35A003314C/apply/)): CV (required), cover letter optional,
+(cover letter drafted 21-12-2026: [[Cover letter - Credit Risk Analyst - Castle Trust Bank]], PDF beside the CV) and these required questions:
 1. Salary expectations (max £37,000) and annual salary expectations in GBP.
 2. Right to work in the UK; no sponsorship.
 3. Commutable to London at least 3 days a week? (Yes, from Rainham.)
