@@ -10,7 +10,8 @@ cv_version: CV - Generalist - Jumpstart
 > **PDF:** `10 Career/Exports/Openings/Jumpstart/CV - Generalist - Jumpstart.pdf`. Upload as `Bradley Duke CV - Jumpstart.pdf`.
 > **Based on:** [[CV - Trading Operations Analyst - Validus Risk Management]] and [[Experience bank]] only.
 > **Main changes:** profile pitched at working across a startup (ops, numbers, fixing problems nobody owns); reselling moved up into Experience as a small operation you run yourself (sourcing, pricing, stock, margins, returns), because founders value that; Bershka framed around operations; projects cut to the ones that show ownership and problem solving.
-> **Check before sending:** the AI line says you use Claude for analysis and coding help, which the vault backs (the Money Buys Points stats). If you also use AI tools in other ways (for example running this vault), tell me and I'll add it, as that's exactly what the AI & Automation roles want.
+> **Updated 21-12-2026:** added the AI-run personal operations system (Bradley confirmed he set up this vault, the dashboards and the rest with Claude Code); NatWest project cut to keep one page.
+> **Be ready to say:** Claude Code wrote the code; you designed it, directed it and check it. Know in plain words how the daily plan task and the reselling export to Power BI work.
 
 ---
 
@@ -19,7 +20,7 @@ BRADLEY DUKE
 bradleyduke48@gmail.com | +44 (0) 7452 952 260 | linkedin.com/in/bradley-duke26 | London
 
 ## Profile
-Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with Firsts in Applied Statistics and Statistical Modelling) who likes variety and learns fast. I run a small reselling operation on eBay and Vinted, work full time on the floor and in the stockroom at Bershka, and taught myself Tableau to publish two dashboards. I'm comfortable with numbers, processes and AI tools, and I want to join a London startup working across the business alongside the founder, taking on whatever matters most.
+Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with Firsts in Applied Statistics and Statistical Modelling) who likes variety and learns fast. I run a small reselling operation on eBay and Vinted, work full time on the floor and in the stockroom at Bershka, and taught myself Tableau to publish two dashboards. I use Claude Code to run my own work, from a reselling dashboard to an automated job search, and I want to join a London startup working across the business alongside the founder, taking on whatever matters most.
 
 ## Education
 **Nottingham Trent University** | BSc Mathematics and Sports Science | High 2:1 | 2023 - 2026
@@ -45,16 +46,16 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with F
 - Checked general ledger data in Excel with pivot tables and VLOOKUP, and recommended process improvements.
 
 ## Projects
+- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to build my own operating system in Obsidian, synced through GitHub to laptop and phone: separate AI chats for each area of my life, a scheduled daily plan and phone notification, an automated job search using the Reed and Adzuna APIs that scores roles for fit, and Python exports feeding Power BI dashboards for reselling profit and personal spending.
 - **Money Buys Points (Tableau Public):** built a 100 club-season dataset by hand to test whether Premier League spending buys points; checked it row by row, found 6 wrong and 13 doubtful figures and rebuilt it before publishing.
 - **Commercial Business Analysis (business simulation):** Data Analyst in a group business proposal; designed a survey with 150+ responses and used hypothesis testing in Excel and R to find three significant consumer trends, presented in a report, video pitch and poster.
 - **Energy consumption modelling (R):** compared five regression methods for an industrial client, chose the best by validation error and turned it into plain-language recommendations within a page limit.
 - **Jigsaw24 industry project (R):** analysed commercially sensitive data from a real company under a confidentiality agreement to answer its business questions in a structured report.
 - **Performance Analysis post-match report (First):** tagged over 1,000 events from a full football match, corrected the pitch-zone data after the teams swapped ends at half-time, and built a one-page Excel dashboard with pivot tables and charts.
-- **NatWest vs the FTSE (time series):** collected NatWest and FTSE prices at three time scales, analysed trend and volatility and built ARIMA forecasting models in R, written up in a formal technical report.
 
 ## Skills
 - **Tools:** Excel (pivot tables, VLOOKUP, financial modelling), Python (pandas, NumPy, scikit-learn), R, Tableau, SQL (W3Schools SQL course completed), Microsoft Office
-- **AI tools:** use Claude for analysis and coding help, checking its output before relying on it
+- **AI and automation:** Claude Code (agents, scheduled tasks, Python scripts), Obsidian, GitHub, Power BI; I check AI output before relying on it
 - **Analysis:** regression, hypothesis testing, forecasting (ARIMA), experimental design, data cleaning and reconciliation
 - **Working style:** comfortable with variety, owning problems end to end, and explaining numbers to non-specialists
 

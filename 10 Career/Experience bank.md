@@ -121,6 +121,15 @@ See [[What Gets International Graduates Hired]].
 ### Portfolio website (2026)
 - [bradleyduke48-creator.github.io](https://bradleyduke48-creator.github.io/): both dashboards and 8 university projects, redesigned 16-11-2026.
 
+### AI-run personal operations system (Claude Code, Nov 2026 to now)
+Added 21-12-2026 (Bradley: "i use claude to set up this vault... the obsidian stuff, the reselling dashboard and basically anything ive done"). Bradley directed it and Claude Code (an AI coding agent) built it.
+- Set up an Obsidian "second brain" vault, synced through a private GitHub repository to laptop and iPhone (started 13-11-2026; 480+ commits by 21-12-2026).
+- Separate Claude Code chats for each area (career, learning, reselling, money, personal, world affairs) working from shared rules and note formats.
+- Scheduled AI tasks: a daily plan written at 8am from the vault's own dates, and a phone push notification with the top three tasks; a recurring job openings search using the Reed and Adzuna APIs and startup job boards, scoring each role for fit.
+- Reselling: stock, costs, sales and return windows tracked in the vault; Python export scripts feed a Power BI reselling dashboard. Same for a personal spending dashboard.
+- Job hunt: applications tracked with IDs and statuses, Excel export by Python script; tailored CVs and cover letters built as PDFs from an experience bank.
+- **Careful:** say plainly that Claude Code wrote the code and you designed, directed and checked it. Be ready to explain how a scheduled task or an export script works in plain words.
+
 ---
 
 ## Work experience
