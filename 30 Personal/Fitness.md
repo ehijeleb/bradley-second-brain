@@ -30,7 +30,7 @@ Planned around the [[Bershka]] rota. Rest on 9-hour 10:00-19:00 shifts and on Sa
 | Fri 15-01-2027 | Snowboarding | Time TBC |
 
 Sent to Bradley as `Gym plan.ics` to import into Google Calendar on 13-11-2026.
-January sessions sent as `Snowboarding and backflip.ics` (all-day, times TBC) on 27-12-2026. January Bershka rota not in yet, so clashes not checked.
+January sessions sent as `Snowboarding and backflip.ics` (all-day, times TBC) on 27-12-2026. Checked against the January Bershka rota on 27-12-2026: off work on all three days (Sat 9, Tue 12, Fri 15).
 
 ## Membership
 - Plan: PureGym Hornchurch Core (24 hour), £34.99 a month + £15 joining fee. Buying on Black Friday, 27-11-2026, to catch any offer. Reminder sent as `PureGym Black Friday reminder.ics`.
