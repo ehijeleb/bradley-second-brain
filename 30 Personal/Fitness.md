@@ -25,12 +25,13 @@ Planned around the [[Bershka]] rota. Rest on 9-hour 10:00-19:00 shifts and on Sa
 | Thu 19-11-2026 | Lower | 09:30-10:30 (shift 12:30) |
 | Fri 20-11-2026 | Upper | 09:30-10:30 (shift 12:30) |
 | Sun 22-11-2026 | Lower | 11:00-12:00 |
-| Sat 09-01-2027 | Snowboarding lesson | Time TBC |
-| Tue 12-01-2027 | Backflip session | Time TBC |
-| Fri 15-01-2027 | Snowboarding | Time TBC |
+| Thu 31-12-2026 | Backflip session (maybe: depends on the venue opening on New Year's Eve; also working that day, times TBC) | TBC |
+| Sat 09-01-2027 | Snowboarding lesson (confirmed) | 14:00 |
+| Thu 14-01-2027 | Backflip session (maybe, only if not on 31-12; after the 10:00-19:00 shift) | From about 19:30 |
+| Fri 15-01-2027 | Snowboarding (confirmed) | Time TBC |
 
 Sent to Bradley as `Gym plan.ics` to import into Google Calendar on 13-11-2026.
-January sessions sent as `Snowboarding and backflip.ics` (all-day, times TBC) on 27-12-2026. Checked against the January Bershka rota on 27-12-2026: off work on all three days (Sat 9, Tue 12, Fri 15).
+Snowboarding sent as `Snowboarding.ics` on 27-12-2026 (replaces `Snowboarding and backflip.ics`; delete the old events first). Backflip goes in the calendar once booked. Rota: off on 09-01 and 15-01; working 31-12 (times TBC) and 14-01 10:00-19:00.
 
 ## Membership
 - Plan: PureGym Hornchurch Core (24 hour), £34.99 a month + £15 joining fee. Buying on Black Friday, 27-11-2026, to catch any offer. Reminder sent as `PureGym Black Friday reminder.ics`.
@@ -72,3 +73,4 @@ Whole bowl, about: 690 kcal, 38 g protein, 105 g carbs, 15 g fat (estimates; wit
 - 16-12-2026: protein powder details added (Applied Nutrition Diet Protein, vanilla).
 - 18-12-2026: protein oats recipe added (Oat So Simple, protein, banana, blueberries).
 - 27-12-2026: snowboarding lesson 09-01-2027, backflip 12-01-2027, snowboarding 15-01-2027 added.
+- 27-12-2026: snowboarding 09-01-2027 14:00 and 15-01-2027 confirmed; backflip off 12-01, maybe 31-12-2026 or 14-01-2027.
