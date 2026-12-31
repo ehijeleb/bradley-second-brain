@@ -43,6 +43,7 @@ area: career
 | THE TEAM (formerly Wasserman) | Sports, music and entertainment talent and marketing group, 4,000+ staff (London office at Aldwych) | Junior Data Analyst in its Performance team, found 30-12-2026 | Large; see [[2026-12-30 THE TEAM - Junior Data Analyst]]. [Careers](https://the.team/about/careers/) (Workday) |
 | Moneybox | Saving, investing and pensions app (London, by the Oxo Tower) | Treasury Associate (back office), found 30-12-2026 | Scale-up; see [[2026-12-30 Moneybox - Treasury Associate]]. [Ashby board](https://jobs.ashbyhq.com/moneybox) |
 | the7stars | Independent media agency, founded 2005 (Covent Garden); its Analytics team does econometrics, experiments and attribution for advertisers | Graduate Analyst, entry level, £30,000, found 30-12-2026 | See [[2026-12-30 the7stars - Graduate Analyst]]. [BambooHR board](https://the7starsbc.bamboohr.com/careers) |
+| Acrisure (London Wholesale) | Large global insurance broker; its London Wholesale arm places business into Lloyd's and the London markets | Broker Analyst (graduate broker), found 31-12-2026 | Large; see [[2026-12-31 Acrisure - Broker Analyst]]. [Careers](https://careers.acrisure.com/us/en) |
 
 ## Where startups list jobs (check every day)
 - **VC portfolio job boards:** Seedcamp talent portal (talent.seedcamp.com), Balderton careers portal, Venture Capital Careers (London startups).

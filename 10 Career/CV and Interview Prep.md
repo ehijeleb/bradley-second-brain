@@ -35,6 +35,8 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Economics and Research Analyst - Babyzone | 05-12-2026 | Babyzone Economics & Research Analyst, early childhood charity (openings search) | [[CV - Economics and Research Analyst - Babyzone]] (Exports/Openings/Babyzone/) |
 | CV - Generalist - Jumpstart | 21-12-2026 | Jumpstart Generalist stream (Founder's Associate, Ops, AI & Automation at London startups; Bradley asked) | [[CV - Generalist - Jumpstart]] (Exports/Openings/Jumpstart/) |
 | CV - Quantitative Data Analyst - S&P Global | 31-12-2026 | S&P Global Financial Risk Analytics, Quantitative Data Analyst 8-month contract via Ascendion (Bradley asked) | [[CV - Quantitative Data Analyst - S&P Global]] (Exports/Openings/S&P Global/) |
+| CV - Graduate Data and AI Analyst - Quantium | 31-12-2026 | Quantium Graduate Data & AI Analyst, London, September 2027 (Career chat search) | [[CV - Graduate Data and AI Analyst - Quantium]] (Exports/Openings/Quantium/) |
+| CV - Graduate Energy Market Analyst - Vortexa | 31-12-2026 | Vortexa Graduate Energy Market Analyst, London, September 2027 (Career chat search) | [[CV - Graduate Energy Market Analyst - Vortexa]] (Exports/Openings/Vortexa/) |
 | CV - Credit Risk Analyst - Castle Trust Bank | 21-12-2026 | Castle Trust Bank Credit Risk Analyst (openings search) | [[CV - Credit Risk Analyst - Castle Trust Bank]] (Exports/Openings/Castle Trust Bank/) |
 | CV - Graduate Quantitative Research Associate - Pharma Consultancy | 21-12-2026 | pharma market access consultancy via GRB (openings search) | [[CV - Graduate Quantitative Research Associate - Pharma Consultancy]] (Exports/Openings/Pharma Consultancy/) |
 | CV - Graduate Data Analyst - Marketing Analytics Consultancy | 21-12-2026 | marketing analytics consultancy via GRB (openings search) | [[CV - Graduate Data Analyst - Marketing Analytics Consultancy]] (Exports/Openings/Marketing Analytics Consultancy/) |
@@ -45,6 +47,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Treasury Associate - Moneybox | 31-12-2026 | Moneybox Treasury Associate, treasury back office (openings search) | [[CV - Treasury Associate - Moneybox]] (Exports/Openings/Moneybox/) |
 | CV - Graduate Analyst - the7stars | 31-12-2026 | the7stars Graduate Analyst, media agency Analytics team (openings search), with cover letter | [[CV - Graduate Analyst - the7stars]] (Exports/Openings/the7stars/) |
 | CV - Junior Analyst - WaterAid | 31-12-2026 | WaterAid Junior Analyst, Data & Analytics team, 9-month contract (openings search) | [[CV - Junior Analyst - WaterAid]] (Exports/Openings/WaterAid/) |
+| CV - Broker Analyst - Acrisure | 31-12-2026 | Acrisure London Wholesale Broker Analyst, graduate insurance broker (openings search) | [[CV - Broker Analyst - Acrisure]] (Exports/Openings/Acrisure/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.
