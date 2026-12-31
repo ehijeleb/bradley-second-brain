@@ -53,6 +53,6 @@ Mathematics graduate (BSc Mathematics and Sports Science, Nottingham Trent, 2026
 - **Communication:** reports and recommendations for non-specialists, presentations, training new starters
 
 ## Interests
-Football team captain; youth cricket coach; reselling on eBay and Vinted (pricing, stock and margins).
+Football team captain; youth cricket coach.
 
 Back to [[CV and Interview Prep]]

@@ -10,7 +10,7 @@ cv_version: CV - Broker Analyst - Acrisure
 > **PDF:** `10 Career/Exports/Openings/Acrisure/CV - Broker Analyst - Acrisure.pdf`. Upload as `Bradley Duke CV.pdf`.
 > **Built from:** [[Experience bank]] only. Nothing marked Check; no internship percentages or time savings.
 > **Main changes:** profile pitched at a graduate start in insurance broking; work experience moved above projects, because the advert is about clients, deadlines and accuracy more than modelling; projects chosen for client reports, presentations, pricing and odds, and checking data. The advert's words (client focus, tight deadlines, attention to detail, analysing and interpreting data, presentations and reports, Excel) are used only where the bank backs them.
-> **Careful:** the advert asks for "proven negotiation skills". The CV describes the reselling as it is (buying and pricing decisions with your own money) and does not use the word "negotiated", because the bank has no specific example. If you have one (a price you talked down, a deal you agreed), tell the Career chat and it can go in. No insurance experience or qualification is claimed.
+> **Careful:** the advert asks for "proven negotiation skills". Reselling was taken off this CV on 31-12-2026 (Bradley: never on a CV), so nothing on it evidences negotiation; the nearest is daily customer contact at Bershka. If you have a real negotiation example from elsewhere, tell the Career chat and it can go in. No insurance experience or qualification is claimed.
 
 ---
 
@@ -37,9 +37,6 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with F
 - Reconciled 200+ accounts payable and receivable transactions a week in line with internal controls and audit standards; found and fixed discrepancies or escalated them to my line manager.
 - Supported month-end close, and prepared budget variance analyses, cash flow forecasts and management reporting packs.
 - Checked general ledger data in Excel with pivot tables and VLOOKUP, and recommended process improvements.
-
-**Reselling (eBay and Vinted)** | 2021 - 2023, Nov 2026 - Present
-- Buy and resell limited items with my own money: check sold prices, decide what to buy and at what price, and track stock, margins and return windows.
 
 ## Projects
 - **Jigsaw24 industry project (R):** analysed commercially sensitive business data from a real industry partner under a confidentiality agreement, and answered its business questions in a structured report and a one-minute video.

@@ -49,6 +49,6 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with F
 - **Communication:** client reports, presentations and plain-language findings for non-specialists
 
 ## Interests
-Football team captain and West Ham supporter; youth cricket coach; NBA fan and recreational basketball player; reselling on eBay and Vinted.
+Football team captain and West Ham supporter; youth cricket coach; NBA fan and recreational basketball player.
 
 Back to [[CV and Interview Prep]]
