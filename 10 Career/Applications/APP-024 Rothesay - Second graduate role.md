@@ -12,7 +12,7 @@ fit_score:
 stage: Applied
 cv_version: 
 cover_letter: 
-next_step: Wait for Rothesay; Bradley to confirm which role this was
+next_step: Wait for Rothesay; their reply should name the role
 deadline:
 status: active
 ---
@@ -28,5 +28,6 @@ status: active
 ## Log
 - 16-12-2026: application received by Rothesay Graduates ([[2026-12-05 Rothesay Graduates - Application received]], second confirmation).
 - 31-12-2026: logged (Bradley).
+- 31-12-2026: Bradley isn't sure which role this was; Rothesay's Greenhouse board now shows no open roles, so it can't be checked. Any Rothesay email will say.
 
 Back to [[Job Hunt]]

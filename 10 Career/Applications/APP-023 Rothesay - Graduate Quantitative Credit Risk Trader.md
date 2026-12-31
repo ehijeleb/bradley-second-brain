@@ -12,7 +12,7 @@ fit_score: 5
 stage: Applied
 cv_version: CV - Graduate Quantitative Credit Risk Trader - Rothesay
 cover_letter: to confirm
-next_step: Wait for Rothesay; Bradley to confirm the role
+next_step: Wait for Rothesay; their reply should name the role
 deadline:
 status: active
 ---
@@ -29,5 +29,6 @@ status: active
 ## Log
 - 05-12-2026: application received by Rothesay Graduates ([[2026-12-05 Rothesay Graduates - Application received]]).
 - 31-12-2026: logged (Bradley).
+- 31-12-2026: Bradley isn't sure which roles the two Rothesay applications were for; Rothesay's Greenhouse board now shows no open roles, so it can't be checked. Role here stays assumed.
 
 Back to [[Job Hunt]]
