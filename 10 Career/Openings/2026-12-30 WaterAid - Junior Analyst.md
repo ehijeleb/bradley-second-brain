@@ -9,13 +9,13 @@ closing_date: 2027-01-04
 deadline: 2027-01-04
 fit_score: 6
 cv_version: CV - Junior Analyst - WaterAid
-opening_status: to review
+opening_status: applied
 company_size: large international charity (UK head office in London)
 found: 2026-12-30
 ---
 # WaterAid - Junior Analyst
 
-> [!warning] Closes 12:00 (midday) on Monday 04-01-2027. Interviews week of 11-01-2027.
+> [!success] Applied 31-12-2026: [[APP-027 WaterAid - Junior Analyst]]. Interviews expected week of 11-01-2027.
 
 ## The company
 International charity working for clean water, decent toilets and good hygiene for everyone. The UK Data & Analytics team provides analysis, reporting and insight across the organisation, mostly for Communications and Fundraising. ([advert on WaterAid's Workable board](https://apply.workable.com/j/1C8319D166))
