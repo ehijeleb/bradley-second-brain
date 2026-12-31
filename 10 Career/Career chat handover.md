@@ -30,10 +30,10 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - **Not finished:** Palladium (Employment Hero couldn't read the CV: PDF, Word and Word-made PDF all failed). Closes 31-01-2027.
 
 ## Openings to review (CVs made, not applied)
-Soonest first: WaterAid Junior Analyst (6/10, closes 04-01-2027, **needs a cover letter and one written answer, not written yet**), the7stars Graduate Analyst (7/10, cover letter done, apply fast), Trading 212 Graduate Transfer Operations Analyst (7/10), THE TEAM Junior Data Analyst (7/10, Workday), Moneybox Treasury Associate (6/10), Quantium Graduate Data & AI Analyst (7/10, needs NTU transcript, Sept 2027), Vortexa Graduate Energy Market Analyst (7/10, Sept 2027). A scheduled run was adding Acrisure Broker Analyst (the Career chat scored it about 5/10).
+Soonest first: WaterAid Junior Analyst (6/10, closes 04-01-2027, cover letter and written answer written 31-12-2026, Bradley to personalise), the7stars Graduate Analyst (7/10, cover letter done, apply fast), Trading 212 Graduate Transfer Operations Analyst (7/10), THE TEAM Junior Data Analyst (7/10, Workday), Moneybox Treasury Associate (6/10), Quantium Graduate Data & AI Analyst (7/10, needs NTU transcript, Sept 2027), Vortexa Graduate Energy Market Analyst (7/10, Sept 2027). A scheduled run was adding Acrisure Broker Analyst (the Career chat scored it about 5/10).
 
 ## Still to do
-- [ ] Write WaterAid's cover letter and written answer before 04-01-2027 (drafts in its opening note).
+- [ ] WaterAid, closes 12:00 on 04-01-2027: cover letter and written answer written 31-12-2026 ([[Cover letter - Junior Analyst - WaterAid]]). Bradley to add his own reason for WaterAid, then apply; log it once he confirms.
 - [ ] 01-01-2027 09:00: a one-off scheduled task ("Send reply to Sanket") sends Bradley's approved LinkedIn reply and S&P Global CV to Sanket Shah (Ascendion) and logs APP-027. Check it ran; if not, Job Hunt Next actions will say why.
 - [ ] Fill the "ASK BRADLEY" lines in `.proficiently/application-data.md`: right to work, sponsorship, notice period (also not in the Experience bank).
 - [ ] Palladium: find a way to submit (skip the CV parse, enter details by hand, or email the team).

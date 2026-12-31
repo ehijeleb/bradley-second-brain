@@ -46,7 +46,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Junior Data Analyst - THE TEAM | 31-12-2026 | THE TEAM (formerly Wasserman) Junior Data Analyst, sports marketing (openings search) | [[CV - Junior Data Analyst - THE TEAM]] (Exports/Openings/THE TEAM/) |
 | CV - Treasury Associate - Moneybox | 31-12-2026 | Moneybox Treasury Associate, treasury back office (openings search) | [[CV - Treasury Associate - Moneybox]] (Exports/Openings/Moneybox/) |
 | CV - Graduate Analyst - the7stars | 31-12-2026 | the7stars Graduate Analyst, media agency Analytics team (openings search), with cover letter | [[CV - Graduate Analyst - the7stars]] (Exports/Openings/the7stars/) |
-| CV - Junior Analyst - WaterAid | 31-12-2026 | WaterAid Junior Analyst, Data & Analytics team, 9-month contract (openings search) | [[CV - Junior Analyst - WaterAid]] (Exports/Openings/WaterAid/) |
+| CV - Junior Analyst - WaterAid | 31-12-2026 | WaterAid Junior Analyst, Data & Analytics team, 9-month contract (openings search), with [[Cover letter - Junior Analyst - WaterAid]] and written answer | [[CV - Junior Analyst - WaterAid]] (Exports/Openings/WaterAid/) |
 | CV - Broker Analyst - Acrisure | 31-12-2026 | Acrisure London Wholesale Broker Analyst, graduate insurance broker (openings search) | [[CV - Broker Analyst - Acrisure]] (Exports/Openings/Acrisure/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)

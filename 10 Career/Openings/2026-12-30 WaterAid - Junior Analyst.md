@@ -44,27 +44,10 @@ Yes, as a first analyst job, though the advert doesn't say "graduate" and others
 
 ## How to apply
 Workable form ([apply page](https://apply.workable.com/wateraid/j/1C8319D166/apply/)), checked 31-12-2026: personal details, right to work and sponsorship, unspent convictions, hybrid working (yes or no), Disability Confident, whether you have worked for WaterAid, level of work experience, CV (required), a **cover letter** box (required) and one written question (required). WaterAid says AI tools are allowed but that generic applications "struggle to stand out": use the drafts below as a skeleton and rewrite them in your own voice.
-- CV: [[CV - Junior Analyst - WaterAid]], PDF in `10 Career/Exports/Openings/WaterAid/`. Upload as `Bradley Duke CV.pdf`.
+- CV: [[CV - Junior Analyst - WaterAid]] (reselling taken out of Interests 31-12-2026), PDF in `10 Career/Exports/Openings/WaterAid/`. Upload as `Bradley Duke CV.pdf`.
 
-### Draft cover letter (edit before using)
-> Dear WaterAid Data & Analytics team,
->
-> I am applying for the Junior Analyst role. I graduated in Mathematics and Sports Science from Nottingham Trent University in 2026 with a High 2:1, including Firsts in Applied Statistics and Statistical Modelling, and I want my first analyst job to be somewhere the reporting helps people make decisions that matter. [One or two sentences of your own on why WaterAid: what you know of its work and why it matters to you.]
->
-> The role is about keeping dashboards and reports accurate and useful. I have built dashboards in Power BI and Tableau: Power BI dashboards of my own sales and spending, fed by Python exports, with a date table, relationships and DAX measures; and two published Tableau dashboards. For one of those I checked my first dataset row by row, found 6 wrong and 13 doubtful figures and rebuilt it before publishing. In a finance internship I reconciled more than 200 transactions a week and prepared management reporting packs.
->
-> You also ask for someone who can turn a colleague's question into analysis and explain it plainly. At university I analysed a real company's data to answer its business questions in a structured report, and turned an energy model's results into plain-language recommendations for a non-specialist client. I use Python and R for analysis and have completed a SQL course, which I would build on quickly in the role.
->
-> I can start immediately, I am happy to work in the London office at least two days a week, and a nine-month contract suits me. Thank you for considering my application.
->
-> Yours faithfully,
-> Bradley Duke
-
-### Draft answer to the written question (edit before using)
-*"Tell us about a time you used data or evidence to investigate a question, solve a problem or make a recommendation. What were you trying to understand, how did you approach it, and how did you communicate your findings to others?"*
-> I wanted to know whether money buys success in the Premier League, so I built a dataset of transfer spending and league points for 20 clubs over five seasons, 100 club-seasons in all, collecting the figures by hand from Transfermarkt and the league tables. Before analysing it I checked my first version row by row and found 6 wrong figures and 13 doubtful ones, and a skewed sample, so I rebuilt it from scratch and reconciled the biggest clubs to Transfermarkt's totals. The answer was not what I expected: spending in a season had little to do with points that season, and the top spender won none of the five titles, but clubs that spent more tended to gain points the following season. I published the findings as a Tableau dashboard built for someone who isn't an analyst: a headline answer, KPI tiles, and charts a reader can click through club by club, with the sources and the limits of the data stated. The lesson I took from it is to check the data before trusting any result built on it.
-
-(The statistics behind "tended to gain points the following season" were done with Claude's help: keep it in plain words, as above, or be ready to explain the test.)
+### Cover letter and written answer
+Written 31-12-2026: [[Cover letter - Junior Analyst - WaterAid]] (letter, then the written answer at the bottom). The form's cover letter field is a text box, so paste the text. Still yours to do: put your own reason for WaterAid into paragraph one, and read both aloud and change anything you wouldn't say.
 
 ## Judgement calls and unverified
 - WaterAid is a large, well-known charity, not a startup. Kept under the brief widened on 31-12-2026 (mid-size and larger employers are fine if the role is a genuine junior job).
