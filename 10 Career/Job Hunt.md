@@ -87,6 +87,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 31-12-2026: logged from Gmail (Bradley asked): APP-023 Rothesay (received 05-12-2026, role assumed Graduate Quantitative Credit Risk Trader, to confirm), APP-024 Rothesay second application (received 16-12-2026, role to confirm), APP-025 Jumpstart Generalist (applied 21-12-2026, rejected 22-12-2026), APP-026 The Connection at St Martins Database & Insights Officer (rejected 17-11-2026, date applied not known).
 - 31-12-2026: checked Bradley's Gmail (Bradley asked). Rejected: APP-001 ION via Datatech (17-12, after interview), APP-011 Carnall Farrar (11-12), APP-013 Aon (09-12), APP-016 Validus (10-12), APP-017 Policy Expert (16-12), APP-018 Sainsbury's (29-12), APP-019 Babyzone (11-12). APP-010 Zable: festive delay (23-12). Also in Gmail but not logged, pending Bradley: Rothesay Graduates applications (05-12 and 16-12, received), Jumpstart rejection (22-12), The Connection at St Martins, Database & Insights Officer rejection (17-11). Palladium application not finished (Employment Hero reminders 21-12 and 22-12).
 - 31-12-2026: ideas to find more and better-fitting jobs, strengthen CVs and apply faster written up in [[Job search upgrades]] (nothing switched on yet).
 - 21-12-2026: logged APP-022 Marketing Analytics Consultancy (via GRB) Graduate Data Analyst (applied 21-12-2026, fit 6/10, tailored CV with Power BI, no cover letter).
