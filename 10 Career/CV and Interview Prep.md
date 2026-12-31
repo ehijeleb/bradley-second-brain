@@ -39,6 +39,9 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Graduate Data Analyst - Marketing Analytics Consultancy | 21-12-2026 | marketing analytics consultancy via GRB (openings search) | [[CV - Graduate Data Analyst - Marketing Analytics Consultancy]] (Exports/Openings/Marketing Analytics Consultancy/) |
 | CV - Pricing Analyst - Policy Expert | 04-12-2026 | Policy Expert Pricing Analyst (openings search) | [[CV - Pricing Analyst - Policy Expert]] (Exports/Openings/Policy Expert/) |
 | CV - Graduate Analyst - Palladium Group | 21-12-2026 | Palladium Group Graduate Analyst, consulting graduate programme (openings search) | [[CV - Graduate Analyst - Palladium Group]] (Exports/Openings/Palladium Group/) |
+| CV - Graduate Transfer Operations Analyst - Trading 212 | 31-12-2026 | Trading 212 Graduate Transfer Operations Analyst (openings search) | [[CV - Graduate Transfer Operations Analyst - Trading 212]] (Exports/Openings/Trading 212/) |
+| CV - Junior Data Analyst - THE TEAM | 31-12-2026 | THE TEAM (formerly Wasserman) Junior Data Analyst, sports marketing (openings search) | [[CV - Junior Data Analyst - THE TEAM]] (Exports/Openings/THE TEAM/) |
+| CV - Treasury Associate - Moneybox | 31-12-2026 | Moneybox Treasury Associate, treasury back office (openings search) | [[CV - Treasury Associate - Moneybox]] (Exports/Openings/Moneybox/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.
