@@ -71,6 +71,7 @@ views:
 - [ ] Draft a target list of 10 to 15 less saturated employers (see "Suggesting companies")
 
 ## Waiting on
+- [[APP-028 the7stars - Graduate Analyst]] and [[APP-029 Trading 212 - Graduate Transfer Operations Analyst]]: applied 31-12-2026.
 - [[APP-027 WaterAid - Junior Analyst]]: applied 31-12-2026; interviews expected week of 11-01-2027.
 - [[APP-010 Zable - Graduate Analyst]]: CCAT done; Zable said on 23-12-2026 the process is slower over the festive period and they'll be back in touch.
 - [[APP-020 Castle Trust Bank - Credit Risk Analyst]]: they review applications from January.
@@ -88,6 +89,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 31-12-2026: logged APP-028 the7stars Graduate Analyst (applied 31-12-2026, fit 7/10, tailored CV and cover letter) and APP-029 Trading 212 Graduate Transfer Operations Analyst (applied 31-12-2026, fit 7/10, tailored CV, no cover letter).
 - 31-12-2026: logged APP-027 WaterAid Junior Analyst (applied 31-12-2026, fit 6/10, tailored CV, cover letter and written answer). Interviews expected week of 11-01-2027.
 - 31-12-2026: logged from Gmail (Bradley asked): APP-023 Rothesay (received 05-12-2026, role assumed Graduate Quantitative Credit Risk Trader, to confirm), APP-024 Rothesay second application (received 16-12-2026, role to confirm), APP-025 Jumpstart Generalist (applied 21-12-2026, rejected 22-12-2026), APP-026 The Connection at St Martins Database & Insights Officer (rejected 17-11-2026, date applied not known).
 - 31-12-2026: checked Bradley's Gmail (Bradley asked). Rejected: APP-001 ION via Datatech (17-12, after interview), APP-011 Carnall Farrar (11-12), APP-013 Aon (09-12), APP-016 Validus (10-12), APP-017 Policy Expert (16-12), APP-018 Sainsbury's (29-12), APP-019 Babyzone (11-12). APP-010 Zable: festive delay (23-12). Also in Gmail but not logged, pending Bradley: Rothesay Graduates applications (05-12 and 16-12, received), Jumpstart rejection (22-12), The Connection at St Martins, Database & Insights Officer rejection (17-11). Palladium application not finished (Employment Hero reminders 21-12 and 22-12).

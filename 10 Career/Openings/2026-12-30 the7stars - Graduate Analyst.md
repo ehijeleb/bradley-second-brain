@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Graduate Analyst - the7stars
-opening_status: to review
+opening_status: applied
 company_size: not checked (describes itself as the UK's largest independent media agency)
 found: 2026-12-30
 ---
 # the7stars - Graduate Analyst
+
+> [!success] Applied 31-12-2026: [[APP-028 the7stars - Graduate Analyst]].
 
 ## The company
 Independent media agency founded in 2005, based in Covent Garden; plans and buys advertising for clients including Admiral, the Financial Times, Gousto, Iceland and the Postcode Lottery. Its Analytics team (the "Arc" department) measures what advertising actually achieves and was one of the first to receive the IPA's Effectiveness Accreditation. ([the7stars careers](https://www.the7stars.co.uk/join-our-team/), [advert](https://the7starsbc.bamboohr.com/careers/53))

@@ -19,7 +19,7 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - All the usual rules in `CLAUDE.md` and "Rules for Claude" in [[Job Hunt]] apply.
 
 ## Where things live
-- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-027 so far; S&P Global will take the next free ID, APP-028, when the Sanket task logs it).
+- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-029 so far; S&P Global will take the next free ID, APP-030, when the Sanket task logs it).
 - [[Experience bank]]: the only source of facts for CVs (includes the AI-run operations system, added 21-12-2026).
 - [[Openings search]]: search instructions (widened 31-12-2026 to mid-size and larger firms plus graduate schemes, more ATS feeds, Indeed) and its Status log. Openings in `10 Career/Openings/`, CVs in `10 Career/CVs/`, PDFs in `10 Career/Exports/Openings/<Company>/`.
 - [[Job search upgrades]]: the improvement plan, with what's done and what's left.
@@ -31,11 +31,11 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - **Not finished:** Palladium (Employment Hero couldn't read the CV: PDF, Word and Word-made PDF all failed). Closes 31-01-2027.
 
 ## Openings to review (CVs made, not applied)
-Soonest first (WaterAid applied 31-12-2026, APP-027): the7stars Graduate Analyst (7/10, cover letter done, apply fast), Trading 212 Graduate Transfer Operations Analyst (7/10), THE TEAM Junior Data Analyst (7/10, Workday), Moneybox Treasury Associate (6/10), Quantium Graduate Data & AI Analyst (7/10, needs NTU transcript, Sept 2027), Vortexa Graduate Energy Market Analyst (7/10, Sept 2027). A scheduled run was adding Acrisure Broker Analyst (the Career chat scored it about 5/10).
+Applied 31-12-2026: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029). Still to review: THE TEAM Junior Data Analyst (7/10, Workday), Moneybox Treasury Associate (6/10), Quantium Graduate Data & AI Analyst (7/10, needs NTU transcript, Sept 2027), Vortexa Graduate Energy Market Analyst (7/10, Sept 2027). A scheduled run was adding Acrisure Broker Analyst (the Career chat scored it about 5/10).
 
 ## Still to do
-- [x] WaterAid: applied 31-12-2026, logged as [[APP-027 WaterAid - Junior Analyst]].
-- [ ] 01-01-2027 09:00: a one-off scheduled task ("Send reply to Sanket") sends Bradley's approved LinkedIn reply and S&P Global CV to Sanket Shah (Ascendion) and logs it with the next free ID (APP-028). Check it ran; if not, Job Hunt Next actions will say why.
+- [x] WaterAid, the7stars and Trading 212: applied 31-12-2026, logged as APP-027 to APP-029.
+- [ ] 01-01-2027 09:00: a one-off scheduled task ("Send reply to Sanket") sends Bradley's approved LinkedIn reply and S&P Global CV to Sanket Shah (Ascendion) and logs it with the next free ID (APP-030). Check it ran; if not, Job Hunt Next actions will say why.
 - [ ] Fill the "ASK BRADLEY" lines in `.proficiently/application-data.md`: right to work, sponsorship, notice period (also not in the Experience bank).
 - [ ] Palladium: find a way to submit (skip the CV parse, enter details by hand, or email the team).
 - [ ] Log any application Bradley confirms; check his Gmail for replies now and then (see tools below).

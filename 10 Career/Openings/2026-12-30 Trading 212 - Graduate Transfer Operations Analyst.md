@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Graduate Transfer Operations Analyst - Trading 212
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (larger than the 10 to 250 target)
 found: 2026-12-30
 ---
 # Trading 212 - Graduate Transfer Operations Analyst
+
+> [!success] Applied 31-12-2026: [[APP-029 Trading 212 - Graduate Transfer Operations Analyst]].
 
 ## The company
 Trading 212 is a stock, ETF and cash investing app (a "mobile broker"). The advert says more than 7 million clients trust it with over £60 billion in assets. The role sits in Global Dealing and Dealing Operations, Transfer Operations. ([advert](https://jobs.ashbyhq.com/trading212/67499307-e7d7-4959-9fd3-3e68e111c2b5))
