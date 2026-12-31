@@ -204,6 +204,7 @@ Levels set with Bradley on 13-11-2026 ([[Skills Roadmap]]).
 - **Made-up figures:** never use the internship's 2-day reduction or 15% saving.
 - **Seasons:** the dissertation used three seasons, not five (CV-v2 to v4 are wrong).
 - **SQL:** on CVs write "SQL (W3Schools SQL course completed)", not "basics" (Bradley, 02-12-2026). Don't claim more than the course: no commercial or project SQL yet.
+- **Power BI dashboards:** on CVs and letters, say they track his finances (income, spending against budget, savings) and that Python scripts pull the records from his personal vault. Don't mention reselling, sales or stock (Bradley, 31-12-2026).
 - **Money Buys Points stats** were done with Claude's help.
 - **Graduates dashboard** uses synthetic data.
 

@@ -35,7 +35,7 @@ Mathematics and Sports Science graduate (High 2:1, Nottingham Trent, 2026) with 
 - **Jigsaw24 industry project (R):** regression modelling on commercially sensitive data from a real industry partner, answering their business questions in a structured report.
 - **Dissertation, Beating the Bookies (Python, Statistica):** neural network predicting Premier League results from three seasons of data (52 statistics per match), compared with bookmaker odds; six configurations of 50 runs each so the comparison was fair (best mean AUC 0.98). Found the dataset had been corrupted before modelling and rebuilt it from several sources.
 - **Money Buys Points (Tableau Public):** dashboard testing whether Premier League transfer spending buys points, on a hand-built 100 club-season dataset that I checked row by row and rebuilt after finding 6 wrong and 13 doubtful figures.
-- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to automate my own admin: scheduled tasks such as a daily plan and phone notification, and Python exports feeding Power BI dashboards of my spending and sales.
+- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to automate my own admin: scheduled tasks such as a daily plan and phone notification, and Python scripts that pull records from my personal vault of notes into Power BI dashboards tracking my finances.
 
 ## Work experience
 **Sales Assistant, Bershka Lakeside** | Jul 2026 - Present

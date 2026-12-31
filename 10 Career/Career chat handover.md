@@ -14,6 +14,7 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - Short replies. He often answers in a few words; act on them.
 - Send each upload file as **`Bradley Duke CV.pdf`** (cover letters `Bradley Duke Cover Letter.pdf`), one file per message with the company in the caption. Upload copies go in the scratchpad, not the vault.
 - Positive framing, but never false: SQL is "can write queries to filter, join and aggregate (W3Schools course)", no project yet. Power BI: he runs and refreshes his dashboard; Claude Code built it. Don't mention Claude Code on application forms unless it's the AI system project; on CVs it's fine ("designed and directed an AI coding agent").
+- **Dashboards on CVs and letters (Bradley, 31-12-2026):** describe them as Power BI dashboards that track his finances, with Python scripts pulling the records from his personal vault. No "sales" or "stock" wording. Keep "designed and directed an AI coding agent" where the AI system is described.
 - **Not on CVs:** the automated job search (could read badly), reselling as work experience (people frown on it; keep it out of interests too on new CVs), the internship "2-day" and "15%" figures (false).
 - All the usual rules in `CLAUDE.md` and "Rules for Claude" in [[Job Hunt]] apply.
 

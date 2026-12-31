@@ -28,7 +28,7 @@ Mathematics and Sports Science graduate (High 2:1, Nottingham Trent, 2026) with 
 **The Campion School** | A Levels: Mathematics (B), Biology (B), Physical Education (B) | 11 GCSEs (6 to 8), including Grade 8 Mathematics
 
 ## Projects
-- **Sales and spending dashboards (Power BI, Python):** dashboards tracking sales, costs, profit by month and category, and how long stock is held; load CSVs exported by a Python script, cleaned in Power Query, with a date table, relationships and DAX measures behind the KPI cards. Kept current and improved as new data and questions come in.
+- **Personal finance dashboards (Power BI, Python):** dashboards tracking my income, spending against budget by month and category, and savings over time; a Python script pulls the records from my personal vault of notes into CSVs, cleaned in Power Query, with a date table, relationships and DAX measures behind the KPI cards. Kept current and improved as new data and questions come in.
 - **Money Buys Points (Tableau Public):** dashboard on a hand-built dataset of 100 club-seasons; checked it row by row, found 6 wrong and 13 doubtful figures, rebuilt it and reconciled it to source totals. Uses calculated fields, LOD expressions, KPI tiles and highlight actions.
 - **What Gets International Graduates Hired (Tableau Public):** dashboard on a 300,000-row synthetic dataset showing which three factors separated 4% from 100% employment.
 - **Energy consumption modelling (R):** compared regression models (LASSO, ridge, PCR, PLS), chose the best by validation-set error and turned the results into plain-language operational recommendations for a non-specialist client, within a page limit.

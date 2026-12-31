@@ -10,7 +10,7 @@ area: career
 > **Judgement calls:**
 > - **Why WaterAid** (last two sentences of paragraph one) is a placeholder reason, not something you told me. Replace it with your own. WaterAid says generic applications "struggle to stand out" and asks for your own voice.
 > - **Power BI** is worded as dashboards you keep up to date, not ones you built alone, and doesn't mention Claude Code. At interview, say an AI coding agent wrote the export scripts to your design, and be able to walk through the Power Query steps and two DAX measures.
-> - "Spending and sales" is the reselling dashboard without the word reselling. If asked, the sales are your own reselling.
+> - The dashboards are described as tracking your finances, fed from your personal vault (Bradley, 31-12-2026). No sales or stock wording.
 > - It says plainly that SQL is course level and that data warehouses would be new.
 > - It doesn't say a nine-month contract suits you: that's your decision (it means leaving a permanent job).
 
@@ -25,7 +25,7 @@ Dear WaterAid Data & Analytics team,
 
 I am applying for the Junior Analyst role. I graduated from Nottingham Trent University in 2026 with a High 2:1 in Mathematics and Sports Science, including Firsts in Applied Statistics and Statistical Modelling. Until now my analysis has answered questions about football, share prices and business data. I want my first analyst job to be one where a clearer report helps Fundraising and Communications bring in support for clean water, decent toilets and good hygiene, and that is why this role stands out to me.
 
-The role centres on maintaining and improving Power BI dashboards. I keep two Power BI dashboards of my own spending and sales up to date: the data is exported by Python scripts, cleaned in Power Query and sits behind a date table, relationships and DAX measures, and I refresh them as new data comes in. I also taught myself Tableau and have published two dashboards. In a finance internship I reconciled more than 200 transactions a week and prepared budget variance analyses and management reporting packs.
+The role centres on maintaining and improving Power BI dashboards. I keep two Power BI dashboards that track my own finances up to date: Python scripts pull the records from my personal vault of notes, and the data is cleaned in Power Query and sits behind a date table, relationships and DAX measures. I refresh them as new data comes in. I also taught myself Tableau and have published two dashboards. In a finance internship I reconciled more than 200 transactions a week and prepared budget variance analyses and management reporting packs.
 
 You ask for someone who can turn a colleague's requirements into analysis and explain it to people who are not technical. At university I analysed a real company's commercially sensitive data to answer the business questions it set, and reported back in a structured report. In another project I compared regression models of industrial energy use and wrote the recommendations in plain language, within a page limit, for a client who was not a specialist. In a group business simulation I was the data analyst: I designed a survey that drew more than 150 responses and presented three significant trends in reports, charts and a pitch.
 

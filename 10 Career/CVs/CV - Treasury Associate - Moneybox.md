@@ -40,7 +40,7 @@ Mathematics graduate (BSc Mathematics and Sports Science, Nottingham Trent, 2026
 - Asked by management whether I'd like to step up to Visual Commercial Manager.
 
 ## Projects
-- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to automate my manual tracking in Obsidian, synced through GitHub: scheduled tasks write a daily plan, and Python scripts export my spending, stock and sales records into Power BI dashboards. I set the rules and check the output.
+- **AI-run personal operations system (Claude Code, Nov 2026 - Present):** designed and directed an AI coding agent to automate my manual tracking in Obsidian, synced through GitHub: scheduled tasks write a daily plan, and Python scripts pull my finance records from my personal vault into Power BI dashboards tracking income, spending against budget and savings. I set the rules and check the output.
 - **Money Buys Points (Tableau Public):** built a 100 club-season dataset by hand; checked the first version row by row, found 6 wrong and 13 doubtful figures, then rebuilt it from scratch and reconciled it to source totals before publishing the dashboard.
 - **NatWest vs the FTSE (Excel, R):** collected NatWest and FTSE prices at three time scales, left out non-trading days so they would not distort results, and analysed trends and volatility to assess NatWest as a pension investment, with a formal technical report.
 - **Dissertation, Beating the Bookies (Python):** built a neural network giving match outcome probabilities from three seasons of Premier League data. Spotted that the dataset had been corrupted when checking it before modelling, and rebuilt it from several sources.
