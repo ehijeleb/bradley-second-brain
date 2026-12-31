@@ -48,6 +48,6 @@ Greenhouse form: CV (required), cover letter (optional, drafted), university, gr
 ## Sources
 - [Rothesay: 2027 Graduate Programme - Quantitative Credit Risk Trader (Greenhouse)](https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002) (read 04-12-2026 and 05-12-2026)
 
-- 31-12-2026: the advert is gone: the link redirects to an empty Rothesay Graduates board (checked on Greenhouse). Bradley has two Rothesay applications logged ([[APP-023 Rothesay - Graduate Quantitative Credit Risk Trader (role to confirm)]] and APP-024), roles to confirm.
+- 31-12-2026: the advert is gone: the link redirects to an empty Rothesay Graduates board (checked on Greenhouse). Bradley has two Rothesay applications logged ([[APP-023 Rothesay - Graduate Quantitative Credit Risk Trader]] and APP-024), roles to confirm.
 
 Back to [[Openings search]]
