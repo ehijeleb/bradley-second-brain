@@ -9,12 +9,12 @@ advert: https://apply.workable.com/carnallfarrar/j/8888C694D2
 date_applied: 2026-12-02
 closing_date: 2026-12-06
 fit_score: 7
-stage: Applied
+stage: Rejected
 cv_version: CV - Analyst Graduate Programme - Carnall Farrar
 cover_letter: yes
-next_step: Online numerical test by email (7 days to complete) if shortlisted; assessment centre 15 or 16 December 2026
+next_step: None
 deadline:
-status: active
+status: done
 ---
 # APP-011 Carnall Farrar - Analyst Graduate Programme
 
@@ -35,5 +35,6 @@ status: active
 
 ## Log
 - 02-12-2026: applied (Bradley said 02-12-2026)
+- 11-12-2026: rejected at application stage ("decided not to progress your application this time"; limited assessment centre places) ([[2026-12-11 Carnall Farrar - Analyst Graduate Programme outcome]]).
 
 Back to [[Job Hunt]]

@@ -9,12 +9,12 @@ advert: https://www.adzuna.co.uk/jobs/details/5989454442
 date_applied: 2026-12-05
 closing_date:
 fit_score: 4
-stage: Applied
+stage: Rejected
 cv_version: CV - Metadata and Data Quality Analyst - Sainsburys
 cover_letter: yes
-next_step: Wait for Sainsbury's to review the application
+next_step: None
 deadline:
-status: active
+status: done
 ---
 # APP-018 Sainsbury's - Metadata & Data Quality Analyst
 
@@ -34,5 +34,6 @@ status: active
 
 ## Log
 - 05-12-2026: applied (Bradley).
+- 29-12-2026: rejected at application stage ("won't be taking your application any further this time") ([[2026-12-29 Sainsburys Recruitment - Metadata and Data Quality Analyst outcome]]).
 
 Back to [[Job Hunt]]

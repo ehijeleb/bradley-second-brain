@@ -9,12 +9,12 @@ advert: https://job-boards.greenhouse.io/babyzone/jobs/8411283
 date_applied: 2026-12-07
 closing_date:
 fit_score: 7
-stage: Applied
+stage: Rejected
 cv_version: CV - Economics and Research Analyst - Babyzone
 cover_letter: yes
-next_step: Wait for Babyzone to review the application
+next_step: None
 deadline:
-status: active
+status: done
 ---
 # APP-019 Babyzone - Economics & Research Analyst
 
@@ -34,5 +34,6 @@ status: active
 
 ## Log
 - 07-12-2026: applied (Bradley).
+- 11-12-2026: rejected at application stage ("won't be able to invite you to the next phase"; more roles coming) ([[2026-12-11 Babyzone - Economics and Research Analyst outcome]]).
 
 Back to [[Job Hunt]]

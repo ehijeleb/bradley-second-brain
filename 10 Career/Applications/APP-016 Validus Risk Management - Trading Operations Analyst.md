@@ -9,12 +9,12 @@ advert: https://apply.workable.com/validus-risk-management/j/26C7AFEA40/
 date_applied: 2026-12-04
 closing_date:
 fit_score: 7
-stage: Applied
+stage: Rejected
 cv_version: CV - Trading Operations Analyst - Validus Risk Management
 cover_letter: yes
-next_step: Wait for Validus to review the application
+next_step: None
 deadline:
-status: active
+status: done
 ---
 # APP-016 Validus Risk Management - Trading Operations Analyst
 
@@ -35,5 +35,6 @@ status: active
 
 ## Log
 - 04-12-2026: applied on Validus's Workable form (Bradley). Logged 05-12-2026.
+- 10-12-2026: rejected at application stage ("not been selected for further consideration") ([[2026-12-10 Validus Risk Management - Trading Operations Analyst outcome]]).
 
 Back to [[Job Hunt]]

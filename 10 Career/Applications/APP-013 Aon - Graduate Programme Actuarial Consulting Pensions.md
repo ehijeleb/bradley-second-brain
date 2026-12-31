@@ -9,12 +9,12 @@ advert: https://targetjobs.co.uk/jobs/aon-graduate-programme-september-2027-actu
 date_applied: 2026-12-03
 closing_date: 2026-12-07
 fit_score: 6
-stage: Applied
+stage: Rejected
 cv_version: CV - Graduate Actuarial Consulting Pensions - Aon
 cover_letter: no
-next_step: Wait for Aon's response (likely online tests next). Read up on defined benefit pensions and the actuarial exam route.
-deadline: 
-status: active
+next_step: None
+deadline:
+status: done
 waiting_on: 
 ---
 # APP-013 Aon - Graduate Programme Actuarial Consulting Pensions
@@ -35,5 +35,6 @@ waiting_on:
 ## Log
 - Before 03-12-2026: application started, not submitted.
 - 03-12-2026: Aon reminder email (closes 07-12-2026). CV made. Submitted 03-12-2026 (Bradley).
+- 09-12-2026: rejected at application stage ("chosen to pursue other candidates") ([[2026-12-09 Aon Careers - Actuarial Pensions application update]]).
 
 Back to [[Job Hunt]]

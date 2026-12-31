@@ -9,12 +9,12 @@ advert: https://job-boards.eu.greenhouse.io/policyexpert/jobs/5044232101
 date_applied: 2026-12-05
 closing_date:
 fit_score: 7
-stage: Applied
+stage: Rejected
 cv_version: CV - Pricing Analyst - Policy Expert
 cover_letter: yes
-next_step: Wait for a reply (they aim to reply within 14 working days, so by about 24-12-2026)
+next_step: None
 deadline:
-status: active
+status: done
 ---
 # APP-017 Policy Expert - Pricing Analyst
 
@@ -35,5 +35,6 @@ status: active
 
 ## Log
 - 05-12-2026: applied on Policy Expert's Greenhouse form (Bradley).
+- 16-12-2026: rejected at application stage ("decided not to proceed with your candidacy"; kept in mind for other roles) ([[2026-12-16 Policy Expert - Pricing Analyst outcome]]).
 
 Back to [[Job Hunt]]

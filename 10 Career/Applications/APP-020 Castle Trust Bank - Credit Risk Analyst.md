@@ -38,5 +38,6 @@ status: active
 
 ## Log
 - 21-12-2026: applied (Bradley).
+- 21-12-2026: Workable confirmation email "Thanks for applying to Castle Trust Bank" received (seen in Gmail 31-12-2026).
 
 Back to [[Job Hunt]]

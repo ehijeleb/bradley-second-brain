@@ -51,13 +51,16 @@ views:
 ### 2. Search
 **What to look for**
 - **Roles (in order):** junior or graduate data analyst; BI, reporting or MI analyst; trading operations / trading assistant / bet execution; sports, performance or betting analytics; insights or commercial analyst; operations or data quality analyst; junior data scientist; analyst at a sports or betting data company.
-- **Employers:** startups and smaller companies, roughly 10 to 250 people, preferably venture-backed or growing, in London or remote-first UK. Bonus for sport, betting and trading, fintech, insurtech, health and sports science, data consultancies. Avoid big household-name graduate schemes.
+- **Employers (widened 31-12-2026, Bradley asked):** two pools, both kept at fit 6/10 or higher.
+  1. **Startups and smaller companies**, roughly 10 to 250 people, preferably venture-backed or growing, in London or remote-first UK. Bonus for sport, betting and trading, fintech, insurtech, health and sports science, data consultancies.
+  2. **Mid-size and larger firms (250 to about 5,000 people):** junior or graduate analyst roles that are a normal job, not a big training scheme, in the same sectors. Household-name employers are fine if the role itself is a genuine graduate or junior job.
+  - **Graduate schemes:** once a day (the first run after 08:00), check for analyst-type graduate schemes (data, trading operations, risk, insights, actuarial and pricing) that are still open and close within the next 8 weeks; keep any that score 6/10 or higher. Note the closing date as `deadline` so it shows on [[Home]].
 - **Level:** graduate or 0 to 2 years. Skip roles needing several years' experience or skills he doesn't have (check [[Experience bank]]).
 
 **Where to look, in this order each run**
 1. **Job APIs, if set up** on this computer as environment variables (`ADZUNA_APP_ID` + `ADZUNA_APP_KEY`, `REED_API_KEY`): query them for the roles above in London, posted in the last 7 days. Never print, save or commit the keys.
 2. **[[Target companies]]:** open each company's careers page and look for suitable roles. Rotate if the list is long: at least 5 companies per run, all of them over a day.
-3. **Startup job hosts:** web searches like `site:jobs.ashbyhq.com "data analyst" London`, `site:boards.greenhouse.io "junior analyst" London`, `site:jobs.lever.co "graduate" analyst London`, `site:apply.workable.com "data analyst" London`, `site:teamtailor.com analyst London`.
+3. **Startup job hosts:** web searches like `site:jobs.ashbyhq.com "data analyst" London`, `site:boards.greenhouse.io "junior analyst" London`, `site:jobs.lever.co "graduate" analyst London`, `site:apply.workable.com "data analyst" London`, `site:teamtailor.com analyst London`. Also the public job feeds of other applicant-tracking systems, where a company uses them: SmartRecruiters, Recruitee, Personio, Teamtailor, Pinpoint, Breezy and Employment Hero; for mid-size firms, Workday career sites (myworkdayjobs.com). Check a feed works before relying on it.
 4. **VC portfolio boards:** Seedcamp talent portal, Balderton careers portal, Venture Capital Careers (London startups).
 5. **Startup and graduate boards:** Welcome to the Jungle (Otta), Work In Startups, Wellfound, Escape the City, Built In London, GRB, Milkround, TargetJobs, Gradcracker, Bright Network.
 6. **Sports and betting:** BettingJobs (Analytics and BI), company careers pages of sports data firms found along the way.

@@ -12,7 +12,7 @@ fit_score: 7
 stage: Online test (CCAT) done
 cv_version: CV - Graduate Analyst - Zable
 cover_letter: no
-next_step: Wait for the CCAT result; next would be the take-home task
+next_step: Wait for Zable after the festive break (their 23-12-2026 email says the process is slower); next would be the take-home task
 deadline:
 status: active
 ---
@@ -36,5 +36,6 @@ status: active
 - 02-12-2026: applied (Bradley said 02-12-2026)
 - 03-12-2026: CCAT cognitive assessment invite (numerical, verbal, spatial; 15 minutes; minimum pass score; complete within 48 hours), found in Bradley's Gmail ([[2026-12-03 Zable - Cognitive Assessment]])
 - 05-12-2026 about 21:40: CCAT completed (Bradley), about 12 hours after the 48-hour window; the link still worked. Score not known.
+- 23-12-2026: festive update: process running slower, they'll be back in touch; still in the process ([[2026-12-23 Zable - Festive period update]]).
 
 Back to [[Job Hunt]]
