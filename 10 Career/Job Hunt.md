@@ -87,6 +87,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 31-12-2026: ideas to find more and better-fitting jobs, strengthen CVs and apply faster written up in [[Job search upgrades]] (nothing switched on yet).
 - 21-12-2026: logged APP-022 Marketing Analytics Consultancy (via GRB) Graduate Data Analyst (applied 21-12-2026, fit 6/10, tailored CV with Power BI, no cover letter).
 - 21-12-2026: logged APP-021 Pharma Consultancy (via GRB) Graduate Quantitative Research Associate (applied 21-12-2026, fit 7/10, tailored CV, no cover letter).
 - 21-12-2026: logged APP-020 Castle Trust Bank Credit Risk Analyst (applied 21-12-2026, fit 7/10, tailored CV and cover letter).
