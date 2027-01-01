@@ -50,6 +50,9 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Broker Analyst - Acrisure | 31-12-2026 | Acrisure London Wholesale Broker Analyst, graduate insurance broker (openings search) | [[CV - Broker Analyst - Acrisure]] (Exports/Openings/Acrisure/) |
 | CV - Graduate Data Consultant - Grayce | 01-01-2027 | Grayce Graduate Data Consultant, graduate consultancy, Data pathway (openings search) | [[CV - Graduate Data Consultant - Grayce]] (Exports/Openings/Grayce/) |
 | CV - Portfolio Analyst - Ki | 01-01-2027 | Ki Portfolio Analyst, Lloyd's of London digital insurer (openings search) | [[CV - Portfolio Analyst - Ki]] (Exports/Openings/Ki/) |
+| CV - Data Science Graduate - Hastings Direct | 01-01-2027 | Hastings Direct 2027 Pricing, Data and Analytics Graduate Programme, Data Science pathway, Leicester or Bexhill (openings search) | [[CV - Data Science Graduate - Hastings Direct]] (Exports/Openings/Hastings Direct/) |
+| CV - Pricing Graduate - Allianz | 01-01-2027 | Allianz UK Pricing Graduate 2027, Guildford or London (openings search) | [[CV - Pricing Graduate - Allianz]] (Exports/Openings/Allianz/) |
+| CV - Data Science Graduate Programme - Barclays | 01-01-2027 | Barclays 2027 Customer and Digital Data Science Graduate Programme, London (openings search) | [[CV - Data Science Graduate Programme - Barclays]] (Exports/Openings/Barclays/) |
 | CV - Research Analyst - Harris Federation | 01-01-2027 | Harris Federation Research Analyst, multi-academy trust central team, 12-month contract (openings search) | [[CV - Research Analyst - Harris Federation]] (Exports/Openings/Harris Federation/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
