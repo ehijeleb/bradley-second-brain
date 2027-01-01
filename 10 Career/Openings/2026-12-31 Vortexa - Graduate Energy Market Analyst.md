@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Graduate Energy Market Analyst - Vortexa
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (London-headquartered scale-up with offices in Geneva, Dubai, Singapore, Houston and New York)
 found: 2026-12-31
 ---
 # Vortexa - Graduate Energy Market Analyst
+
+> [!success] Applied (reported 01-01-2027): [[APP-033 Vortexa - Graduate Energy Market Analyst]].
 
 ## The company
 Vortexa is an energy and freight market data company headquartered in London: it tracks waterborne energy cargoes vessel by vessel (over $3.4 trillion of trades a year) for traders, analysts, charterers and shipping firms. ([Workable listing](https://jobs.workable.com/view/4ovZiHKe92LirGbWvjBDTE/hybrid-graduate-energy-market-analyst---september-2027-start-in-london-at-vortexa))

@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 6
 cv_version: CV - Treasury Associate - Moneybox
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (scale-up, larger than the 10 to 250 target)
 found: 2026-12-30
 ---
 # Moneybox - Treasury Associate
+
+> [!success] Applied (reported 01-01-2027): [[APP-031 Moneybox - Treasury Associate]].
 
 ## The company
 Moneybox is a saving, investing, home-buying and pensions app: the advert calls it "an award-winning wealth management platform, helping over one and a half million people build wealth". London office by the Oxo Tower. ([advert](https://jobs.ashbyhq.com/moneybox/69575ed7-ab45-4d97-83fb-94ad3296d15d))

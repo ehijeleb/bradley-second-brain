@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Graduate Data and AI Analyst - Quantium
-opening_status: to review
+opening_status: applied
 company_size: 1,200+ people across 14 locations (advert)
 found: 2026-12-31
 ---
 # Quantium - Graduate Data and AI Analyst
+
+> [!success] Applied (reported 01-01-2027): [[APP-032 Quantium - Graduate Data and AI Analyst]].
 
 ## The company
 Quantium is a data science and AI company founded in Australia in 2002, with 1,200+ people in 14 locations, doing consulting and products for large companies in retail, consumer, financial services and health. This is its UK graduate role in the Applied AI team in London. ([Greenhouse advert](https://job-boards.anz.greenhouse.io/quantiumgrad/jobs/4008785201))

@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 6
 cv_version: CV - Broker Analyst - Acrisure
-opening_status: to review
+opening_status: applied
 company_size: large global insurance broker (headcount not checked)
 found: 2026-12-31
 ---
 # Acrisure - Broker Analyst
+
+> [!success] Applied (reported 01-01-2027): [[APP-034 Acrisure - Broker Analyst]].
 
 ## The company
 Acrisure is a large global insurance broker. Acrisure London Wholesale is its full-service wholesale broker, placing business for small and medium-sized clients into Lloyd's and the London markets across lines such as casualty, cyber, marine, professional liability, and media and entertainment. ([advert](https://careers.acrisure.com/us/en/job/AOAHVUSJR115061EXTERNALENUS/Broker-Analyst), [London Wholesale page](https://www.acrisure.com/london-wholesale))

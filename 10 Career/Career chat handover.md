@@ -19,7 +19,7 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - All the usual rules in `CLAUDE.md` and "Rules for Claude" in [[Job Hunt]] apply.
 
 ## Where things live
-- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-029 so far; S&P Global will take the next free ID, APP-030, when the Sanket task logs it).
+- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-035 so far; S&P Global will take the next free ID, APP-036, when the Sanket task logs it).
 - [[Experience bank]]: the only source of facts for CVs (includes the AI-run operations system, added 21-12-2026).
 - [[Openings search]]: search instructions (widened 31-12-2026 to mid-size and larger firms plus graduate schemes, more ATS feeds, Indeed) and its Status log. Openings in `10 Career/Openings/`, CVs in `10 Career/CVs/`, PDFs in `10 Career/Exports/Openings/<Company>/`.
 - [[Job search upgrades]]: the improvement plan, with what's done and what's left.
@@ -28,16 +28,16 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 ## Applications (31-12-2026)
 - **Live:** APP-009 investment data startup (GRB), APP-010 Zable (CCAT done; festive delay), APP-012 Longshot, APP-014 dunnhumby, APP-020 Castle Trust (reviewed from January), APP-021 pharma consultancy (GRB), APP-022 marketing analytics (GRB), APP-023 and APP-024 Rothesay (roles unknown; Bradley isn't sure).
 - **Rejected in December** (found in Gmail 31-12-2026): ION after interview, Carnall Farrar, Aon, Validus, Policy Expert, Sainsbury's, Babyzone, Jumpstart; The Connection in November.
-- **Not finished:** Palladium (Employment Hero couldn't read the CV: PDF, Word and Word-made PDF all failed). Closes 31-01-2027.
+- **Palladium:** applied, reported 01-01-2027 (APP-035); earlier Employment Hero couldn't read the CV.
 
 ## Openings to review (CVs made, not applied)
-Applied 31-12-2026: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029). Still to review: THE TEAM Junior Data Analyst (7/10, Workday), Moneybox Treasury Associate (6/10), Quantium Graduate Data & AI Analyst (7/10, needs NTU transcript, Sept 2027), Vortexa Graduate Energy Market Analyst (7/10, Sept 2027). A scheduled run was adding Acrisure Broker Analyst (the Career chat scored it about 5/10).
+All seven applied: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029) on 31-12-2026; THE TEAM (APP-030), Moneybox (APP-031), Quantium (APP-032), Vortexa (APP-033), Acrisure (APP-034) and Palladium (APP-035) reported 01-01-2027. New since: Ki Portfolio Analyst (openings run 01-01-2027), not reviewed.
 
 ## Still to do
-- [x] WaterAid, the7stars and Trading 212: applied 31-12-2026, logged as APP-027 to APP-029.
-- [ ] 01-01-2027 09:00: a one-off scheduled task ("Send reply to Sanket") sends Bradley's approved LinkedIn reply and S&P Global CV to Sanket Shah (Ascendion) and logs it with the next free ID (APP-030). Check it ran; if not, Job Hunt Next actions will say why.
+- [x] All openings reviewed on 31-12-2026 applied: APP-027 to APP-035.
+- [ ] 01-01-2027 09:00: a one-off scheduled task ("Send reply to Sanket") sends Bradley's approved LinkedIn reply and S&P Global CV to Sanket Shah (Ascendion) and logs it with the next free ID (APP-036). Check it ran; if not, Job Hunt Next actions will say why.
 - [ ] Fill the "ASK BRADLEY" lines in `.proficiently/application-data.md`: right to work, sponsorship, notice period (also not in the Experience bank).
-- [ ] Palladium: find a way to submit (skip the CV parse, enter details by hand, or email the team).
+- [x] Palladium: submitted (APP-035, reported 01-01-2027).
 - [ ] Log any application Bradley confirms; check his Gmail for replies now and then (see tools below).
 - [ ] From [[Job search upgrades]]: SQL project (Bradley writes the queries), Power BI "How it's built" then PL-300, saved application answers note, LinkedIn refresh, job alerts, monthly results review.
 

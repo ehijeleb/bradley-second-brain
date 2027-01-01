@@ -9,11 +9,13 @@ closing_date: 2027-01-31
 deadline: 2027-01-31
 fit_score: 6
 cv_version: CV - Graduate Analyst - Palladium Group
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (small to mid-sized consultancy, offices in London, Oxford and New York)
 found: 2026-12-21
 ---
 # Palladium Group - Graduate Analyst
+
+> [!success] Applied (reported 01-01-2027): [[APP-035 Palladium Group - Graduate Analyst]].
 
 ## The company
 Palladium Group (Palladium Digital) is an evidence-led strategy and technology consultancy working for private equity investors, their portfolio companies and corporates, including Mastercard, Unilever, energy firms and FTSE 100 companies. Services: commercial strategy, market entry and growth, digital and technology advisory, transaction support and due diligence, operational excellence, and AI implementation. ([advert](https://employmenthero.com/uk/jobs/position/palladium-group-limited-graduate-analyst-66if9/), [Palladium job listing](https://employmenthero.com/jobs/position/palladium-group-limited-manager-commercial-and-market-strategy-87sm4))

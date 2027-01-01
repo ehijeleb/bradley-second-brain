@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Junior Data Analyst - THE TEAM
-opening_status: to review
+opening_status: applied
 company_size: 4,000+ employees worldwide (careers page)
 found: 2026-12-30
 ---
 # THE TEAM - Junior Data Analyst
+
+> [!success] Applied (reported 01-01-2027): [[APP-030 THE TEAM - Junior Data Analyst]].
 
 ## The company
 THE·TEAM (the name Wasserman now uses; Adzuna still lists the role under Wasserman) is a sports, music and entertainment group that represents talent and runs marketing for brands and rights holders, with 4,000+ employees in 28 countries. The role is in the Performance team of its brands and properties group in London. ([advert](https://teamwass.wd5.myworkdayjobs.com/wassermancareers/job/GBR---London-Office-Aldwych/Senior-Data-Analyst_R5088), [careers page](https://the.team/about/careers/))

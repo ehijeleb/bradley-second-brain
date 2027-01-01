@@ -71,6 +71,7 @@ views:
 - [ ] Draft a target list of 10 to 15 less saturated employers (see "Suggesting companies")
 
 ## Waiting on
+- APP-030 to APP-035 (THE TEAM, Moneybox, Quantium, Vortexa, Acrisure, Palladium): applied, reported 01-01-2027. Quantium and Vortexa start September 2027; Palladium screens in February.
 - [[APP-028 the7stars - Graduate Analyst]] and [[APP-029 Trading 212 - Graduate Transfer Operations Analyst]]: applied 31-12-2026.
 - [[APP-027 WaterAid - Junior Analyst]]: applied 31-12-2026; interviews expected week of 11-01-2027.
 - [[APP-010 Zable - Graduate Analyst]]: CCAT done; Zable said on 23-12-2026 the process is slower over the festive period and they'll be back in touch.
@@ -89,6 +90,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 01-01-2027: logged APP-030 THE TEAM Junior Data Analyst (fit 7), APP-031 Moneybox Treasury Associate (6), APP-032 Quantium Graduate Data & AI Analyst (7), APP-033 Vortexa Graduate Energy Market Analyst (7), APP-034 Acrisure Broker Analyst (6) and APP-035 Palladium Group Graduate Analyst (6). Bradley reported them applied on 01-01-2027 (about 01:00); tailored CVs, no cover letters.
 - 31-12-2026: logged APP-028 the7stars Graduate Analyst (applied 31-12-2026, fit 7/10, tailored CV and cover letter) and APP-029 Trading 212 Graduate Transfer Operations Analyst (applied 31-12-2026, fit 7/10, tailored CV, no cover letter).
 - 31-12-2026: logged APP-027 WaterAid Junior Analyst (applied 31-12-2026, fit 6/10, tailored CV, cover letter and written answer). Interviews expected week of 11-01-2027.
 - 31-12-2026: logged from Gmail (Bradley asked): APP-023 Rothesay (received 05-12-2026, role assumed Graduate Quantitative Credit Risk Trader, to confirm), APP-024 Rothesay second application (received 16-12-2026, role to confirm), APP-025 Jumpstart Generalist (applied 21-12-2026, rejected 22-12-2026), APP-026 The Connection at St Martins Database & Insights Officer (rejected 17-11-2026, date applied not known).
