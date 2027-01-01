@@ -69,9 +69,9 @@ Drafted 01-01-2027 (140 words), from the Decisions in [[Money Buys Points]] (old
 
 Drafted 01-01-2027. **Not yet confirmed by Bradley:** both choices are Claude's guesses from the vault (weeks of work on [[Money Buys Points]]; written parts such as "Why I built this" still to do), and "plan it early and write it in sections" is a habit he needs to confirm or change.
 
-> I lose track of time building a dashboard from data I've collected myself. On my Premier League transfer spending project I spent weeks checking figures row by row, trying different charts and reworking the layout until each section made one clear point. It never felt like work, because every fix made the answer clearer.
+> I lose track of time building a dashboard from data I've collected myself. On my Premier League transfer spending project I spent weeks checking figures row by row, trying charts and reworking the layout until each section made one clear point. It never felt like work, because every fix made the answer clearer.
 >
-> What I have to push myself through is the long written report at the end, such as the formal write-ups for my degree projects. Once the analysis is done and I know the answer, turning it into polished prose takes discipline, so I plan it early and write it in sections rather than leaving it to the deadline.
+> What I have to push myself through is the long written report at the end, such as the formal write-ups for my degree projects. Once the analysis is done and I know the answer, turning it into polished prose takes discipline, so I plan it early and write it in sections rather than leaving it late.
 >
 > That tells me I do my best work where the job is finding the answer in the data and showing it clearly, with writing that is short and tied to the numbers, like a dashboard or a one-page summary.
 
