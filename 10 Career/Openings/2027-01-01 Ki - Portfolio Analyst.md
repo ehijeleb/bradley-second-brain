@@ -42,7 +42,7 @@ Workable form: CV, right to work, one yes or no question and two written answers
 **Are you comfortable writing in SQL or with Excel?** Your call. The question says "or", and Excel is backed by the internship and projects.
 
 **What is your understanding as to what Ki does as a business? (draft)**
-> Ki is a Lloyd's of London insurer that follows other syndicates digitally. Traditionally a broker takes a risk round the market to find enough insurers to cover it. With Ki, the broker enters the risk on a platform and an algorithm decides in seconds whether Ki will take a share and on what terms. It began with Brit and Google and now operates as its own company within Fairfax. Because the algorithm makes individual decisions quickly, looking at the whole portfolio matters: whether the mix, pricing and the syndicates Ki follows are producing the results it wants.
+> Ki is a Lloyd's of London insurer that follows other syndicates digitally. Traditionally a broker takes a risk round the market to find enough insurers to cover it. With Ki, the broker enters the risk on a platform and an algorithm decides in seconds whether Ki will take a share and on what terms. It was launched by Brit with Google Cloud in 2020, is now part of the Fairfax group, and offers follow capacity from several Lloyd's syndicates, including its own Syndicate 1618. Because the algorithm makes individual decisions quickly, looking at the whole portfolio matters: whether the mix, pricing and the syndicates Ki follows are producing the results it wants.
 
 **What interests you about the Portfolio Analyst role at Ki? (draft)**
 > I like working out whether a price reflects the real risk. For my dissertation I built a neural network that gave probabilities for Premier League results and compared them with bookmaker odds. This role asks a similar question across a whole insurance portfolio. I also like the mix of analysis and explanation: in a finance internship I prepared variance analyses and management reporting packs, and at university I turned regression models into plain recommendations for a client. I'm new to insurance, and working beside portfolio managers and actuaries is how I'd want to learn it.
@@ -51,6 +51,7 @@ Workable form: CV, right to work, one yes or no question and two written answers
 - Salary isn't stated, and the advert shows no closing date. Posted 23-12-2026.
 - Ki also has an Actuarial Data Analyst open (posted 21-12-2026). Not kept: it wants proven data analyst experience and strong SQL.
 - The draft answers use only the advert, Ki's Workable page and [[Experience bank]]. Put them in your own words.
+- 01-01-2027: history line checked and updated from [Ki: who we are](https://ki-insurance.com/about-us/who-we-are) and [Lloyd's: Ki, Brit and Google Cloud](https://www.lloyds.com/insights/news/ki-collaboration-between-brit-and-google-cloud) (search results).
 
 ## Sources
 - [Ki: Portfolio Analyst, Workable](https://apply.workable.com/ki-insurance/j/0B497DA5B9/) (advert and form read 01-01-2027)
