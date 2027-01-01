@@ -50,7 +50,7 @@ One line per item. Add the sold fields to the same line when it sells. Format an
 - PlayStation 5 Console Disc Edition (2nd) [bought:: 26-12-2026] [cost:: 429.99] [from:: Amazon (order cancelled by Amazon 27-12-2026, refund due to NatWest credit card)] [paid:: NatWest credit card] [state:: returning]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 08-12-2026] [cost:: 29.99] [from:: Smyths Toys, Beckton (click and collect)] [paid:: NatWest current] [state:: sold] [sold:: 14-12-2026] [price:: 40.00] [platform:: Vinted]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 08-12-2026] [cost:: 29.99] [from:: Smyths Toys, Thurrock (click and collect)] [paid:: NatWest current] [state:: sold] [sold:: 14-12-2026] [price:: 55.00] [platform:: Vinted]
-- Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 22-12-2026] [cost:: 29.99] [from:: Smyths Toys] [paid:: (card to confirm)] [state:: sold] [sold:: 26-12-2026] [price:: 45.00]
+- Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 22-12-2026] [cost:: 29.99] [from:: Smyths Toys] [paid:: (card to confirm)] [state:: sold] [sold:: 26-12-2026] [price:: 45.00] [platform:: Vinted]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 22-12-2026] [cost:: 29.99] [from:: Smyths Toys (£40 sale cancelled 26-12-2026)] [paid:: (card to confirm)] [state:: in stock]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 26-12-2026] [cost:: 29.99] [from:: Smyths Toys (arrived by 01-01-2027, bought date to confirm)] [paid:: (card to confirm)] [state:: in stock]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 26-12-2026] [cost:: 29.99] [from:: Smyths Toys (arrived by 01-01-2027, bought date to confirm)] [paid:: (card to confirm)] [state:: in stock]
