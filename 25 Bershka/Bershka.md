@@ -25,7 +25,9 @@ status: active
 | 07-12-2026 | Tue 8 13:30-21:30. Wed 9 13:30-21:30. Thu 10 11:00-19:00. Sat 12 08:00-17:00. Sun 13 10:00-18:00. Mon 7 (grey) and Fri 11 off. | 40 (weekend 16) |
 | 14-12-2026 | Mon 14 13:30-22:30. Wed 16 13:30-22:30. Thu 17 09:30-18:30. Fri 18 13:30-22:30. Sat 19 14:00-23:00. Tue 15 and Sun 20 off. | 40 (weekend 8) |
 | 21-12-2026 | Mon 21 12:30-21:30. Wed 23 12:30-21:30. Thu 24 10:00-19:00. Sat 26 (Boxing Day, bank holiday) 10:00-19:00. Sun 27 10:00-18:00. Tue 22 off, Fri 25 Christmas Day (closed). | 40 (weekend 16) |
-| 28-12-2026 | Mon 28 (bank holiday, double pay), Wed 30 and Thu 31 working, times to confirm. Tue 29 off. | About 24, assuming 8 each (December) |
+| 28-12-2026 | Mon 28 (bank holiday, double pay), Wed 30 and Thu 31 working, times to confirm. Tue 29 and Fri 1 Jan off. Sat 2 11:00-20:00. Sun 3 10:00-18:00. | About 24 in December, assuming 8 each; 16 in January (weekend 16) |
+| 04-01-2027 | Mon 4 09:30-18:30. Tue 5, Wed 6 and Thu 7 12:30-21:30. Fri 8 09:30-18:30. Sat 9 and Sun 10 off. | 40 |
+| 11-01-2027 | Mon 11 12:30-21:30. Wed 13 12:30-21:30. Thu 14 10:00-19:00. Sat 16 13:00-22:00. Sun 17 10:00-18:00. Tue 12 and Fri 15 off. | 40 (weekend 16) |
 
 From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour shift has 1 hour unpaid lunch and a 20-minute paid break (8 paid), an 8-hour shift has a paid 30-minute lunch (8 paid). So every shift so far is 8 paid hours. The split shifts on 10 and 11 November already have the hour off between the two parts (8 paid each). The app showed 209 hours worked from 01-10-2026 to 12-11-2026, and 242 hours 40 minutes from 01-10-2026 to 27-11-2026.
 
@@ -56,3 +58,4 @@ From rota screenshots, 13-11-2026. Paid hours take off unpaid lunch: a 9-hour sh
 - 12-12-2026: November hours checked against the app: none missing. 20 and 21 November show as absences; 18 November started 10:20. In the app, grey = day off, blue bar = holiday, half-blue = absence.
 - 14-12-2026: bank holidays pay double; December estimate updated for Boxing Day.
 - 14-12-2026: working 28 (bank holiday), 30 and 31 December; estimate updated.
+- 01-01-2027: shifts added for 01-01-2027 to 17-01-2027 from a rota screenshot (sent to the Career chat).
