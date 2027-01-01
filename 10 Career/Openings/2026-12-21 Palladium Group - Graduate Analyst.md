@@ -42,6 +42,17 @@ Yes for level (entry level, 2:1, training provided). Competitive, as consulting 
 ## How to apply
 Employment Hero page on the advert ("Apply now"; you'll need an Employment Hero account, which you create yourself). The page doesn't list a cover letter or questions before you start; check when you open it. Process: applications close 31 January, virtual screening in February, in-person assessment event in March, final interviews in April. Programme starts September 2027. Salary £28,000 to £30,000.
 
+### Form question: something that went wrong (150 words max)
+*"Tell us about something you were responsible for that went wrong or fell short of what you hoped. What happened, what did you do about it at the time, and what do you do differently now?"*
+
+Drafted 01-01-2027 (148 words), from [[Money Buys Points]]. Put it in your own words before sending.
+
+> In 2026 I built a Tableau dashboard asking whether Premier League transfer spending buys league points, and shared the first version with a recruiter for feedback before I had properly checked the data. When I went through it row by row, some figures clashed with known transfers: 6 were wrong, 13 were doubtful, and the sample leaned towards top-10 clubs. The headline finding rested on bad data.
+>
+> I didn't patch it. I rebuilt the dataset from scratch, 100 club-seasons from Transfermarkt and the league tables, reconciled the biggest clubs to Transfermarkt's five-season totals, and reran the analysis. One finding disappeared and the headline changed, so I rewrote the dashboard around what the clean data showed.
+>
+> Now I check a dataset against its source before I analyse it, not after, and I state the data's limits on the finished piece so readers know what it can and can't show.
+
 ## Judgement calls and unverified
 - Kept at the threshold (6/10): it's a consulting scheme rather than data analysis, but it's at a smaller firm and asks for nothing you lack except experience nobody at graduate level has.
 - Posting date: Adzuna first saw it on 09-12-2026, and a related talent-pool listing says applications opened on 08-12-2026. The Employment Hero page shows no date.
