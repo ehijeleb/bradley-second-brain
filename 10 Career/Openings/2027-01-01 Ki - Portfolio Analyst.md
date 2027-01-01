@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 6
 cv_version: CV - Portfolio Analyst - Ki
-opening_status: to review
+opening_status: applied
 company_size: sources disagree (201 to 500 on Welcome to the Jungle, 659 on Built In)
 found: 2027-01-01
 ---
 # Ki - Portfolio Analyst
+
+> [!success] Applied 01-01-2027: [[APP-037 Ki - Portfolio Analyst]].
 
 ## The company
 Ki is a digital insurer in the Lloyd's of London market: its algorithm gives insurance brokers quotes in seconds. It was built with Google and the insurer Brit, and now operates as its own company within Fairfax. ([Ki on Workable](https://apply.workable.com/ki-insurance/))

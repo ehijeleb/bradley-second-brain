@@ -19,7 +19,7 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - All the usual rules in `CLAUDE.md` and "Rules for Claude" in [[Job Hunt]] apply.
 
 ## Where things live
-- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-036 so far).
+- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-038 so far).
 - [[Experience bank]]: the only source of facts for CVs (includes the AI-run operations system, added 21-12-2026).
 - [[Openings search]]: search instructions (widened 31-12-2026 to mid-size and larger firms plus graduate schemes, more ATS feeds, Indeed) and its Status log. Openings in `10 Career/Openings/`, CVs in `10 Career/CVs/`, PDFs in `10 Career/Exports/Openings/<Company>/`.
 - [[Job search upgrades]]: the improvement plan, with what's done and what's left.
@@ -31,7 +31,7 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - **Palladium:** applied, reported 01-01-2027 (APP-035); earlier Employment Hero couldn't read the CV.
 
 ## Openings to review (CVs made, not applied)
-All seven applied: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029) on 31-12-2026; THE TEAM (APP-030), Moneybox (APP-031), Quantium (APP-032), Vortexa (APP-033), Acrisure (APP-034) and Palladium (APP-035) reported 01-01-2027. New since: Ki Portfolio Analyst (openings run 01-01-2027), not reviewed.
+All seven applied: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029) on 31-12-2026; THE TEAM (APP-030), Moneybox (APP-031), Quantium (APP-032), Vortexa (APP-033), Acrisure (APP-034) and Palladium (APP-035) reported 01-01-2027. Ki (APP-037) and Grayce (APP-038) applied 01-01-2027.
 
 ## Still to do
 - [x] All openings reviewed on 31-12-2026 applied: APP-027 to APP-035.

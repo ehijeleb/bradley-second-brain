@@ -9,11 +9,13 @@ closing_date:
 deadline:
 fit_score: 7
 cv_version: CV - Graduate Data Consultant - Grayce
-opening_status: to review
+opening_status: applied
 company_size: not confirmed (100+ client organisations)
 found: 2027-01-01
 ---
 # Grayce - Graduate Data Consultant
+
+> [!success] Applied 01-01-2027: [[APP-038 Grayce - Graduate Data Consultant]].
 
 ## The company
 Grayce is a UK consultancy that hires graduates, trains them in change, technology or data, and places them with client organisations. It says it has supported over 2,000 projects at more than 100 organisations; its site quotes Co-op, AstraZeneca and Intact Insurance. ([Grayce](https://www.grayce.co.uk/))
