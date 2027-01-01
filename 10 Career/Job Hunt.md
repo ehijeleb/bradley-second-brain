@@ -57,7 +57,7 @@ views:
 ```
 
 ## Next actions
-- [ ] **05-01-2027:** if no reply from Sanket Shah (Ascendion) to the go-ahead sent 01-01-2027 ([[APP-036 S&P Global (via Ascendion) - Quantitative Data Analyst]]), send a short chase ([[Contacts and Recruiters]])
+- [ ] **01-01-2027:** send Sanket Shah (Ascendion) the CV and call times on LinkedIn ([[APP-036 S&P Global (via Ascendion) - Quantitative Data Analyst]])
 - [ ] Review new openings in [[Openings search]] (searched every 5 hours, each with a tailored CV ready; ask the Career chat to send them)
 - [x] **Today (13-11-2026):** Betway's 2-week window ends. If no contact, mark [[APP-003 Betway - Junior Data Scientist]] Rejected
 - [x] **By 14-11-2026:** play the Equalture games for [[APP-006 Sigma Labs - Data Tech Graduate Training Programme]] (30 to 40 mins, one attempt)
@@ -91,6 +91,7 @@ views:
 - 13-11-2026: tracker kept as notes in this vault, with an Excel export on request, so it syncs and shows on [[Home]].
 
 ## Status log
+- 01-01-2027: APP-036 S&P Global: Sanket Shah replied asking for the CV and a time to talk.
 - 01-01-2027: logged APP-037 Ki Portfolio Analyst (fit 6/10, tailored CV and two written answers) and APP-038 Grayce Graduate Data Consultant (fit 7/10, tailored CV), both applied 01-01-2027.
 - 01-01-2027: logged APP-036 S&P Global (via Ascendion) Quantitative Data Analyst (Bradley sent Sanket Shah the go-ahead on LinkedIn himself, fit 6/10). Scheduled task "Send reply to Sanket" paused so it doesn't send twice.
 - 01-01-2027: logged APP-030 THE TEAM Junior Data Analyst (fit 7), APP-031 Moneybox Treasury Associate (6), APP-032 Quantium Graduate Data & AI Analyst (7), APP-033 Vortexa Graduate Energy Market Analyst (7), APP-034 Acrisure Broker Analyst (6) and APP-035 Palladium Group Graduate Analyst (6). Bradley reported them applied on 01-01-2027 (about 01:00); tailored CVs, no cover letters.

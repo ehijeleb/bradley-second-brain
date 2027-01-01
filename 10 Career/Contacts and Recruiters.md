@@ -23,6 +23,7 @@ status: active
 - 
 
 ## Status log
+- 01-01-2027: Sanket Shah (Ascendion) replied on LinkedIn (08:47) asking for the CV and the best time to connect ([[APP-036 S&P Global (via Ascendion) - Quantitative Data Analyst]]).
 - 01-01-2027: Bradley sent Sanket Shah (Ascendion) the go-ahead on LinkedIn himself (about 01:00), so the scheduled task was paused. Logged as [[APP-036 S&P Global (via Ascendion) - Quantitative Data Analyst]]. Chase 05-01-2027 if no reply.
 - 01-01-2027: Holly Fargus (Talent Acquisition Consultant, Vivid Resourcing, specialist tech and engineering recruitment) messaged on LinkedIn 16-12-2026 and chased 23-12-2026 about the Graduate Recruitment Consultant programme (London and other offices; £30k base plus uncapped commission, stated average first-year earnings £52k). Bradley chose to say yes to a chat (reply A); he sends it himself on LinkedIn.
 - 31-12-2026: Bradley is happy with the terms (he first read "hybrid 2-3 days" as 2 to 3 working days; it means days in the office, full time). Reply with CV scheduled to send on LinkedIn at 09:00 on 01-01-2027 (task "Send reply to Sanket"); CV: [[CV - Quantitative Data Analyst - S&P Global]].

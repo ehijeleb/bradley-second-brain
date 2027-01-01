@@ -18,7 +18,7 @@ BRADLEY DUKE
 bradleyduke48@gmail.com | +44 (0) 7452 952 260 | linkedin.com/in/bradley-duke26 | bradleyduke48-creator.github.io | London
 
 ## Profile
-Mathematics and Sports Science graduate (High 2:1, Nottingham Trent, 2026) with Firsts in Applied Statistics and Statistical Modelling and a strong interest in financial markets. I clean, validate and rebuild large datasets in Python and R before trusting a result, have analysed financial time series (NatWest and FTSE prices, ARIMA models), and reconciled 200+ transactions a week in a finance internship. Looking to bring careful data ingestion and cleansing to Financial Risk Analytics.
+Mathematics and Sports Science graduate (High 2:1, Nottingham Trent, 2026) with Firsts in Applied Statistics and Statistical Modelling and a strong interest in financial markets. I clean, validate and rebuild datasets in Python and R before trusting a result, have analysed financial time series (NatWest and FTSE prices, ARIMA models), and reconciled 200+ transactions a week in a finance internship. Looking to bring careful data ingestion and cleansing to Financial Risk Analytics.
 
 ## Education
 **Nottingham Trent University** | BSc Mathematics and Sports Science | High 2:1 | 2023 - 2026
@@ -50,6 +50,6 @@ Mathematics and Sports Science graduate (High 2:1, Nottingham Trent, 2026) with 
 - **Communication:** technical reports, client recommendations and plain-English findings for non-specialists
 
 ## Interests
-Youth cricket coach; captain of a local football team; reselling (pricing items from sold prices and tracking margins).
+Youth cricket coach; captain of a local football team.
 
 Back to [[CV and Interview Prep]]

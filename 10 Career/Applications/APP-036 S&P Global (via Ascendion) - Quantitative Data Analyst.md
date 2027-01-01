@@ -12,8 +12,8 @@ fit_score: 6
 stage: Applied
 cv_version: CV - Quantitative Data Analyst - S&P Global
 cover_letter: no
-next_step: Wait for Sanket; start would be about the second week of January 2027. Chase 05-01-2027 if no reply
-deadline: 2027-01-05
+next_step: Send Sanket the CV on LinkedIn and agree a time for a call
+deadline: 2027-01-01
 status: active
 ---
 # APP-036 S&P Global (via Ascendion) - Quantitative Data Analyst
@@ -30,9 +30,10 @@ status: active
 - Ask: daily hours, which umbrella company and what it deducts, and what take-home pay that leaves.
 
 ## Notes
-- Bradley sent Sanket the go-ahead on LinkedIn himself (reported about 01:00 on 01-01-2027), in place of the scheduled task, which was then paused so it wouldn't send a second message. The approved text said the CV was attached ([[CV - Quantitative Data Analyst - S&P Global]]); whether it was attached not confirmed.
+- Bradley sent Sanket the go-ahead on LinkedIn himself (reported about 01:00 on 01-01-2027), in place of the scheduled task, which was then paused so it wouldn't send a second message. The approved text said the CV was attached ([[CV - Quantitative Data Analyst - S&P Global]]); Sanket then asked for it, so it doesn't look to have reached him.
 
 ## Log
-- 01-01-2027: go-ahead and CV sent to Sanket on LinkedIn (Bradley).
+- 01-01-2027: go-ahead sent to Sanket on LinkedIn (Bradley).
+- 01-01-2027: Sanket replied (LinkedIn, 08:47) asking for the CV and the best time to connect. CV updated (reselling taken out) and a reply drafted for Bradley to send.
 
 Back to [[Job Hunt]]

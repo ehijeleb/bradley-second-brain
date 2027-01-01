@@ -35,7 +35,7 @@ All seven applied: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029
 
 ## Still to do
 - [x] All openings reviewed on 31-12-2026 applied: APP-027 to APP-035.
-- [x] Sanket: Bradley sent the go-ahead himself on 01-01-2027; logged as APP-036. The scheduled task "Send reply to Sanket" is paused (don't resume it). Chase 05-01-2027 if no reply.
+- [x] Sanket: Bradley sent the go-ahead himself on 01-01-2027; logged as APP-036. The scheduled task "Send reply to Sanket" is paused (don't resume it). Sanket replied the same day asking for the CV and a time to talk; Bradley to send both.
 - [ ] Fill the "ASK BRADLEY" lines in `.proficiently/application-data.md`: right to work, sponsorship, notice period (also not in the Experience bank).
 - [x] Palladium: submitted (APP-035, reported 01-01-2027).
 - [ ] Log any application Bradley confirms; check his Gmail for replies now and then (see tools below).
