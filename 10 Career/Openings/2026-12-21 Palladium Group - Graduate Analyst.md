@@ -53,6 +53,17 @@ Drafted 01-01-2027 (148 words), from [[Money Buys Points]]. Put it in your own w
 >
 > Now I check a dataset against its source before I analyse it, not after, and I state the data's limits on the finished piece so readers know what it can and can't show.
 
+### Form question: something you changed your mind about (150 words max)
+*"What is something you changed your mind about in the past year? It can be about anything, not only work or study. What did you believe before, and what made you change your view?"*
+
+Drafted 01-01-2027 (140 words), from the Decisions in [[Money Buys Points]] (old headline "until it doesn't", sweet spot gone with clean data). Same project as the answer above: swap in a personal example if Bradley has one.
+
+> When I started a football data project in 2026, I believed transfer spending helps a Premier League club only up to a point: past a "sweet spot", extra money stops buying points. My first dashboard was built around that idea, with the headline "until it doesn't".
+>
+> What changed my mind was my own data once it was clean. After I rebuilt the dataset, the sweet spot disappeared: a curved model fitted no better than a straight line. What showed up instead was a delay. Spending explained very little of a club's points in the same season, but clubs that spent more tended to gain points the season after.
+>
+> So I changed the headline to "Yes, a season late". It taught me to hold a conclusion loosely until the data behind it has been checked, especially when I like the story.
+
 ## Judgement calls and unverified
 - Kept at the threshold (6/10): it's a consulting scheme rather than data analysis, but it's at a smaller firm and asks for nothing you lack except experience nobody at graduate level has.
 - Posting date: Adzuna first saw it on 09-12-2026, and a related talent-pool listing says applications opened on 08-12-2026. The Employment Hero page shows no date.
