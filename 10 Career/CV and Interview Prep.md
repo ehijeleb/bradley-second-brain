@@ -54,6 +54,8 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Pricing Graduate - Allianz | 01-01-2027 | Allianz UK Pricing Graduate 2027, Guildford or London (openings search) | [[CV - Pricing Graduate - Allianz]] (Exports/Openings/Allianz/) |
 | CV - Data Science Graduate Programme - Barclays | 01-01-2027 | Barclays 2027 Customer and Digital Data Science Graduate Programme, London (openings search) | [[CV - Data Science Graduate Programme - Barclays]] (Exports/Openings/Barclays/) |
 | CV - Research Analyst - Harris Federation | 01-01-2027 | Harris Federation Research Analyst, multi-academy trust central team, 12-month contract (openings search) | [[CV - Research Analyst - Harris Federation]] (Exports/Openings/Harris Federation/) |
+| CV - Risk Analyst Graduate Programme - Marsh Re | 01-01-2027 | Marsh Re Risk Analyst Graduate Programme 2027, reinsurance broking, London (openings search) | [[CV - Risk Analyst Graduate Programme - Marsh Re]] (Exports/Openings/Marsh Re/) |
+| CV - Underwriting Graduate Programme - Tokio Marine Kiln | 01-01-2027 | Tokio Marine Kiln 2027 Underwriting Graduate Programme, London (openings search) | [[CV - Underwriting Graduate Programme - Tokio Marine Kiln]] (Exports/Openings/Tokio Marine Kiln/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.
