@@ -64,6 +64,17 @@ Drafted 01-01-2027 (140 words), from the Decisions in [[Money Buys Points]] (old
 >
 > So I changed the headline to "Yes, a season late". It taught me to hold a conclusion loosely until the data behind it has been checked, especially when I like the story.
 
+### Form question: easy task and hard task (150 words max)
+*"Describe one task or activity where you lose track of time and come easy to you, and one you must push yourself through to finish on time. What does that tell you about the kind of work you excel in?"*
+
+Drafted 01-01-2027. **Not yet confirmed by Bradley:** both choices are Claude's guesses from the vault (weeks of work on [[Money Buys Points]]; written parts such as "Why I built this" still to do), and "plan it early and write it in sections" is a habit he needs to confirm or change.
+
+> I lose track of time building a dashboard from data I've collected myself. On my Premier League transfer spending project I spent weeks checking figures row by row, trying different charts and reworking the layout until each section made one clear point. It never felt like work, because every fix made the answer clearer.
+>
+> What I have to push myself through is the long written report at the end, such as the formal write-ups for my degree projects. Once the analysis is done and I know the answer, turning it into polished prose takes discipline, so I plan it early and write it in sections rather than leaving it to the deadline.
+>
+> That tells me I do my best work where the job is finding the answer in the data and showing it clearly, with writing that is short and tied to the numbers, like a dashboard or a one-page summary.
+
 ## Judgement calls and unverified
 - Kept at the threshold (6/10): it's a consulting scheme rather than data analysis, but it's at a smaller firm and asks for nothing you lack except experience nobody at graduate level has.
 - Posting date: Adzuna first saw it on 09-12-2026, and a related talent-pool listing says applications opened on 08-12-2026. The Employment Hero page shows no date.
