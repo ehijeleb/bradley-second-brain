@@ -54,6 +54,6 @@ Mathematics and Sports Science graduate (Nottingham Trent, 2026, High 2:1 with F
 - **Communication:** client reports, presentations and plain-English findings for non-technical audiences
 
 ## Interests
-Reselling (pricing limited items from sold prices and tracking margins on eBay and Vinted); football team captain; youth cricket coach.
+Football team captain; youth cricket coach.
 
 Back to [[CV and Interview Prep]]
