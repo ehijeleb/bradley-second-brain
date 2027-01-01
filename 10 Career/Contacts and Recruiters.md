@@ -23,6 +23,7 @@ status: active
 - 
 
 ## Status log
+- 01-01-2027: Holly Fargus (Talent Acquisition Consultant, Vivid Resourcing, specialist tech and engineering recruitment) messaged on LinkedIn 16-12-2026 and chased 23-12-2026 about the Graduate Recruitment Consultant programme (London and other offices; £30k base plus uncapped commission, stated average first-year earnings £52k). Bradley wants to reply; drafts given.
 - 31-12-2026: Bradley is happy with the terms (he first read "hybrid 2-3 days" as 2 to 3 working days; it means days in the office, full time). Reply with CV scheduled to send on LinkedIn at 09:00 on 01-01-2027 (task "Send reply to Sanket"); CV: [[CV - Quantitative Data Analyst - S&P Global]].
 - 21-12-2026: Sanket Shah (Ascendion) replied: recent graduates OK; £100 a day through an umbrella company; start around the second week of January 2027; client is S&P Global. Rate looks very low after umbrella deductions (possibly below minimum wage per hour); reply asking about hours, the umbrella and a higher rate drafted. CV not to be submitted until Bradley agrees.
 - By 21-12-2026: Bradley replied to Sanket Shah (Ascendion) with the drafted reply: interested; asked whether graduates are OK, the rate and pay route, start date and the client's name. Chase 05-01-2027 if no reply.
