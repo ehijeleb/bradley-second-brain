@@ -54,3 +54,4 @@ One line per item. Add the sold fields to the same line when it sells. Format an
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 22-12-2026] [cost:: 29.99] [from:: Smyths Toys (£40 sale cancelled 26-12-2026)] [paid:: (card to confirm)] [state:: in stock]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 26-12-2026] [cost:: 29.99] [from:: Smyths Toys (arrived by 01-01-2027, bought date to confirm)] [paid:: (card to confirm)] [state:: in stock]
 - Clickeez Clickable Bubble Pops Keyboard Mega Pack [bought:: 26-12-2026] [cost:: 29.99] [from:: Smyths Toys (arrived by 01-01-2027, bought date to confirm)] [paid:: (card to confirm)] [state:: in stock]
+- Oricana (Smyths; exact item name to confirm) [bought:: 10-12-2026] [cost:: 44.99] [from:: Smyths Toys] [paid:: NatWest current] [state:: in stock]
