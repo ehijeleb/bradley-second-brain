@@ -19,7 +19,7 @@ Land Bradley a graduate or junior analyst job in London (data, BI, trading opera
 - All the usual rules in `CLAUDE.md` and "Rules for Claude" in [[Job Hunt]] apply.
 
 ## Where things live
-- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-035 so far; S&P Global will take the next free ID, APP-036, when the Sanket task logs it).
+- [[Job Hunt]]: hub, Rules for Claude, Status log, Waiting on. Applications in `10 Career/Applications/` (APP-001 to APP-036 so far).
 - [[Experience bank]]: the only source of facts for CVs (includes the AI-run operations system, added 21-12-2026).
 - [[Openings search]]: search instructions (widened 31-12-2026 to mid-size and larger firms plus graduate schemes, more ATS feeds, Indeed) and its Status log. Openings in `10 Career/Openings/`, CVs in `10 Career/CVs/`, PDFs in `10 Career/Exports/Openings/<Company>/`.
 - [[Job search upgrades]]: the improvement plan, with what's done and what's left.
@@ -35,7 +35,7 @@ All seven applied: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029
 
 ## Still to do
 - [x] All openings reviewed on 31-12-2026 applied: APP-027 to APP-035.
-- [ ] 01-01-2027 09:00: a one-off scheduled task ("Send reply to Sanket") sends Bradley's approved LinkedIn reply and S&P Global CV to Sanket Shah (Ascendion) and logs it with the next free ID (APP-036). Check it ran; if not, Job Hunt Next actions will say why.
+- [x] Sanket: Bradley sent the go-ahead himself on 01-01-2027; logged as APP-036. The scheduled task "Send reply to Sanket" is paused (don't resume it). Chase 05-01-2027 if no reply.
 - [ ] Fill the "ASK BRADLEY" lines in `.proficiently/application-data.md`: right to work, sponsorship, notice period (also not in the Experience bank).
 - [x] Palladium: submitted (APP-035, reported 01-01-2027).
 - [ ] Log any application Bradley confirms; check his Gmail for replies now and then (see tools below).
@@ -43,7 +43,7 @@ All seven applied: WaterAid (APP-027), the7stars (APP-028), Trading 212 (APP-029
 
 ## What's available
 - **Claude in Chrome:** Bradley's Chrome. Gmail there is **bradleyduke48@gmail.com** (his; confirm the account in the page title before reading). The Gmail and Calendar connectors are benedict.ibha: never use them. LinkedIn works there too. Sending any message needs Bradley's yes for that message.
-- **Scheduled tasks:** "Job openings search" (every 5 hours), "Job openings search (before daily plan)" (06:45), "Daily plan" (08:00), and the one-off Sanket reply.
+- **Scheduled tasks:** "Job openings search" (every 5 hours), "Job openings search (before daily plan)" (06:45), "Daily plan" (08:00). The one-off Sanket reply is paused (Bradley sent it himself).
 - **Job APIs:** Reed and Adzuna keys in Windows user environment variables (never print them). Public ATS feeds: Greenhouse (`boards-api.greenhouse.io/v1/boards/<slug>/jobs`), Ashby (`api.ashbyhq.com/posting-api/job-board/<slug>`), Workable and Workday (these rate-limit scripts; use them through Chrome, for example `fetch('/wday/cxs/<tenant>/<site>/jobs')` on the careers page).
 - **Indeed:** `python "10 Career/_scripts/jobspy_search.py" 72` (needs `PYTHONIOENCODING=utf-8`).
 - **Plugins:** Proficiently (job search on hiring.cafe, apply form-filling; its data folder is `.proficiently/` in this vault, so run it from this folder) and Career Desk (CV review, fit check, interview prep; loads in new chats). Also the resume-cover-letter skill.
