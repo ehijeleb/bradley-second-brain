@@ -48,6 +48,7 @@ Name each version so applications can record which one was used (`cv_version` on
 | CV - Graduate Analyst - the7stars | 31-12-2026 | the7stars Graduate Analyst, media agency Analytics team (openings search), with cover letter | [[CV - Graduate Analyst - the7stars]] (Exports/Openings/the7stars/) |
 | CV - Junior Analyst - WaterAid | 31-12-2026 | WaterAid Junior Analyst, Data & Analytics team, 9-month contract (openings search), with [[Cover letter - Junior Analyst - WaterAid]] and written answer | [[CV - Junior Analyst - WaterAid]] (Exports/Openings/WaterAid/) |
 | CV - Broker Analyst - Acrisure | 31-12-2026 | Acrisure London Wholesale Broker Analyst, graduate insurance broker (openings search) | [[CV - Broker Analyst - Acrisure]] (Exports/Openings/Acrisure/) |
+| CV - Graduate Data Consultant - Grayce | 01-01-2027 | Grayce Graduate Data Consultant, graduate consultancy, Data pathway (openings search) | [[CV - Graduate Data Consultant - Grayce]] (Exports/Openings/Grayce/) |
 
 > [!warning] Accuracy checks (from the old project, 13-11-2026)
 > - **Module grades:** the transcript shows Mathematical Enterprise as a 2:1 (93% was an individual mark) and Differential Equations and Modelling as a 2:2 overall (75% was one exam). Medical Statistics isn't on the transcript. Affects CV-v1, v2, v3, v4, v5 and v6. CV-v7's grades appear to match the transcript.
